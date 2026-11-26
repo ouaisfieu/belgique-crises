@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, STATUTS } from '../../lib/meta';
+import sources from '../../data/sources.json';
+import bib from '../../data/bibliographie.json';
+const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+const EN: Record<string, string> = {
+  aggravation: 'Worsening', persistance: 'Persistent', 'amelioration-partielle': 'Partial improvement', 'en-suspens': 'Pending',
+};
+const T: Record<string, string> = {
+  gouvernabilite: 'Governing without a government', 'integrite-publique': 'Public integrity lagging behind', 'finances-publiques': 'Public finances adrift',
+  'finances-bruxelloises': "Brussels' financial squeeze", 'fiscalite-aides': 'Over-taxed labour, subsidised firms', 'accueil-asile': 'Asylum reception: the state against its own judges',
+  prisons: 'Prisons outside the law', 'justice-police': 'Under-resourced justice, scrutinised police', 'narcotrafic-blanchiment': 'Drug trafficking and money laundering',
+  'cyber-defense': 'Cybersecurity and defence', 'pauvrete-logement-numerique': 'Poverty, housing and the digital divide', 'incapacite-travail': 'Over half a million long-term sick',
+  'emploi-origine': "Employment and origin: Europe's widest gap", ecole: 'Schools that sort', 'reformes-arizona': "The 'Arizona' reforms: criticism from both sides",
+  'climat-energie': 'Climate: condemned yet still behind', pfas: 'PFAS: known, concealed, then delayed', 'passe-colonial': 'Colonial past: recognised by judges, not politicians', armes: 'Arms exports and transit',
+};
+---
+<Base title="Belgium: a state in crisis (English summary)" description="An evidence-based observatory of the failures of the Belgian state: 19 case files, court rulings, oversight reports and official responses.">
+  <div lang="en">
+    <header class="page-head"><div class="wrap">
+      <p class="kicker">English summary · November 2026</p>
+      <h1>Belgium: a rich state in an execution crisis</h1>
+      <p class="lede">An independent, source-based observatory of the failures of the Belgian state. {dossiers.length} case files, {sources.length} numbered public sources and {bib.length} peer-reviewed or institutional research works. The full site is in French.</p>
+    </div></header>
+    <div class="wrap prose" style="padding-top:1rem;max-width:50rem">
+      <h2>Key findings</h2>
+      <ul>
+        <li><strong>Not a lack of money.</strong> Public spending was 53.5% of GDP in 2023, against 49.5% in the euro area. Yet Belgium ran the largest deficit in the euro area in 2025 (5.2% of GDP), and Fitch, Moody's and S&P all downgraded its rating between June 2025 and April 2026.</li>
+        <li><strong>A state that does not execute court rulings.</strong> Over 10,000 labour-court rulings ordering shelter for asylum seekers have not been enforced. The European Court of Human Rights found a systemic failure in 2023 (<em>Camara</em>) and degrading treatment in 2026 (<em>M.V. and others</em>).</li>
+        <li><strong>Overcrowded prisons.</strong> With 114 inmates per 100 places in January 2025, Belgium was among Europe's nine most overcrowded prison systems, and the numbers have risen since.</li>
+        <li><strong>Record-breaking deadlock.</strong> Brussels went 615 days without a fully empowered regional government (2024-2026). The federal government enters 2027 without an adopted budget, for the second year running.</li>
+        <li><strong>Integrity gaps.</strong> Belgium has implemented only 8 of the 22 GRECO recommendations on its executive and federal police. Its Corruption Perceptions Index score (69) is the lowest in its history.</li>
+        <li><strong>Counter-indicators.</strong> Belgium also has a strong net external position, R&D spending above the EU target, and a significant fall in the poverty or social exclusion rate (from 20.1% in 2019 to 16.5% in 2025).</li>
+      </ul>
+      <h2>Method</h2>
+      <p>Every criticism is classified as a <em>judicial finding</em>, an <em>oversight-body finding</em> or a <em>political criticism</em>, and every case file includes the authorities' position and reform proposals attributed to their authors. A public <a href={url('autocritique/')}>self-critique and fact-check audit</a> documents the corrections made to the original working report.</p>
+      <h2>Case files</h2>
+      <ul class="dl">
+        {dossiers.map((d) => <li><a href={url(`dossiers/${d.id}/`)}>{T[d.id] ?? d.data.titre}</a> <span class={`badge st-${d.data.statut}`}>{EN[d.data.statut]}</span></li>)}
+      </ul>
+      <p class="note">Case files are in French. Data can be downloaded from the <a href={url('donnees/')}>open data page</a>. Licence: CC BY-SA 4.0.</p>
+    </div>
+  </div>
+</Base>
+<style>
+  .dl { list-style: none; padding: 0; } .dl li { padding: .5rem 0; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+</style>

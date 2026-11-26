@@ -1,7 +1,7 @@
 ---
 titre: "Le travail surtaxé, les entreprises subventionnées"
 axe: finances
-ordre: 4
+ordre: 5
 chapeau: "Le coin fiscal sur le travail est le plus élevé de l'OCDE, et les aides aux entreprises atteignent des sommets européens sans véritable conditionnalité. Les deux constats font consensus, leur interprétation beaucoup moins."
 statut: persistance
 registres: [controle, politique]
@@ -32,6 +32,21 @@ essentiel:
   - "Patronat et syndicats sont d'accord sur ces deux chiffres, mais pas sur leur lecture. Tous réclament toutefois que les aides soient évaluées."
 concepts: ["coin-fiscal", "depense-fiscale", "rdt", "indexation"]
 lectures: ["lijphart2012"]
+justification: "La Belgique est au 1er rang de l'OCDE pour le coin fiscal depuis des années, et les aides aux entreprises restent élevées et peu évaluées. Les réformes de 2025-2026 n'ont pas encore modifié le classement."
+reponse_sources: [37, 15, 102]
+pistes:
+  - instance: "Banque nationale de Belgique"
+    piste: "Rendre les aides aux entreprises transparentes et les évaluer systématiquement, à tous les niveaux de pouvoir."
+    source: 44
+  - instance: "Bureau fédéral du Plan"
+    piste: "Plafonner par entreprise les incitants fiscaux à la R&D, dont le coût croît rapidement."
+    source: 27
+  - instance: "FGTB et Éconosphères"
+    piste: "Conditionner les aides au maintien de l'emploi, avec une clause de remboursement en cas de licenciements."
+    source: 1
+  - instance: "UCM et FEB"
+    piste: "Poursuivre la baisse des charges sur le travail, financée par des économies sur les dépenses publiques."
+    source: 53
 maj: 2026-11-26
 ---
 

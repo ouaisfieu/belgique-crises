@@ -36,6 +36,11 @@ const dossiers = defineCollection({
     reponse: z.string(),
     surveiller: z.array(z.string()).default([]),
     essentiel: z.array(z.string()).default([]),
+    justification: z.string().optional(),
+    pistes: z
+      .array(z.object({ instance: z.string(), piste: z.string(), source: z.number().optional(), bib: z.string().optional() }))
+      .default([]),
+    reponse_sources: z.array(z.number()).default([]),
     concepts: z.array(z.string()).default([]),
     lectures: z.array(z.string()).default([]),
     maj: z.coerce.date(),

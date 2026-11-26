@@ -1,0 +1,150 @@
+[
+  {
+    "id": "deficit",
+    "titre": "Solde public 2025",
+    "unite": "% du PIB",
+    "lecture": "Plus la barre est longue, plus le déficit est élevé. La Belgique a le déficit le plus élevé de la zone euro en 2025.",
+    "series": [
+      { "label": "Belgique", "valeur": 5.2, "accent": true },
+      { "label": "France", "valeur": 5.1 },
+      { "label": "Autriche", "valeur": 4.2 },
+      { "label": "Zone euro", "valeur": 2.9, "ref": true },
+      { "label": "Allemagne", "valeur": 2.7 },
+      { "label": "Luxembourg", "valeur": 2.0 },
+      { "label": "Pays-Bas", "valeur": 1.6 }
+    ],
+    "note": "Déficits exprimés en valeur absolue. Eurostat, première notification d'avril 2026.",
+    "sources": [174, 176, 222],
+    "dossier": "finances-publiques"
+  },
+  {
+    "id": "dette",
+    "titre": "Dette publique 2025",
+    "unite": "% du PIB",
+    "lecture": "La dette belge est élevée mais inférieure à celle de la France. Selon Eurostat, c'est toutefois elle qui a le plus augmenté en 2025.",
+    "series": [
+      { "label": "France", "valeur": 115.6 },
+      { "label": "Belgique", "valeur": 107.9, "accent": true },
+      { "label": "Zone euro", "valeur": 87.8, "ref": true },
+      { "label": "Autriche", "valeur": 81.5 },
+      { "label": "Allemagne", "valeur": 63.5 },
+      { "label": "Pays-Bas", "valeur": 44.4 },
+      { "label": "Luxembourg", "valeur": 26.5 }
+    ],
+    "note": "Dette au sens du traité de Maastricht. Eurostat, extraction INSEE de juin 2026.",
+    "sources": [175, 174],
+    "dossier": "finances-publiques"
+  },
+  {
+    "id": "coin-fiscal",
+    "titre": "Coin fiscal 2025, salarié isolé au salaire moyen",
+    "unite": "% du coût du travail",
+    "lecture": "La Belgique est première de l'OCDE, plus de 17 points au-dessus de la moyenne.",
+    "series": [
+      { "label": "Belgique", "valeur": 52.5, "accent": true },
+      { "label": "Allemagne", "valeur": 49.3 },
+      { "label": "France", "valeur": 47.2 },
+      { "label": "Autriche", "valeur": 47.1 },
+      { "label": "Moyenne OCDE", "valeur": 35.1, "ref": true }
+    ],
+    "note": "OCDE, Taxing Wages 2026.",
+    "sources": [182, 11],
+    "dossier": "fiscalite-aides"
+  },
+  {
+    "id": "ipc",
+    "titre": "Indice de perception de la corruption 2025",
+    "unite": "score sur 100 (plus haut = moins de corruption perçue)",
+    "lecture": "La Belgique, à égalité avec l'Autriche, est nettement derrière les Pays-Bas, le Luxembourg et l'Allemagne.",
+    "series": [
+      { "label": "Luxembourg", "valeur": 78 },
+      { "label": "Pays-Bas", "valeur": 78 },
+      { "label": "Allemagne", "valeur": 77 },
+      { "label": "Belgique", "valeur": 69, "accent": true },
+      { "label": "Autriche", "valeur": 69 },
+      { "label": "France", "valeur": 66 }
+    ],
+    "note": "Transparency International, CPI 2025 (182 pays et territoires).",
+    "sources": [177, 23],
+    "dossier": "integrite-publique"
+  },
+  {
+    "id": "prisons",
+    "titre": "Densité carcérale au 31 janvier 2025",
+    "unite": "détenus pour 100 places",
+    "lecture": "La Belgique fait partie des neuf systèmes en surpopulation sévère en Europe, avec la France.",
+    "series": [
+      { "label": "France", "valeur": 131 },
+      { "label": "Belgique", "valeur": 114, "accent": true },
+      { "label": "Europe (ensemble)", "valeur": 95.2, "ref": true },
+      { "label": "Pays-Bas", "valeur": 95 }
+    ],
+    "note": "Conseil de l'Europe, SPACE I 2025. La situation belge s'est encore dégradée depuis.",
+    "sources": [178, 179],
+    "dossier": "prisons"
+  },
+  {
+    "id": "juges",
+    "titre": "Juges professionnels pour 100 000 habitants (2022)",
+    "unite": "juges",
+    "lecture": "La Belgique compte bien moins de juges que l'Allemagne ou la moyenne européenne, mais plus que la France.",
+    "series": [
+      { "label": "Luxembourg", "valeur": 35.1 },
+      { "label": "Allemagne", "valeur": 24.7 },
+      { "label": "Moyenne européenne", "valeur": 21.9, "ref": true },
+      { "label": "Belgique", "valeur": 14.4, "accent": true },
+      { "label": "France", "valeur": 11.3 }
+    ],
+    "note": "CEPEJ, cycle d'évaluation 2024 (données 2022).",
+    "sources": [181, 21],
+    "dossier": "justice-police"
+  },
+  {
+    "id": "budget-justice",
+    "titre": "Budget de la justice (2022)",
+    "unite": "% du PIB",
+    "lecture": "La Belgique consacre une part du PIB à la justice inférieure à celle de l'Allemagne et des Pays-Bas.",
+    "series": [
+      { "label": "Allemagne", "valeur": 0.30 },
+      { "label": "Pays-Bas", "valeur": 0.26 },
+      { "label": "Belgique", "valeur": 0.22, "accent": true },
+      { "label": "France", "valeur": 0.20 }
+    ],
+    "note": "CEPEJ 2024. Moyenne européenne : 0,31 %.",
+    "sources": [180, 21],
+    "dossier": "justice-police"
+  },
+  {
+    "id": "formation",
+    "titre": "Formations de gouvernement les plus longues",
+    "unite": "jours entre l'élection et l'entrée en fonction",
+    "lecture": "La Belgique détient les deux records : au fédéral en 2010-2011 et à Bruxelles en 2024-2026.",
+    "series": [
+      { "label": "Bruxelles 2024-2026", "valeur": 615, "accent": true },
+      { "label": "Belgique 2010-2011", "valeur": 541, "accent": true },
+      { "label": "Belgique 2019-2020", "valeur": 494 },
+      { "label": "Pays-Bas 2017", "valeur": 225 },
+      { "label": "Allemagne 2017-2018", "valeur": 171 }
+    ],
+    "note": "Pays-Bas : le record de 2017 a été dépassé en 2021-2022. Durées arrondies selon les sources de presse.",
+    "sources": [18, 185, 183, 184],
+    "dossier": "gouvernabilite"
+  },
+  {
+    "id": "pisa",
+    "titre": "PISA 2025 : compréhension de l'écrit",
+    "unite": "score moyen",
+    "lecture": "La Belgique reste légèrement au-dessus de la moyenne de l'OCDE, qui recule elle aussi.",
+    "series": [
+      { "label": "Belgique", "valeur": 466, "accent": true },
+      { "label": "Allemagne", "valeur": 464 },
+      { "label": "Moyenne OCDE", "valeur": 461, "ref": true },
+      { "label": "France", "valeur": 457 },
+      { "label": "Luxembourg", "valeur": 443 },
+      { "label": "Pays-Bas", "valeur": 441 }
+    ],
+    "note": "OCDE, PISA 2025 (résultats publiés en septembre 2026).",
+    "sources": [218, 221],
+    "dossier": "ecole"
+  }
+]

@@ -13,11 +13,12 @@ const siteName = 'Belgique, état des crises';
 const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : observatoire des défaillances de l'État belge`;
 const desc =
   description ??
-  "Observatoire documenté des défaillances de l'État belge : 16 dossiers, des centaines de sources, les verdicts des juridictions et des organes de contrôle, et les réponses des pouvoirs publics.";
+  "Observatoire documenté des défaillances de l'État belge : 19 dossiers, plus de 200 sources, les verdicts des juridictions et des organes de contrôle, et les réponses des pouvoirs publics.";
 
 const nav = [
   ['dossiers', 'Dossiers'],
   ['analyse', 'Analyse'],
+  ['comparaisons', 'Comparaisons'],
   ['chronologie', 'Chronologie'],
   ['indicateurs', 'Indicateurs'],
   ['lexique', 'Lexique'],
@@ -42,6 +43,12 @@ const nav = [
     <meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:image" content={new URL(url('og.png'), Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title="Belgique, état des crises" href={url('rss.xml')} />
+    <link rel="alternate" hreflang="en" href={new URL(url('en/'), Astro.site)} />
   </head>
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
@@ -76,6 +83,10 @@ const nav = [
           <ul>
             {nav.map(([href, label]) => <li><a href={url(href + '/')}>{label}</a></li>)}
             <li><a href={url('bibliographie/')}>Bibliographie</a></li>
+            <li><a href={url('autocritique/')}>Autocritique et audit</a></li>
+            <li><a href={url('donnees/')}>Données ouvertes</a></li>
+            <li><a href={url('rss.xml')}>Flux RSS</a></li>
+            <li><a href={url('en/')} lang="en">English summary</a></li>
             <li><a href={url('citer/')}>Citer ce site</a></li>
             <li><a href={url('a-propos/')}>À propos</a></li>
           </ul>

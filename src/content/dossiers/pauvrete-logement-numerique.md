@@ -1,7 +1,7 @@
 ---
 titre: "Pauvreté, logement et fracture numérique"
 axe: social
-ordre: 10
+ordre: 11
 chapeau: "La pauvreté recule au niveau national, mais les écarts entre régions restent béants. Les listes d'attente pour un logement social s'allongent, et la numérisation des services publics laisse de côté près de quatre Belges sur dix."
 statut: persistance
 registres: [controle, politique]
@@ -28,6 +28,15 @@ essentiel:
   - "Des dizaines de milliers de ménages attendent un logement social, et près de 4 Belges sur 10 sont en difficulté face aux démarches en ligne."
 concepts: ["arope", "gini"]
 lectures: ["cantillon2011", "cantillon2013"]
+justification: "L'AROPE baisse significativement, mais les écarts régionaux, les listes d'attente pour le logement et la vulnérabilité numérique ne s'améliorent pas. Le bilan est contrasté."
+reponse_sources: [29, 28]
+pistes:
+  - instance: "Unia et CSNPH"
+    piste: "Maintenir des alternatives hors ligne pour toutes les démarches administratives."
+    source: 100
+  - instance: "Recherche (Cantillon)"
+    piste: "Ne pas compter sur l'emploi seul : maintenir une protection adéquate des revenus des ménages sans emploi."
+    bib: "cantillon2011"
 maj: 2026-11-26
 ---
 

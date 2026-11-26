@@ -1209,5 +1209,411 @@
   "url": "https://www.belganewsagency.eu/study-finds-half-of-residents-living-near-3m-site-have-high-levels-of-pfas-in-blood",
   "origine": "complement",
   "type": "presse"
+ },
+ {
+  "id": 174,
+  "title": "La Belgique affichait l'année dernière le plus gros déficit budgétaire de la zone euro (Eurostat) – DH (22/04/2026)",
+  "url": "https://www.dhnet.be/actu/economie/2026/04/22/la-belgique-affichait-lannee-derniere-le-plus-gros-deficit-budgetaire-de-la-zone-euro-ZARSIRABUZE5RCIB5BGT2FX4ME/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 175,
+  "title": "Poids de la dette publique dans l'Union européenne, 2010-2025 (données Eurostat) – INSEE",
+  "url": "https://www.insee.fr/fr/statistiques/2830286",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 176,
+  "title": "Situation des pays de l'UE au regard des critères de convergence, 2025 (données Eurostat/BCE) – INSEE",
+  "url": "https://www.insee.fr/fr/statistiques/2381400",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 177,
+  "title": "Corruption Perceptions Index 2025 – tableau de classement – Transparency International",
+  "url": "https://transparency.am/assets/documents/1770275534-28485-172.pdf",
+  "origine": "complement",
+  "type": "societe-civile"
+ },
+ {
+  "id": 178,
+  "title": "High prison overcrowding and growing proportion of elderly people and women in European prisons (SPACE I 2025) – Agence Europe",
+  "url": "https://agenceurope.eu/en/bulletin/article/13870/26/high-prison-overcrowding-and-growing-proportion-of-elderly-people-and-women-in-european-prisons",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 179,
+  "title": "Serious overcrowding and increasing proportions of older and women detainees in European prisons (SPACE I 2025) – Conseil de l'Europe",
+  "url": "https://www.coe.int/web/portal/-/serious-overcrowding-and-increasing-proportions-of-older-and-women-detainees-in-european-prisons",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 180,
+  "title": "Systèmes judiciaires européens : le rapport 2024 du Conseil de l'Europe (CEPEJ) – Vie publique",
+  "url": "https://www.vie-publique.fr/en-bref/295836-systemes-judiciaires-europeens-le-rapport-2024-du-conseil-de-leurope",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 181,
+  "title": "Efficacité de la justice au Luxembourg (données CEPEJ 2024) – Paperjam",
+  "url": "https://paperjam.lu/article/efficacite-justice-luxembourg-",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 182,
+  "title": "Taxing Wages 2026 – résumé et principaux résultats – OCDE",
+  "url": "https://www.oecd.org/en/publications/2026/04/taxing-wages-2026_d1f39986.html",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 183,
+  "title": "Pays-Bas : record du délai de formation d'un gouvernement après 226 jours – RTBF (2021)",
+  "url": "https://www.rtbf.be/article/pays-bas-record-du-delai-de-formation-d-un-gouvernement-apres-226-jours-de-negociations-10869598",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 184,
+  "title": "Här tog det 541 dagar att bilda regering (comparaison des formations) – SVT",
+  "url": "https://www.svt.se/nyheter/utrikes/har-tog-det-541-dagar-att-bilda-regering",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 185,
+  "title": "New year, no new Belgian government: how did we get here – The Brussels Times",
+  "url": "https://brusselstimes.com/1370622/new-year-no-new-belgian-government-how-did-we-get-here",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 186,
+  "title": "Moody's dégrade la note financière de la Belgique (Aa3 → A1) – L'Avenir (17/04/2026)",
+  "url": "https://www.lavenir.net/actu/belgique/2026/04/17/lagence-de-notation-financiere-moodys-degrade-la-note-financiere-de-la-belgique-des-efforts-supplementaires-sont-necessaires-OKYCHG4D6ZDPVKZUYPVG2L6L7A/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 187,
+  "title": "Standard & Poor's dégrade à son tour la note de la dette belge (AA → AA-) – La Libre (24/04/2026)",
+  "url": "https://www.lalibre.be/economie/conjoncture/2026/04/24/une-nouvelle-piqure-de-rappel-pour-le-gouvernement-de-wever-lagence-americaine-standard-poors-degrade-a-son-tour-la-note-de-la-dette-belge-35XH4UPDVFG6VOJRYFDZYERPYM/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 188,
+  "title": "Moody's downgrades Belgium's financial rating – The Brussels Times (2026)",
+  "url": "https://www.brusselstimes.com/2084505/moodys-downgrades-belgiums-financial-rating",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 189,
+  "title": "Moody's dégrade la note de la Wallonie et des Communautés française et flamande – L'Avenir (22/04/2026)",
+  "url": "https://www.lavenir.net/actu/belgique/politique/2026/04/22/apres-celle-de-la-belgique-lagence-de-notation-financiere-moodys-degrade-la-note-de-la-wallonie-et-des-communautes-francaise-et-flamande-R5EDQCDHFNH6TOOBX2TJR5RTNI/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 190,
+  "title": "Notation financière de la Région de Bruxelles-Capitale – be.brussels",
+  "url": "https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 191,
+  "title": "S&P abaisse la note de Bruxelles de A+ à A – BX1 (2025)",
+  "url": "https://bx1.be/?p=760318",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 192,
+  "title": "La menace d'un défaut de paiement plane sur Bruxelles : « Il y a un risque de shutdown » – DH (10/11/2025)",
+  "url": "https://www.dhnet.be/regions/bruxelles/2025/11/10/la-menace-dun-defaut-de-paiement-plane-sur-bruxelles-il-y-a-un-risque-de-shutdown-QDGHZXB5KJDYTCI7MY6X6WQGWY/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 193,
+  "title": "Invalidité de longue durée : plus de 576 000 Belges indemnisés en 2025 (statistiques INAMI) – Le Spécialiste",
+  "url": "https://www.lespecialiste.be/fr/actualites/invalidite-de-longue-duree-plus-de-576-000-belges-indemnises-en-2025-les-troubles-mentaux-restent-la-premiere-cause.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 194,
+  "title": "Il y a 105 000 malades de longue durée de plus qu'il y a cinq ans – Paris Match (08/05/2026)",
+  "url": "https://www.parismatch.be/actualites/sante/2026/05/08/age-de-la-pension-en-belgique-il-y-a-105-000-maladies-longue-duree-de-plus-quil-y-a-cinq-ans-un-record-IE5UY4ESTFAFDL424JZSKCPJQI/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 195,
+  "title": "Pas de chiffres centralisés sur les fonctionnaires malades de longue durée – Le Spécialiste (2026)",
+  "url": "https://www.lespecialiste.be/fr/actualites/overheid-houdt-geen-cijfers-bij-over-langdurig-zieke-ambtenaren.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 196,
+  "title": "Incapacité de travail : près de 100 000 malades de longue durée exercent déjà une activité (étude Solidaris) – Le Spécialiste",
+  "url": "https://www.lespecialiste.be/fr/actualites/incapacite-de-travail-pres-de-100-000-malades-de-longue-duree-exercent-deja-une-activite.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 197,
+  "title": "Bouchez s'en prend aux mutualités (contrôle thématique INAMI, données du Conseil supérieur de l'emploi) – Le Spécialiste",
+  "url": "https://www.lespecialiste.be/fr/actualites/bouchez-s-rsquo-en-prend-aux-mutualites-laquo-quand-cette-mascarade-prendra-t-elle-fin-raquo.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 198,
+  "title": "Vandenbroucke et Jeholet espèrent remettre au travail jusqu'à 12 000 malades de longue durée par an en Wallonie – DH (11/06/2026)",
+  "url": "https://www.dhnet.be/actu/belgique/2026/06/11/vandenbroucke-et-jeholet-esperent-remettre-au-travail-jusqua-12-000-malades-de-longue-duree-chaque-annee-en-wallonie-45QW44B42VHJPDHGAEHAXORDSY/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 199,
+  "title": "Incapacités de travail en 2025 : invalidités pour dépression ou burnout – INAMI",
+  "url": "https://www.inami.fgov.be/fr/statistiques/statistiques-indemnites/statistiques-sur-les-incapacites-de-travail-decoulant-d-un-burnout-ou-d-une-depression/incapacites-de-travail-en-2025-combien-d-invalidites-en-raison-d-une-depression-ou-d-un-burnout-quel-cout-pour-l-assurance-indemnites",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 200,
+  "title": "La Belgique affiche le taux d'emploi le plus bas de l'UE pour les migrants non européens (Fondation Rockwool) – Business AM",
+  "url": "https://fr.businessam.be/?p=267437",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 201,
+  "title": "La Belgique affiche le taux d'emploi des ressortissants hors UE le plus bas de l'Union européenne – Business AM",
+  "url": "https://fr.businessam.be/?p=294993",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 202,
+  "title": "En route vers les objectifs de l'UE pour 2030 ? Le marché du travail belge en 230 indicateurs – SPF Emploi",
+  "url": "https://emploi.belgique.be/fr/actualites/en-route-vers-les-objectifs-de-lue-pour-2030-le-marche-du-travail-belge-en-230",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 203,
+  "title": "La position des femmes d'origine externe à l'UE sur le marché du travail belge – IEFH (2025)",
+  "url": "https://igvm-iefh.belgium.be/sites/default/files/media/documents/IEFH_La%20position%20des%20femmes%20d%E2%80%99origine%20externe%20%C3%A0%20l%E2%80%99UE%20sur%20le%20march%C3%A9%20du%20travail%20belge_2025_FR.pdf",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 204,
+  "title": "Communiqué IEFH : taux d'emploi des femmes d'origine externe à l'UE – news.belgium.be (04/11/2025)",
+  "url": "https://news.belgium.be/fr/node/41663/pdf",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 205,
+  "title": "ZOOM Immigration et emploi – Fondation Roi Baudouin",
+  "url": "https://media.kbs-frb.be/fr/media/11396/ZOOM%20Immigration%20et%20emploi",
+  "origine": "complement",
+  "type": "societe-civile"
+ },
+ {
+  "id": 206,
+  "title": "Rapport par pays 2026 – Belgique (Semestre européen) – Conseil de l'UE / Commission",
+  "url": "https://data.consilium.europa.eu/doc/document/ST-10116-2026-ADD-1/fr/pdf",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 207,
+  "title": "Belgium lags way behind on non-EU immigrant employment – The Brussels Times",
+  "url": "https://www.brusselstimes.com/2244085/belgium-lags-way-behind-on-non-eu-immigrant-employment",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 208,
+  "title": "Politique de non-accueil – état des lieux janvier-juin 2025 – Caritas International",
+  "url": "https://www.caritasinternational.be/wp-content/uploads/2025/09/Dashboard_2025Janv-Juin_FR.pdf",
+  "origine": "complement",
+  "type": "societe-civile"
+ },
+ {
+  "id": 209,
+  "title": "Crise de l'accueil : Anneleen Van Bossuyt défie la justice, Frédéric Van Leeuw alerte sur l'État de droit – BX1",
+  "url": "https://bx1.be/categories/news/crise-de-laccueil-en-belgique-aneleen-van-bossuyt-defie-la-justice-frederic-van-leeuw-alerte-sur-letat-de-droit/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 210,
+  "title": "Commission Assessment of the Final Updated National Energy and Climate Plan of Belgium – Commission européenne (26/01/2026)",
+  "url": "https://commission.europa.eu/publications/commission-assessment-final-updated-national-energy-and-climate-plan-belgium_en",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 211,
+  "title": "Belgium's updated climate plan still weak on renewables, efficiency, EU says – Carbon Pulse (27/01/2026)",
+  "url": "https://carbon-pulse.com/477648/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 212,
+  "title": "Plan énergie-climat : Bruxelles salue les progrès belges mais réclame plus d'ambition sur les renouvelables – Team France Export",
+  "url": "https://www.teamfrance-export.fr/infos-sectorielles/40279/40279-plan-energie-climat-bruxelles-salue-les-progres-belges-mais-reclame-plus-dambition-sur-les-renouvelables",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 213,
+  "title": "No. 266/2026 ClientEarth v. Belgium – Comité européen des droits sociaux",
+  "url": "https://www.coe.int/web/european-social-charter/-/no.-266/2026-clientearth-v.-belgium",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 214,
+  "title": "Human rights complaint filed against Belgium over PFAS – ClientEarth (communiqué)",
+  "url": "https://www.clientearth.org/latest/press-office/press-releases/human-rights-complaint-filed-against-belgium-over-pfas/",
+  "origine": "complement",
+  "type": "societe-civile"
+ },
+ {
+  "id": 215,
+  "title": "Résultats de la plénière du GAFI, 22-24 octobre 2025",
+  "url": "https://www.fatf-gafi.org/fr/publications/Gafiengeneral/outcomes-FATF-plenary-october-2025.html",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 216,
+  "title": "Plan d'action national dans le cadre du suivi renforcé du GAFI – Conseil des ministres",
+  "url": "https://news.belgium.be/fr/node/44586/pdf",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 217,
+  "title": "Affaire des cinq femmes métisses : la Cour de cassation confirme la condamnation de l'État belge – Amnesty International (EUR 14/1040/2026, 22/05/2026)",
+  "url": "https://www.amnesty.org/fr/documents/eur14/1040/2026/fr/",
+  "origine": "complement",
+  "type": "societe-civile"
+ },
+ {
+  "id": 218,
+  "title": "PISA 2025 : national report for Scotland (scores en lecture par pays) – Gouvernement écossais",
+  "url": "https://www.gov.scot/publications/pisa-2025-national-report-scotland/pages/7/",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 219,
+  "title": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles (synthèse) – aSPe, ULiège (08/09/2026)",
+  "url": "https://orbi.uliege.be/bitstream/2268/349304/2/pisa2025_synthese_et_slides_08092026.pdf",
+  "origine": "complement",
+  "type": "recherche"
+ },
+ {
+  "id": 220,
+  "title": "La chute se poursuit en maths et en lecture, révèle la nouvelle étude Pisa – DH (08/09/2026)",
+  "url": "https://www.dhnet.be/actu/belgique/2026/09/08/la-degringolade-se-poursuit-en-maths-et-en-lecture-revele-la-nouvelle-etude-pisa-je-veux-casser-la-spirale-negative-des-resultats-E5W42NST4VGKFJI6BU256P4DSI",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 221,
+  "title": "Résultats du PISA 2025 (volume I, version abrégée) – OCDE",
+  "url": "https://www.oecd.org/fr/publications/resultats-du-pisa-2025-volume-i-version-abregee_72cbf7bd-fr",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 222,
+  "title": "Euro area government deficit at 2.9% and EU at 3.1% of GDP (2025, première notification) – Eurostat (22/04/2026)",
+  "url": "https://www.ksh.hu/en/first-releases/krm/eurostat_press_release_2026_04_22.pdf",
+  "origine": "complement",
+  "type": "international"
+ },
+ {
+  "id": 223,
+  "title": "Belgique : Fitch dégrade la note à A+ – Hespress/AFP (15/06/2025)",
+  "url": "https://fr.hespress.com/428817-belgique-lagence-de-notation-fitch-degrade-la-note-a-a.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 224,
+  "title": "S&P maintient la note de la Région bruxelloise à A et salue des progrès – BX1 (mars 2026)",
+  "url": "https://bx1.be/?p=833182",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 225,
+  "title": "Les finances de la Région bruxelloise ont du plomb dans l'aile : sa note se dégrade (AA- → A+) – BX1 (2024)",
+  "url": "https://bx1.be/categories/news/les-finances-de-la-region-bruxelloise-ont-du-plomb-dans-laile-sa-note-se-degrade/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 226,
+  "title": "Monitoring des sorties du chômage après la réforme – chiffres clés (mars 2026) – ONEM",
+  "url": "https://www.onem.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/91c0ceb859f0b0a98bc971b7d1b5050d0bf6c6ed/monitoringfr202603-kerncijfers.pdf",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 227,
+  "title": "L'ONEM publie le troisième monitoring des sorties du chômage après la réforme – ONEM (2026)",
+  "url": "https://www.onem.be/index.php/page/lonem-publie-le-troisieme-monitoring-des-sorties-du-chomage-apres-la-reforme",
+  "origine": "complement",
+  "type": "institution"
+ },
+ {
+  "id": 228,
+  "title": "Depuis la réforme, davantage de chômeurs basculent vers l'assurance maladie (données INAMI) – La Libre (25/07/2026)",
+  "url": "https://www.lalibre.be/economie/emploi/2026/07/25/depuis-la-reforme-davantage-de-chomeurs-basculent-vers-lassurance-maladie-DYRGWAXRU5GOLM3QVGCZYGHXNM/",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 229,
+  "title": "Previous unemployment benefits recipients are switching to sickness insurance en masse – The Brussels Times (2026)",
+  "url": "https://www.brusselstimes.com/2245138/previous-unemployment-benefits-recipients-are-switching-to-sickness-insurance-en-masse",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 230,
+  "title": "Nombre record de maladies de longue durée, dû au relèvement de l'âge de la pension – Le Spécialiste (2026)",
+  "url": "https://www.lespecialiste.be/fr/actualites/nombre-record-de-maladies-de-longue-duree-du-au-relevement-de-l-age-de-la-pension.html",
+  "origine": "complement",
+  "type": "presse"
+ },
+ {
+  "id": 231,
+  "title": "Bulletin de connaissances n° 3 : prédiction de l'entrée en invalidité – INAMI (15/01/2026)",
+  "url": "https://www.inami.fgov.be/SiteCollectionDocuments/20260115_KC_bulletin%233_prediction_WI_VF.pdf",
+  "origine": "complement",
+  "type": "institution"
  }
 ]

@@ -33,6 +33,21 @@ essentiel:
   - "Les chercheurs relient ces lacunes à la place centrale des partis et des cabinets ministériels dans l'État belge."
 concepts: ["particratie", "cabinet-ministeriel", "greco", "ipc", "portes-tournantes"]
 lectures: ["dewinter2003", "dewinter2006", "baudewyns2022", "brans2017", "squevin2023", "mungiu2015"]
+justification: "Les mêmes recommandations du GRECO restent ouvertes depuis 2020, et le score IPC stagne à 69 en 2024 et en 2025. On ne constate ni dégradation nette ni progrès décisif."
+reponse_sources: [37, 36, 144]
+pistes:
+  - instance: "GRECO"
+    piste: "Encadrer le recrutement des membres des cabinets ministériels (vérification d'intégrité, déclaration d'intérêts)."
+    source: 6
+  - instance: "GRECO"
+    piste: "Adopter un dispositif complet sur les contacts entre lobbyistes et hautes fonctions de l'exécutif."
+    source: 6
+  - instance: "GRECO"
+    piste: "Imposer des déclarations d'avoirs et d'intérêts aux postes de direction et à risque de la police, et renforcer le contrôle interne."
+    source: 6
+  - instance: "Transparency International Belgium"
+    piste: "Créer un registre obligatoire des contacts des ministres et de leurs cabinets avec les lobbyistes."
+    source: 23
 maj: 2026-11-26
 ---
 
@@ -50,7 +65,7 @@ L'opposition va plus loin. Le PTB affirme que certains partis traditionnels tire
 
 Les failles dans l'encadrement éthique des exécutifs sont, elles, établies par des organisations indépendantes.
 
-**Transparency International.** Le score de la Belgique à l'Indice de perception de la corruption est passé de 77 sur 100 en 2016 à 73 en 2021, puis à 69 en 2024, où il est resté en 2025 [23, 39]. La section belge de l'ONG explique ce recul par plusieurs facteurs : l'absence de registre obligatoire des contacts entre lobbyistes, ministres et cabinets, une prévention insuffisante des conflits d'intérêts, les cumuls de fonctions et les « portes tournantes » entre public et privé [23, 40].
+**Transparency International.** Le score de la Belgique à l'Indice de perception de la corruption est passé de 77 sur 100 en 2016 à 73 en 2021, puis à 69 en 2024, où il est resté en 2025 [23, 39]. C'est le score le plus bas de son histoire. La Belgique se classe au 21e rang, loin derrière les Pays-Bas et le Luxembourg (78) ou l'Allemagne (77), mais devant la France (66) [177]. La section belge de l'ONG explique ce recul par plusieurs facteurs : l'absence de registre obligatoire des contacts entre lobbyistes, ministres et cabinets, une prévention insuffisante des conflits d'intérêts, les cumuls de fonctions et les « portes tournantes » entre public et privé [23, 40].
 
 **Le GRECO.** Le Groupe d'États contre la corruption du Conseil de l'Europe tient la Belgique pour non conforme dans son 3e cycle d'évaluation, et elle accumule les retards dans les 4e et 5e cycles [41]. L'addendum de novembre 2025 au deuxième rapport de conformité du 5e cycle (exécutif central et police fédérale) est sévère : seules 8 des 22 recommandations formulées en janvier 2020 sont mises en œuvre de manière satisfaisante, 10 le sont partiellement et 4 pas du tout [6, 155]. Le GRECO pointe notamment :
 

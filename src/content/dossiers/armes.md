@@ -1,7 +1,7 @@
 ---
 titre: "Exportations et transit d'armes"
 axe: environnement-international
-ordre: 16
+ordre: 19
 chapeau: "Licences wallonnes vers l'Arabie saoudite et les Émirats, transit vers Israël : la politique belge en matière d'armement fait l'objet de recours répétés devant le Conseil d'État et de critiques constantes des ONG."
 statut: persistance
 registres: [juridique, politique]
@@ -24,6 +24,15 @@ essentiel:
   - "Amnesty reproche aussi à la Belgique de mal contrôler le transit d'armes vers Israël."
 concepts: ["competences-exclusives"]
 lectures: ["popelier2015"]
+justification: "Les mêmes contentieux et critiques se répètent d'année en année, sans changement de régime de contrôle."
+reponse_sources: [121]
+pistes:
+  - instance: "GRIP"
+    piste: "Suspendre les exportations d'armes vers Israël, au nom des obligations internationales de la Belgique."
+    source: 122
+  - instance: "Amnesty International"
+    piste: "Encadrer strictement le transit d'armes et d'explosifs sur le territoire belge."
+    source: 123
 maj: 2026-11-26
 ---
 

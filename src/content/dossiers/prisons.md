@@ -1,7 +1,7 @@
 ---
 titre: "Des prisons hors la loi"
 axe: etat-de-droit
-ordre: 6
+ordre: 7
 chapeau: "Plus de 13 600 détenus pour environ 11 400 places, des centaines de personnes qui dorment au sol, des astreintes judiciaires et un rapport du CPT accablant : douze ans après l'arrêt Vasilescu, la surpopulation carcérale atteint des records."
 statut: aggravation
 registres: [juridique, controle, politique]
@@ -37,6 +37,21 @@ essentiel:
   - "Construire des places n'a jamais suffi : depuis les années 1990, la capacité augmente et la population carcérale augmente plus vite encore."
 concepts: ["detention-preventive", "grondslapers", "regulation-carcerale", "cpt", "mnp", "astreinte", "arret-pilote"]
 lectures: ["snacken2012", "dehert2012", "tange2021", "hillebrecht2014"]
+justification: "La population carcérale atteint un record historique (jusqu'à 13 800 détenus en 2026). La densité belge (114 détenus pour 100 places) dépasse nettement la médiane européenne, et le CPT a publié un rapport sévère en 2026."
+reponse_sources: [128, 129, 65]
+pistes:
+  - instance: "Conseil pénitentiaire"
+    piste: "Instaurer un mécanisme contraignant de régulation carcérale et recourir davantage aux peines alternatives."
+    source: 56
+  - instance: "Conseil central de surveillance pénitentiaire"
+    piste: "Maîtriser la population carcérale sans augmenter la capacité existante."
+    source: 168
+  - instance: "CPT"
+    piste: "Créer un mécanisme national de prévention de la torture qui couvre toutes les entités fédérées."
+    source: 127
+  - instance: "Comité des ministres du Conseil de l'Europe"
+    piste: "Adopter une stratégie globale et ambitieuse pour réduire durablement le nombre de détenus."
+    source: 125
 maj: 2026-11-26
 ---
 
@@ -50,7 +65,7 @@ La surpopulation se mesure aussi en mètres carrés : le CPT a relevé des déte
 
 La population carcérale a bondi de plus de 30 % en dix ans : environ 10 500 détenus en 2016, jusqu'à 13 800 en 2026 [125]. Le rythme s'est accéléré récemment, avec une hausse de 21 % entre 2023 et 2025 [64]. Les relevés successifs montrent 12 596 détenus au 1er janvier 2025 [3], 13 118 en juin 2025 [153], 13 537 au 1er décembre 2025 [56], puis 13 604 pour 11 388 places à la mi-septembre 2026 selon un communiqué du gouvernement wallon [57]. Une compilation citoyenne recense jusqu'à 13 730 détenus pour 11 064 places et 780 personnes dormant au sol en 2026 [55].
 
-Fin 2025, le Conseil pénitentiaire comptait déjà près de 700 *grondslapers*, des détenus qui dorment sur un matelas posé au sol. Il parlait de « catastrophe carcérale » et constatait que la loi d'urgence du 18 juillet 2025 n'avait ni développé les peines alternatives ni freiné les entrées [56]. Environ 40 % des détenus sont en détention préventive [65]. En mai 2026, le directeur de la prison de Haren a démissionné pour dénoncer une surpopulation devenue institutionnalisée [126].
+Fin 2025, le Conseil pénitentiaire comptait déjà près de 700 *grondslapers*, des détenus qui dorment sur un matelas posé au sol. Il parlait de « catastrophe carcérale » et constatait que la loi d'urgence du 18 juillet 2025 n'avait ni développé les peines alternatives ni freiné les entrées [56]. Environ 40 % des détenus sont en détention préventive [65], contre environ un sur quatre en moyenne en Europe [179]. Au 31 janvier 2025, la Belgique comptait 114 détenus pour 100 places selon les statistiques pénales du Conseil de l'Europe. Elle figure ainsi parmi les neuf systèmes en surpopulation sévère, loin de la moyenne européenne de 95 [178, 179] [@aebi2026]. En mai 2026, le directeur de la prison de Haren a démissionné pour dénoncer une surpopulation devenue institutionnalisée [126].
 
 ## Ce que disent les juridictions et les organes de contrôle
 

@@ -756,5 +756,110 @@
    "passe-colonial"
   ],
   "note": "Une histoire de la ségrégation ciblée des enfants métis : leur placement sous tutelle de l'État en violation des droits parentaux des mères, et leur institutionnalisation."
+ },
+ {
+  "id": "carlier2026",
+  "type": "rapport",
+  "auteurs": [
+   "Carlier, G."
+  ],
+  "annee": 2026,
+  "titre": "Finances publiques de la Région de Bruxelles-Capitale : trajectoire et dérapage budgétaire (2010-2024)",
+  "conteneur": "Cahiers du CERPE",
+  "numero": "122",
+  "editeur": "Université de Namur",
+  "lieu": "Namur",
+  "url": "https://clustered-www.unamur.be/sites/default/files/2026-03/Cahier%20122%20-%20Finances%20publiques%20de%20la%20R%C3%A9gion%20de%20Bruxelles-Capitale_trajectoire%20et%20d%C3%A9rapage%20budg%C3%A9taire%20%282010-2024%29.pdf",
+  "acces": "libre",
+  "discipline": "Économie publique",
+  "dossiers": [
+   "finances-bruxelloises"
+  ],
+  "note": "Retrace la trajectoire budgétaire de la Région bruxelloise de 2010 à 2024 et les sources de son dérapage, au moment où un gouvernement de plein exercice est enfin installé en 2026."
+ },
+ {
+  "id": "aebi2026",
+  "type": "rapport",
+  "auteurs": [
+   "Aebi, M. F.",
+   "Cocco, E."
+  ],
+  "annee": 2026,
+  "titre": "SPACE I – 2025. Council of Europe Annual Penal Statistics: Prison Populations",
+  "editeur": "Conseil de l'Europe / Université de Lausanne",
+  "lieu": "Strasbourg",
+  "url": "https://wp.unil.ch/space/files/2026/05/260518_rapport-space-i-2025.pdf",
+  "acces": "libre",
+  "discipline": "Criminologie",
+  "dossiers": [
+   "prisons"
+  ],
+  "note": "Les statistiques pénitentiaires annuelles du Conseil de l'Europe : 51 administrations pénitentiaires, avec la densité carcérale, la part de détention préventive et le taux d'incarcération, au 31 janvier 2025."
+ },
+ {
+  "id": "baye2026",
+  "type": "rapport",
+  "auteurs": [
+   "Baye, A.",
+   "Benyekhlef, H.",
+   "Bricteux, S.",
+   "Crepin, F.",
+   "Lafontaine, D.",
+   "Quittre, V."
+  ],
+  "annee": 2026,
+  "titre": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles",
+  "conteneur": "Cahiers des Sciences de l'éducation",
+  "numero": "49",
+  "editeur": "Université de Liège",
+  "lieu": "Liège",
+  "url": "https://orbi.uliege.be/bitstream/2268/349304/1/pisa_2025_-_cahier_sciences_education_49.pdf",
+  "acces": "libre",
+  "discipline": "Sciences de l'éducation",
+  "dossiers": [
+   "ecole"
+  ],
+  "note": "Le rapport national francophone de PISA 2025. Il relève des résultats faibles, mais davantage d'équité qu'avant et une baisse en lecture moins marquée que dans les systèmes comparables."
+ },
+ {
+  "id": "royen2026",
+  "type": "article",
+  "auteurs": [
+   "Royen, F.",
+   "Vervoort, J. N."
+  ],
+  "annee": 2026,
+  "titre": "Une lueur dans la grande nuit : retour sur la condamnation de l'État belge pour crime contre l'humanité dans l'affaire « Métis·ses »",
+  "conteneur": "Revue belge de droit international",
+  "url": "https://orbi.uliege.be/handle/2268/345242",
+  "acces": "restreint",
+  "discipline": "Droit international",
+  "dossiers": [
+   "passe-colonial"
+  ],
+  "note": "Une analyse juridique de l'arrêt du 2 décembre 2024, qui a qualifié de crime contre l'humanité l'enlèvement et la ségrégation des enfants métis par l'État belge."
+ },
+ {
+  "id": "baert2015",
+  "type": "article",
+  "auteurs": [
+   "Baert, S.",
+   "Cockx, B.",
+   "Gheyle, N.",
+   "Vandamme, C."
+  ],
+  "annee": 2015,
+  "titre": "Is There Less Discrimination in Occupations Where Recruitment Is Difficult?",
+  "conteneur": "ILR Review",
+  "volume": "68",
+  "numero": "3",
+  "pages": "467-500",
+  "doi": "10.1177/0019793915570873",
+  "acces": "restreint",
+  "discipline": "Économie du travail",
+  "dossiers": [
+   "emploi-origine"
+  ],
+  "note": "Test par correspondance sur le marché du travail des jeunes en Belgique : à profil identique, des candidats jeunes au nom à consonance turque doivent envoyer environ deux fois plus de candidatures pour être invités à un entretien dans les métiers où le recrutement est facile. La discrimination disparaît dans les métiers en pénurie."
  }
 ]

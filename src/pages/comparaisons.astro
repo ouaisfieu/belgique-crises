@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Chart from '../components/Chart.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../lib/meta';
+import comp from '../data/comparaisons.json';
+
+const dossiers = await getCollection('dossiers');
+const titre = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+---
+
+<Base title="Comparaisons internationales" current="comparaisons" index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{comp.length} indicateurs · Belgique et pays voisins</p>
+      <h1>La Belgique et ses voisins</h1>
+      <p class="lede">
+        Un constat ne prend son sens qu'en comparaison. La Belgique est-elle un cas à part, ou partage-t-elle les difficultés de ses voisins ?
+        Réponse nuancée : elle se détache nettement sur les finances publiques, la fiscalité du travail, la formation des gouvernements et la surpopulation carcérale. Elle est dans la moyenne, ou au-dessus, sur d'autres plans.
+      </p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="verdict">
+      <div><span class="kicker" style="color:var(--accent)">Cas à part</span><p>Déficit le plus élevé de la zone euro, coin fiscal le plus lourd de l'OCDE, records mondiaux de formation de gouvernement.</p></div>
+      <div><span class="kicker" style="color:var(--amber)">Moins bien que les voisins du nord et de l'est</span><p>Corruption perçue, nombre de juges, densité carcérale.</p></div>
+      <div><span class="kicker" style="color:var(--green)">Dans la moyenne ou mieux</span><p>PISA (légèrement au-dessus de la moyenne de l'OCDE). La dette reste inférieure à celle de la France.</p></div>
+    </section>
+    <p class="note legend"><i style="background:var(--accent)"></i>Belgique <i style="background:var(--amber)"></i>moyenne de référence <i style="background:var(--ink-2)"></i>autres pays</p>
+
+    <div class="grid">
+      {comp.map((c) => (
+        <article class="box" id={'c-' + c.id}>
+          <h2>{c.titre}</h2>
+          <p class="note u">{c.unite}</p>
+          <Chart ind={{ ...c, type: 'barres' } as any} />
+          <p class="lect">{c.lecture}</p>
+          <p class="note">{c.note} Sources : {c.sources.map((s, i) => <>{i > 0 && ', '}<a href={url('sources/#s' + s)} data-ref={s}>{s}</a></>)}.</p>
+          <a class="link" href={url(`dossiers/${c.dossier}/`)}>{titre[c.dossier]} →</a>
+        </article>
+      ))}
+    </div>
+
+    <section class="prose caveat">
+      <h2>Précautions de lecture</h2>
+      <ul>
+        <li><strong>Des définitions différentes.</strong> Ce qu'on appelle un « juge », une « place de prison » ou une « dépense de justice » varie d'un pays à l'autre. La CEPEJ et le Conseil de l'Europe harmonisent les données, mais pas parfaitement.</li>
+        <li><strong>Des dates différentes.</strong> Les données judiciaires portent sur 2022, les données pénitentiaires sur janvier 2025, les données budgétaires et fiscales sur 2025. La situation a pu évoluer depuis, et souvent s'aggraver en Belgique (prisons, finances).</li>
+        <li><strong>Des pays de référence choisis.</strong> La comparaison porte sur les voisins et sur l'Autriche, autre petit État fédéral. Une comparaison avec d'autres pays pourrait donner une image différente.</li>
+        <li><strong>Ce qui manque.</strong> L'exécution des décisions de justice par l'État, le cœur du diagnostic de ce site, n'est pas mesurée de façon comparable en Europe. Les arrêts de la CEDH en attente d'exécution le sont, et pourraient faire l'objet d'une prochaine mise à jour.</li>
+      </ul>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .verdict { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; padding: 2rem 0 1rem; }
+  .verdict p { margin: .4rem 0 0; font-size: 1rem; }
+  @media (max-width: 800px) { .verdict { grid-template-columns: 1fr; } }
+  .legend i { display: inline-block; width: .7rem; height: .7rem; margin: 0 .3rem 0 .9rem; vertical-align: -1px; }
+  .legend i:first-child { margin-left: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 32rem), 1fr)); gap: 1.2rem; padding-top: 1rem; }
+  .box { background: var(--card); border: 1px solid var(--rule); padding: 1.3rem; display: flex; flex-direction: column; gap: .4rem; }
+  h2 { font-family: var(--sans); font-size: 1.05rem; font-weight: 650; }
+  .u { margin: 0 0 .6rem; }
+  .lect { margin: .6rem 0 0; font-size: 1rem; line-height: 1.45; }
+  .link { font-family: var(--sans); font-size: .85rem; margin-top: auto; padding-top: .6rem; border-top: 1px solid var(--rule); text-decoration: none; }
+  .caveat { margin-top: 3rem; }
+</style>

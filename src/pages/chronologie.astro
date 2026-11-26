@@ -15,7 +15,7 @@ const annees = [...new Set(events.map((e) => e.date.slice(0, 4)))];
     <div class="wrap">
       <p class="kicker">{events.length} jalons · {annees[0]}–{annees.at(-1)}</p>
       <h1>Chronologie</h1>
-      <p class="lede">Les décisions de justice, les rapports des organes de contrôle et les tournants politiques qui structurent les seize dossiers.</p>
+      <p class="lede">Les décisions de justice, les rapports des organes de contrôle et les tournants politiques qui structurent les dix-neuf dossiers.</p>
       <div class="legend">
         {Object.entries(REGISTRES).map(([k, r]) => <span class={`lg t-${k}`}>{r.court}</span>)}
       </div>

@@ -1,7 +1,7 @@
 ---
 titre: "Narcotrafic et blanchiment : l'État à la traîne"
 axe: securite
-ordre: 8
+ordre: 9
 chapeau: "Anvers reste une porte d'entrée majeure de la cocaïne en Europe, les fusillades se multiplient à Bruxelles et le GAFI a placé la Belgique sous suivi renforcé. Magistrats et policiers dénoncent une réponse intermittente et sous-financée."
 statut: aggravation
 registres: [controle, politique]
@@ -24,6 +24,21 @@ essentiel:
   - "Les chercheurs nuancent : le pays n'est pas un « narco-État », mais la lutte contre l'argent du trafic reste nettement en retard sur la répression de rue."
 concepts: ["gafi", "ubo"]
 lectures: ["deschutter2023"]
+justification: "Le placement sous suivi renforcé du GAFI (2025) est une dégradation formelle. Les arrestations record et la violence armée à Bruxelles indiquent une pression croissante."
+reponse_sources: [76, 75, 160, 216]
+pistes:
+  - instance: "GAFI"
+    piste: "Encadrer les actifs virtuels, renforcer les contrôles des secteurs exposés (diamant) et vérifier l'exactitude du registre UBO."
+    source: 13
+  - instance: "GAFI"
+    piste: "Doter les autorités répressives et judiciaires de moyens suffisants, et augmenter saisies et confiscations."
+    source: 13
+  - instance: "Flemish Peace Institute"
+    piste: "Faire de la lutte contre le trafic d'armes à feu une priorité politique, comme le fait l'UE."
+    source: 170
+  - instance: "Les Engagés"
+    piste: "Adopter un plan national contre le narcotrafic doté de moyens pluriannuels."
+    source: 77
 maj: 2026-11-26
 ---
 
@@ -43,13 +58,15 @@ Des magistrats comme Michel Claise ou le procureur du Roi Julien Moinil, rejoint
 
 ## Le verdict du GAFI
 
-Ces faiblesses ont été sanctionnées au niveau international. À l'issue de son évaluation mutuelle publiée en 2025, le Groupe d'action financière (GAFI) a placé la Belgique sous **suivi renforcé** [13]. Il reconnaît un cadre juridique formellement complet, mais relève de sérieuses lacunes d'efficacité :
+Ces faiblesses ont été sanctionnées au niveau international. À l'issue de son évaluation mutuelle, adoptée en plénière en octobre 2025 et publiée le 16 décembre [215, 13], le Groupe d'action financière (GAFI) a placé la Belgique sous **suivi renforcé** [13]. Il reconnaît un cadre juridique formellement complet, mais relève de sérieuses lacunes d'efficacité :
 
 - un encadrement insuffisant des actifs virtuels ;
 - des moyens humains et techniques insuffisants pour contrôler les secteurs les plus exposés, comme celui des diamantaires ;
 - l'absence de vérification systématique de l'exactitude du registre des bénéficiaires effectifs (UBO) ;
 - des autorités répressives et judiciaires sous-dotées ;
 - des saisies et confiscations sans rapport avec le profil de risque du pays [13].
+
+La Belgique dispose de deux ans pour mettre en œuvre une feuille de route d'actions prioritaires. Le gouvernement a adopté à cet effet un plan d'action national pour 2026-2028 [216].
 
 Le contentieux explose. D'après le ministère public, les affaires de recel et de blanchiment ont presque quadruplé en dix ans, pour atteindre 15 496 cas sur la période 2024-2025, en hausse de 10 % [68]. Un procès pour blanchiment massif impliquant notamment 23 personnes s’est ouvert à Bruxelles [86].
 

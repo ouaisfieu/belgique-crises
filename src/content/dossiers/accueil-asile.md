@@ -1,7 +1,7 @@
 ---
 titre: "L'accueil des demandeurs d'asile : l'État contre ses propres juges"
 axe: etat-de-droit
-ordre: 5
+ordre: 6
 chapeau: "Plus de 10 000 condamnations non exécutées, deux arrêts de la CEDH, des circulaires suspendues par le Conseil d'État et la Cour constitutionnelle : la crise de l'accueil est devenue le symbole d'un État qui ne respecte plus ses propres décisions de justice."
 statut: aggravation
 registres: [juridique, politique]
@@ -37,6 +37,18 @@ essentiel:
   - "Pour les juristes, l'enjeu dépasse la politique migratoire : un gouvernement peut-il ignorer durablement les décisions de ses propres juges ?"
 concepts: ["aide-materielle", "fedasil", "execution-decisions", "arret-pilote", "comite-ministres", "astreinte", "pacte-migration", "mise-en-oeuvre"]
 lectures: ["paluku2023", "hillebrecht2014", "pressman1973"]
+justification: "La capacité du réseau diminue alors que les condamnations s'accumulent. La CEDH a constaté en avril 2026 un traitement dégradant (art. 3), ce qui est plus grave que le constat de 2023."
+reponse_sources: [132, 157, 159, 133]
+pistes:
+  - instance: "Comité des ministres du Conseil de l'Europe"
+    piste: "Augmenter durablement la capacité d'accueil et exécuter les décisions de justice."
+    source: 5
+  - instance: "Myria et IFDH"
+    piste: "Garantir un accueil conforme à la loi et renoncer aux réductions de la dotation de Fedasil."
+    source: 133
+  - instance: "Procureur général F. Van Leeuw"
+    piste: "Rétablir le principe selon lequel l'exécutif exécute les décisions de justice, faute de quoi le juge et le Parlement perdent leur raison d'être."
+    source: 209
 maj: 2026-11-26
 ---
 
@@ -50,7 +62,7 @@ Le cœur du problème est là : ces décisions de justice ne sont pas exécutée
 
 La gestion de l'accueil des demandeurs de protection internationale illustre une rupture assumée avec la légalité interne et internationale. En 2023, l'arrêt pilote *Camara c. Belgique* a constaté un manquement systémique : l'État refuse d'exécuter les jugements définitifs qui lui ordonnent d'héberger les demandeurs d'asile [5, 54]. Le 9 avril 2026, la CEDH est allée plus loin. Dans l'arrêt *M.V. et autres c. Belgique*, elle a condamné la Belgique à l'unanimité pour violation de l'article 3 de la Convention : des demandeurs d'asile avaient été laissés à la rue pendant des mois, parfois en plein hiver, sans ressources ni accès à l'hygiène [7, 130].
 
-L'ampleur du phénomène est documentée. Selon les chiffres de Fedasil communiqués à Myria et à l'Institut fédéral des droits humains (IFDH), 10 764 condamnations des tribunaux du travail ont été signifiées à l'agence entre janvier 2022 et mai 2025 sans être exécutées. Un décompte du Centre des droits de l'homme de l'UGent, qui inclut les ordonnances non signifiées, dépassait déjà 11 500 décisions inexécutées entre janvier 2022 et mai 2024 [7]. En mai 2026, 1 127 hommes seuls figuraient encore sur la liste d’attente de Fedasil [156].
+L'ampleur du phénomène est documentée. Selon les chiffres de Fedasil communiqués à Myria et à l'Institut fédéral des droits humains (IFDH), 10 764 condamnations des tribunaux du travail ont été signifiées à l'agence entre janvier 2022 et mai 2025 sans être exécutées. Un décompte du Centre des droits de l'homme de l'UGent, qui inclut les ordonnances non signifiées, dépassait déjà 11 500 décisions inexécutées entre janvier 2022 et mai 2024 [7]. Ces condamnations sont assorties d'astreintes jamais payées, dont le montant cumulé atteignait déjà 278,5 millions d'euros début 2023 [165]. La CEDH a en outre adopté plus de 2 300 mesures provisoires dans le même sens [133]. En mai 2026, 1 127 hommes seuls figuraient encore sur la liste d’attente de Fedasil [156].
 
 ## La réponse des pouvoirs publics
 

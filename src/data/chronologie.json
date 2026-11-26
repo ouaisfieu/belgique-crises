@@ -149,15 +149,28 @@
   "precision": "mois"
  },
  {
-  "date": "2025-06-27",
-  "titre": "GAFI : la Belgique sous suivi renforcé",
-  "texte": "Le rapport d'évaluation mutuelle relève de sérieuses lacunes d'efficacité dans la lutte contre le blanchiment.",
-  "dossier": "narcotrafic-blanchiment",
+  "date": "2025-06-01",
+  "titre": "S&P abaisse la note de Bruxelles à A",
+  "texte": "La note de la Région passe de A+ à A, avec perspective négative. L'agence s'inquiète de l'absence persistante de gouvernement et de la hausse de la dette.",
+  "dossier": "finances-bruxelloises",
   "type": "controle",
   "sources": [
-   13
+   191,
+   190
   ],
   "precision": "annee"
+ },
+ {
+  "date": "2025-06-13",
+  "titre": "Fitch abaisse la note de la Belgique à A+",
+  "texte": "Première des trois grandes agences à dégrader la note souveraine belge, de AA- à A+, en invoquant l'affaiblissement structurel des finances publiques.",
+  "dossier": "finances-publiques",
+  "type": "controle",
+  "sources": [
+   223,
+   188
+  ],
+  "precision": "jour"
  },
  {
   "date": "2025-07-18",
@@ -181,6 +194,18 @@
    105
   ],
   "precision": "mois"
+ },
+ {
+  "date": "2025-11-04",
+  "titre": "Femmes d'origine extra-européenne : 49 % d'emploi",
+  "texte": "L'Institut pour l'égalité des femmes et des hommes publie une analyse sur l'écart d'emploi des femmes nées hors de l'UE.",
+  "dossier": "emploi-origine",
+  "type": "controle",
+  "sources": [
+   204,
+   203
+  ],
+  "precision": "jour"
  },
  {
   "date": "2025-11-21",
@@ -217,13 +242,38 @@
   "precision": "jour"
  },
  {
+  "date": "2025-12-16",
+  "titre": "GAFI : la Belgique sous suivi renforcé",
+  "texte": "Adopté en plénière en octobre 2025 et publié le 16 décembre, le rapport d'évaluation mutuelle place la Belgique sous suivi renforcé : le cadre juridique est solide, mais l'efficacité est jugée insuffisante.",
+  "dossier": "narcotrafic-blanchiment",
+  "type": "controle",
+  "sources": [
+   13,
+   215
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-01-01",
+  "titre": "Belfius met fin à sa ligne de crédit de 500 millions pour Bruxelles",
+  "texte": "La banque retire sa ligne de crédit à la Région, alors gérée en douzièmes provisoires depuis près d'un an.",
+  "dossier": "finances-bruxelloises",
+  "type": "politique",
+  "sources": [
+   192
+  ],
+  "precision": "jour"
+ },
+ {
   "date": "2026-01-26",
-  "titre": "PNEC jugé non conforme",
-  "texte": "La Commission européenne estime que le plan énergie-climat belge ne respecte pas les trajectoires 2030.",
+  "titre": "PNEC : ambition accrue, mais insuffisante",
+  "texte": "La Commission européenne juge le plan énergie-climat final insuffisant sur les renouvelables et l'efficacité énergétique, tout en estimant que l'objectif de partage de l'effort devrait être atteint.",
   "dossier": "climat-energie",
   "type": "controle",
   "sources": [
-   25
+   210,
+   211,
+   212
   ],
   "precision": "jour"
  },
@@ -262,16 +312,53 @@
   "precision": "jour"
  },
  {
-  "date": "2026-05-15",
+  "date": "2026-04-17",
+  "titre": "Moody's dégrade la Belgique pour la première fois en 15 ans",
+  "texte": "La note passe de Aa3 à A1. L'agence doute que le gouvernement puisse prendre des mesures suffisantes pour stabiliser la dette. Les notes de la Wallonie et des Communautés suivent le 21 avril.",
+  "dossier": "finances-publiques",
+  "type": "controle",
+  "sources": [
+   186,
+   188,
+   189
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-04-24",
+  "titre": "S&P abaisse à son tour la note belge",
+  "texte": "De AA à AA-. Les trois grandes agences ont désormais dégradé la Belgique en moins d'un an.",
+  "dossier": "finances-publiques",
+  "type": "controle",
+  "sources": [
+   187
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-05-08",
+  "titre": "Record de malades de longue durée",
+  "texte": "Selon l'INAMI, 576 643 personnes sont en incapacité de travail depuis plus d'un an fin 2025, un niveau jamais atteint.",
+  "dossier": "incapacite-travail",
+  "type": "controle",
+  "sources": [
+   193,
+   194
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-05-22",
   "titre": "Cassation : l'arrêt sur les métis devient définitif",
   "texte": "La Cour de cassation confirme la condamnation de l'État pour crime contre l'humanité.",
   "dossier": "passe-colonial",
   "type": "juridique",
   "sources": [
    62,
-   118
+   118,
+   217
   ],
-  "precision": "mois"
+  "precision": "jour"
  },
  {
   "date": "2026-05-22",
@@ -331,11 +418,13 @@
  {
   "date": "2026-07-08",
   "titre": "Plainte PFAS devant le Comité européen des droits sociaux",
-  "texte": "Des juristes soutenus par ClientEarth qualifient la Belgique de territoire le plus pollué d'Europe aux PFAS.",
+  "texte": "ClientEarth saisit le Comité européen des droits sociaux pour violation du droit à la protection de la santé (art. 11 de la Charte). La réclamation n° 266/2026 est enregistrée le 9 juillet ; la décision sur la recevabilité est attendue en 2027.",
   "dossier": "pfas",
   "type": "juridique",
   "sources": [
-   114
+   114,
+   213,
+   214
   ],
   "precision": "jour"
  },

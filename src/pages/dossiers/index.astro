@@ -10,7 +10,7 @@ const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre -
 <Base title="Dossiers" current="dossiers">
   <header class="page-head">
     <div class="wrap">
-      <p class="kicker">16 dossiers · 6 axes</p>
+      <p class="kicker">{dossiers.length} dossiers · 6 axes</p>
       <h1>Les dossiers</h1>
       <p class="lede">Chaque dossier rassemble le constat chiffré, les décisions des juridictions et des organes de contrôle, les critiques politiques, la position des pouvoirs publics et ce qu'il faut surveiller.</p>
     </div>

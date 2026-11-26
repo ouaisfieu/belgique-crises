@@ -1,7 +1,7 @@
 ---
 titre: "Les réformes « Arizona » : deux fronts de critiques"
 axe: social
-ordre: 12
+ordre: 15
 chapeau: "Limitation du chômage dans le temps, réforme des pensions, nouvelles taxes sur le capital : les réformes du gouvernement De Wever sont attaquées à gauche, qui dénonce une précarisation, et à droite, qui juge les coupes publiques trop lentes."
 statut: en-suspens
 registres: [politique, controle]
@@ -24,6 +24,18 @@ essentiel:
   - "Le patronat juge à l'inverse les coupes trop lentes et les nouvelles taxes sur le capital contre-productives. Les deux critiques coexistent."
 concepts: ["indexation", "arope", "douziemes-provisoires"]
 lectures: ["cantillon2011", "cantillon2013"]
+justification: "Les premières données de l'ONEM (2026) montrent qu'environ 10 % des personnes en fin de droit retrouvent un emploi, tandis que beaucoup passent au CPAS ou à l'assurance maladie. L'effet net sur l'emploi n'est pas encore mesurable."
+reponse_sources: [37, 102, 202]
+pistes:
+  - instance: "Solidaris"
+    piste: "Garantir le maintien de la couverture soins de santé des personnes exclues du chômage."
+    source: 14
+  - instance: "Recherche (Cantillon et Van Lancker)"
+    piste: "Accompagner l'activation d'une protection des revenus adéquate et d'un accompagnement effectif."
+    bib: "cantillon2013"
+  - instance: "Accord de gouvernement"
+    piste: "Refinancer les pouvoirs locaux et les CPAS pour absorber l'impact des réformes."
+    source: 37
 maj: 2026-11-26
 ---
 
@@ -45,6 +57,12 @@ Les syndicats, les mutualités et l'opposition de gauche dénoncent une réforme
 - **Pensions.** La réforme prévoit plusieurs mesures : un report de trois mois de l'indexation après dépassement de l'indice-pivot, un plafonnement des pensions supérieures à 5 250 euros, la suppression du régime de chômage avec complément d'entreprise (sauf motifs médicaux ou restructurations antérieures) et un alignement progressif du calcul des pensions de fonctionnaires sur 1/60e. En mai 2026 s'y est ajoutée une « indexation en centimes », qui plafonne à 40 euros brut par mois la hausse lors de deux indexations pour les pensions de plus de 2 000 euros [47, 104, 108]. Ces mesures freinent le coût du vieillissement, contenu à +1,5 point de PIB entre 2025 et 2050 selon le Comité d'étude sur le vieillissement, mais elles font baisser le niveau de vie relatif des futurs pensionnés, en particulier des fonctionnaires [47, 106, 107].
 
 Ces mesures, avec les sanctions visant les malades de longue durée et les économies bruxelloises du gouvernement Dilliès (dénoncées par le PTB comme un plan d'austérité d'un milliard d'euros [30]), ont déclenché des grèves et des manifestations nationales à répétition. Entre 80 000 et 100 000 personnes ont défilé en mars 2026, entre 40 000 et 75 000 lors de la grève générale du 12 mai [149], et une nouvelle manifestation nationale en front commun a eu lieu le 23 novembre 2026 [142, 148]. Les syndicats reprochent au Premier ministre d'avoir rompu le dialogue avec eux [17].
+
+## Les premiers effets mesurés
+
+Le monitoring de l'ONEM permet, pour la première fois, de mesurer ce que deviennent les personnes concernées. Entre décembre 2025 et juin 2026, le nombre de personnes relevant du régime transitoire a baissé de 48,2 %, et 99 144 personnes ont atteint la fin de leur droit (87 788 au chômage, 11 356 en allocations d'insertion) [227]. Le bilan détaillé à fin mars 2026 porte sur 37 295 sorties en fin de droit. Seuls 10 % environ de ces personnes avaient retrouvé un emploi, près de 9 % avaient basculé vers l'assurance maladie, et 15 530 étaient entrées au revenu d'intégration des CPAS [226]. Les sorties « spontanées », avant la date de fin de droit, se faisaient en revanche majoritairement vers l'emploi [226].
+
+Ces chiffres sont provisoires. Une partie des personnes peut retrouver un emploi plus tard. Ils confirment toutefois deux effets annoncés par les critiques : un transfert de charge vers les CPAS, financés par les communes, et vers l'assurance maladie (voir [Plus d'un demi-million de malades de longue durée](../incapacite-travail/)) [228].
 
 ## Le front patronal et libéral : trop de taxes, pas assez de coupes
 

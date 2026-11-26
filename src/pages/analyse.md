@@ -3,13 +3,13 @@ layout: ../layouts/Essay.astro
 titre: "Un État riche en crise d'exécution"
 kicker: "Analyse transversale"
 nav: analyse
-chapeau: "Pourquoi un pays qui dépense plus que la moyenne européenne peine-t-il à exécuter ses propres lois et décisions de justice ? Quatre grilles de lecture issues de la recherche, confrontées aux seize dossiers."
+chapeau: "Pourquoi un pays qui dépense plus que la moyenne européenne peine-t-il à exécuter ses propres lois et décisions de justice ? Quatre grilles de lecture issues de la recherche, confrontées aux dix-neuf dossiers."
 lecture: "Lecture : 15 minutes. Chaque section s'ouvre par un résumé en clair ; les références entre parenthèses renvoient à la bibliographie scientifique, les chiffres en exposant aux sources numérotées."
 ---
 
 ## La question
 
-Les seize dossiers de ce site décrivent des problèmes très différents : des prisons surpeuplées, des demandeurs d'asile à la rue, un déficit public persistant, des PFAS dans le sang de riverains, des recommandations anticorruption restées lettre morte. Pris un à un, chacun a ses causes propres. Mis côte à côte, ils présentent pourtant un air de famille.
+Les dix-neuf dossiers de ce site décrivent des problèmes très différents : des prisons surpeuplées, des demandeurs d'asile à la rue, un déficit public persistant, des PFAS dans le sang de riverains, des recommandations anticorruption restées lettre morte. Pris un à un, chacun a ses causes propres. Mis côte à côte, ils présentent pourtant un air de famille.
 
 > **En clair.** Dans presque tous les dossiers, le problème n'est pas l'absence de règle ni de constat. La loi existe, le juge a tranché, l'organe de contrôle a recommandé. C'est le passage à l'acte qui échoue.
 
@@ -53,7 +53,7 @@ Le fédéralisme belge multiplie ces acteurs d'une manière particulière. Il s'
 | Dossier | Ce qui doit être coordonné | Indice d'échec de coordination |
 |---|---|---|
 | Finances publiques | Effort budgétaire entre fédéral, Régions et Communautés | Accord de coopération de 2013 inappliqué [@broquet2025] |
-| Climat | Objectifs et mesures de quatre gouvernements | Pas de loi climat fédérale ; PNEC jugé non conforme [20, 25] |
+| Climat | Objectifs et mesures de quatre gouvernements | Pas de loi climat fédérale ; PNEC jugé insuffisant sur les renouvelables et l'efficacité [20, 210] |
 | Prévention de la torture | Mécanisme couvrant toutes les entités | Toujours absent selon le CPT [65] |
 | Armes | Licences régionales, contrôles fédéraux | Pratiques divergentes, contentieux répétés [121, 124] |
 

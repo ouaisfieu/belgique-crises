@@ -1,8 +1,8 @@
 ---
 titre: "Climat et énergie : condamnée, mais toujours en retard"
 axe: environnement-international
-ordre: 13
-chapeau: "Condamnée en justice pour inaction climatique, recalée par la Commission européenne sur son plan énergie-climat et contrainte de prolonger deux réacteurs nucléaires : la Belgique accumule les retards de mise en œuvre."
+ordre: 16
+chapeau: "Condamnée en justice pour inaction climatique, jugée insuffisante par la Commission européenne sur les renouvelables et l’efficacité énergétique et contrainte de prolonger deux réacteurs nucléaires : la Belgique accumule les retards de mise en œuvre."
 statut: persistance
 registres: [juridique, controle]
 chiffre:
@@ -16,8 +16,8 @@ verdicts:
     source: 8
   - instance: "Commission européenne"
     date: "26 janv. 2026"
-    constat: "Le PNEC 2025 n'est pas conforme aux trajectoires 2030, ni pour les renouvelables ni pour la consommation d'énergie primaire."
-    source: 25
+    constat: "Le PNEC final montre une ambition accrue, mais reste insuffisant sur les renouvelables et l'efficacité énergétique. Le partage de l'effort (ESR) devrait en revanche être respecté."
+    source: 210
   - instance: "Cour constitutionnelle"
     date: "2025"
     constat: "Suspend l'ordonnance bruxelloise qui reportait le durcissement de la zone de basses émissions (arrêt n° 115/2025)."
@@ -32,6 +32,15 @@ essentiel:
   - "La politique climatique est éclatée entre quatre gouvernements (fédéral, Flandre, Wallonie, Bruxelles), sans loi climat commune."
 concepts: ["effort-sharing", "pnec", "competences-exclusives", "accord-cooperation", "mise-en-oeuvre"]
 lectures: ["petel2024", "lefebve2023", "swenden2006", "pressman1973"]
+justification: "Le constat judiciaire de 2023 n'est pas exécuté. La Commission juge le PNEC final insuffisant sur les renouvelables et l'efficacité, tout en reconnaissant une ambition accrue. Le tableau d'ensemble évolue peu."
+reponse_sources: [113, 210, 212]
+pistes:
+  - instance: "Commission européenne"
+    piste: "Renforcer les politiques en matière de renouvelables, d'efficacité énergétique et de transports, et mieux les chiffrer."
+    source: 210
+  - instance: "Cour d'appel de Bruxelles"
+    piste: "Réduire les émissions d'au moins 55 % en 2030 par rapport à 1990 (injonction à l'État fédéral et aux Régions flamande et bruxelloise)."
+    source: 171
 maj: 2026-11-26
 ---
 
@@ -45,7 +54,7 @@ En Belgique, la politique climatique n'appartient à personne en particulier : l
 
 Dans l'« Affaire Climat », le tribunal de première instance francophone de Bruxelles en juin 2021, puis la cour d'appel le 30 novembre 2023, ont donné raison à l'ASBL Klimaatzaak et à 58 000 citoyens. Les juges ont reconnu que l'insuffisance des politiques fédérale et régionales constituait une faute civile et une atteinte aux droits humains [8, 111, 112].
 
-L'inertie persiste pourtant. Le 26 janvier 2026, la Commission européenne a jugé la mise à jour finale du Plan national énergie-climat (PNEC 2025) non conforme aux trajectoires européennes pour 2030. Ni la part des énergies renouvelables ni la consommation d'énergie primaire ne sont au niveau attendu : 41,3 Mtep projetées, contre environ 34 Mtep. La Commission pointe aussi des politiques insuffisamment chiffrées et un suivi défaillant [25]. Le règlement européen *Effort Sharing* impose à la Belgique de réduire ses émissions de 47 % d'ici 2030 par rapport à 2005. Or le Bureau fédéral du Plan n'anticipe qu'une baisse de 11 % dans les transports [20]. Le Baromètre fédéral de la transition de novembre 2026 confirme un rythme trop lent pour atteindre la neutralité climatique en 2050 [25].
+L'exécution reste en retard sur plusieurs fronts. Le 26 janvier 2026, la Commission européenne a publié son évaluation de la version finale du Plan national énergie-climat (PNEC). Elle y reconnaît une ambition accrue, mais juge le plan encore insuffisant sur les énergies renouvelables et l'efficacité énergétique, et demande des efforts supplémentaires, notamment dans les transports [210, 211]. Selon la même évaluation, la Belgique devrait cette fois respecter ses obligations au titre du partage de l'effort (ESR) [212]. Le rapport de travail à l'origine de ce site qualifiait ce plan de « non conforme » ; cette formulation était trop forte et a été corrigée (voir l'[autocritique](../../autocritique/)). Le règlement européen *Effort Sharing* impose à la Belgique de réduire ses émissions de 47 % d'ici 2030 par rapport à 2005. Or le Bureau fédéral du Plan n'anticipe qu'une baisse de 11 % dans les transports [20]. Le Baromètre fédéral de la transition de novembre 2026 confirme un rythme trop lent pour atteindre la neutralité climatique en 2050 [25].
 
 ## Les reculs locaux censurés
 

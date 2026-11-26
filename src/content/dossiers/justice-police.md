@@ -1,7 +1,7 @@
 ---
 titre: "Une justice sous-dotée, une police sous surveillance"
 axe: etat-de-droit
-ordre: 7
+ordre: 8
 chapeau: "Peu de juges, peu de procureurs, des dossiers encore largement sur papier et un arriéré qui ne se résorbe pas. Du côté de la police, les instances internationales dénoncent le profilage ethnique et la faiblesse du contrôle."
 statut: persistance
 registres: [controle, juridique]
@@ -32,6 +32,18 @@ essentiel:
   - "Du côté de la police, les instances de l'ONU et les associations dénoncent les contrôles au faciès et la faiblesse du contrôle interne."
 concepts: ["detention-preventive", "greco", "mise-en-oeuvre"]
 lectures: ["pressman1973", "popelier2015"]
+justification: "Les écarts de moyens humains avec l'Europe sont stables d'un cycle CEPEJ à l'autre. Aucun signal récent n'indique d'amélioration ou de dégradation nette."
+reponse_sources: [21, 68]
+pistes:
+  - instance: "CERD (ONU)"
+    piste: "Enregistrer systématiquement les contrôles d'identité et adopter une politique préventive contre le profilage ethnique."
+    source: 70
+  - instance: "GRECO"
+    piste: "Renforcer le contrôle interne de la police fédérale."
+    source: 6
+  - instance: "Recherche (ULiège)"
+    piste: "Budgétiser de façon pérenne la maintenance informatique de la justice et réduire la dépendance aux prestataires privés."
+    source: 69
 maj: 2026-11-26
 ---
 
@@ -43,7 +55,7 @@ Le paradoxe belge (beaucoup d'argent, peu de magistrats) s'explique en partie pa
 
 ## Le constat
 
-Selon le cycle d'évaluation 2024 de la CEPEJ, qui porte sur les données 2022, la Belgique consacre 0,22 % de son PIB à son système judiciaire, contre 0,31 % en moyenne en Europe. Ramenée au nombre d'habitants, la dépense est pourtant plus élevée : 102,5 euros par habitant contre 85,4 euros [21]. Cet écart apparent cache un sous-effectif marqué. Le pays ne compte que 14,4 juges et 7,5 procureurs pour 100 000 habitants, contre respectivement 22 et 12 en moyenne européenne [21]. Les tribunaux traitent à peu près autant d'affaires qu'ils en reçoivent, mais ne parviennent pas à réduire le stock accumulé [21].
+Selon le cycle d'évaluation 2024 de la CEPEJ, qui porte sur les données 2022, la Belgique consacre 0,22 % de son PIB à son système judiciaire, contre 0,31 % en moyenne en Europe. Ramenée au nombre d'habitants, la dépense est pourtant plus élevée : 102,5 euros par habitant contre 85,4 euros [21]. Cet écart apparent cache un sous-effectif marqué. Le pays ne compte que 14,4 juges et 7,5 procureurs pour 100 000 habitants, contre respectivement 22 et 12 en moyenne européenne [21]. Chez les voisins, l'Allemagne compte 24,7 juges pour 100 000 habitants, le Luxembourg 35,1 et la France 11,3 [181]. Pour la part du PIB consacrée à la justice, la Belgique (0,22 %) se situe entre la France (0,20 %) et les Pays-Bas (0,26 %), loin de l'Allemagne (0,30 %) [180]. Les tribunaux traitent à peu près autant d'affaires qu'ils en reçoivent, mais ne parviennent pas à réduire le stock accumulé [21].
 
 La numérisation est en retard. L'usage des technologies de l'information reste inférieur à la moyenne européenne [21], et la justice fonctionne encore largement sur papier [68]. Une analyse publiée en mars 2026 par une chercheuse de l'Université de Liège décrit les dérives de cette gouvernance numérique. Les projets informatiques sont financés par à-coups, au rythme de cycles politiques courts, et dépendent de prestataires privés sans budget durable pour la maintenance. Ces fragilités menacent l'indépendance des juridictions, un risque sur lequel la Cour des comptes a aussi alerté [69].
 

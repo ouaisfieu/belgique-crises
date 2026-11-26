@@ -1,6 +1,6 @@
 ---
 // Build-time SVG chart: no client JavaScript.
-interface Point { label: string; valeur?: number; valeurs?: number[]; accent?: boolean; positif?: boolean }
+interface Point { label: string; valeur?: number; valeurs?: number[]; accent?: boolean; positif?: boolean; ref?: boolean }
 interface Props {
   ind: {
     id: string;
@@ -15,14 +15,14 @@ interface Props {
 }
 const { ind } = Astro.props;
 const fmt = (n: number) => n.toLocaleString('fr-BE', { maximumFractionDigits: 1 });
-const fill = (p: Point) => (p.accent ? 'var(--accent)' : p.positif ? 'var(--green)' : 'var(--ink-2)');
+const fill = (p: Point) => (p.accent ? 'var(--accent)' : p.positif ? 'var(--green)' : p.ref ? 'var(--amber)' : 'var(--ink-2)');
 
 let svg = '';
 const W = 600;
 
 if (ind.type === 'barres') {
   const rowH = 34;
-  const labelW = 150;
+  const labelW = 170;
   const valW = 64;
   const H = ind.series.length * rowH + 8;
   const max = Math.max(...ind.series.map((s) => s.valeur ?? 0));

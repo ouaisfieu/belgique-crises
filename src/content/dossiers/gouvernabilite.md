@@ -29,6 +29,21 @@ essentiel:
   - "Les politologues expliquent ces blocages par le nombre de partis à mettre d'accord, la séparation des systèmes de partis du nord et du sud, et des règles conçues pour éviter qu'une communauté impose sa volonté à l'autre."
 concepts: ["affaires-courantes", "douziemes-provisoires", "consociativisme", "acteurs-de-veto", "vetocratie", "federalisme-centrifuge", "majorite-speciale", "revision-constitution"]
 lectures: ["deschouwer2026", "dumont2021", "dewinter2022", "swenden2006", "popelier2015", "tsebelis2002"]
+justification: "Deux indicateurs se sont détériorés en 2025-2026 : un record de formation à Bruxelles et une deuxième année consécutive sans budget fédéral voté. Le Palais a dû intervenir à trois reprises en novembre 2026."
+reponse_sources: [142, 136, 137]
+pistes:
+  - instance: "Banque nationale de Belgique"
+    piste: "Instaurer un cadre budgétaire national contraignant entre tous les niveaux de pouvoir."
+    source: 19
+  - instance: "PS, Ecolo et PTB"
+    piste: "Remplacer le Sénat par une assemblée citoyenne plutôt que de le supprimer purement et simplement."
+    source: 136
+  - instance: "MR et Les Engagés"
+    piste: "Garantir une représentation germanophone et associer les entités fédérées avant de supprimer le Sénat."
+    source: 34
+  - instance: "Recherche (Baudewyns et al.)"
+    piste: "Expérimenter des innovations démocratiques (assemblées délibératives, initiatives citoyennes) comme contrepoids à la particratie."
+    bib: "baudewyns2022"
 maj: 2026-11-26
 ---
 
@@ -40,7 +55,7 @@ Pour former une majorité, il faut donc mettre d'accord des partis qui ne renden
 
 ## Le constat
 
-La répartition des compétences entre l'État fédéral, trois régions et trois communautés, combinée à des systèmes de partis séparés au nord et au sud, rend la formation des majorités longue et fragile. L'épisode le plus marquant de la période récente s'est joué à Bruxelles. Après les élections régionales de 2024, les partis n'ont pas réussi à s'accorder sur une coalition : le gouvernement Vervoort III est resté en affaires courantes pendant plus de 600 jours. Un accord a finalement été conclu le 8 février 2026, et le gouvernement Dilliès a prêté serment 615 jours après le scrutin, un record dans l'histoire politique belge [18].
+La répartition des compétences entre l'État fédéral, trois régions et trois communautés, combinée à des systèmes de partis séparés au nord et au sud, rend la formation des majorités longue et fragile. L'épisode le plus marquant de la période récente s'est joué à Bruxelles. Après les élections régionales de 2024, les partis n'ont pas réussi à s'accorder sur une coalition : le gouvernement Vervoort III est resté en affaires courantes pendant plus de 600 jours. Un accord a finalement été conclu le 8 février 2026, et le gouvernement Dilliès a prêté serment 615 jours après le scrutin, un record dans l'histoire politique belge [18]. À titre de comparaison, le record néerlandais de 2017 était de 225 jours, et la formation allemande la plus longue de l'après-guerre a duré 171 jours (2017-2018) [183, 184]. Au fédéral, la Belgique détient déjà le record mondial (541 jours en 2010-2011) et a connu une autre formation de 494 jours en 2019-2020 [185].
 
 Le niveau fédéral connaît à son tour une crise ouverte. Faute d'accord au sein de la coalition « Arizona », le Premier ministre a confirmé le 5 novembre 2026 que l'année 2027 commencerait sous le régime des douzièmes provisoires, et il a lui-même parlé d'« échec cuisant » [139, 151]. C'est la deuxième année de suite que le pays démarre sans budget voté. Le Roi a refusé sa démission le 6 novembre et lui a demandé de reprendre immédiatement les discussions [140]. Le 16 novembre, Vooruit a rejeté la proposition sur la table alors que les quatre autres partenaires l'acceptaient [141]. Le 23 novembre, jour de manifestation nationale, Bart De Wever s'est donné jusqu'à la fin de l'année. Sans accord d'ici là, a-t-il prévenu, son gouvernement ne pourra plus gouverner [142].
 

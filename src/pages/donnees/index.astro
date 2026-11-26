@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/meta';
+import sources from '../../data/sources.json';
+import bib from '../../data/bibliographie.json';
+import chrono from '../../data/chronologie.json';
+import audit from '../../data/audit.json';
+const files = [
+  ['dossiers.json', 'Dossiers (texte intégral, métadonnées, verdicts, pistes)', 'JSON', '19 dossiers'],
+  ['sources.csv', 'Sources numérotées, avec leur type', 'CSV', `${sources.length} lignes`],
+  ['bibliographie.csv', 'Bibliographie scientifique', 'CSV', `${bib.length} lignes`],
+  ['chronologie.csv', 'Jalons datés', 'CSV', `${chrono.length} lignes`],
+  ['indicateurs.csv', 'Séries chiffrées et comparaisons internationales', 'CSV', 'format long'],
+  ['audit.csv', 'Audit de vérification des affirmations clés', 'CSV', `${audit.length} lignes`],
+];
+---
+<Base title="Données ouvertes">
+  <header class="page-head"><div class="wrap">
+    <p class="kicker">Réutilisation libre · CC BY-SA 4.0</p>
+    <h1>Données ouvertes</h1>
+    <p class="lede">Toutes les données du site sont téléchargeables, pour vérifier, réutiliser ou prolonger le travail : journalisme, enseignement, recherche, plaidoyer.</p>
+  </div></header>
+  <div class="wrap" style="max-width:52rem;padding-top:1.5rem">
+    <table class="files">
+      <thead><tr><th>Fichier</th><th>Contenu</th><th>Format</th><th>Taille</th></tr></thead>
+      <tbody>
+        {files.map(([f, d, fmt, n]) => <tr><td><a class="mono" href={url('donnees/' + f)} download>{f}</a></td><td>{d}</td><td>{fmt}</td><td class="note">{n}</td></tr>)}
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:1.5rem">Les fichiers CSV sont encodés en UTF-8 avec BOM (lisibles directement dans Excel ou LibreOffice). Les listes sont séparées par des points-virgules. Les sources du code et des données se trouvent sur <a href="https://github.com/ouaisfieu/belgique-crises">GitHub</a>.</p>
+  </div>
+</Base>
+<style>
+  .files { font-family: var(--sans); font-size: .92rem; }
+  .files th, .files td { text-align: left; padding: .7rem .8rem .7rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .files th { border-bottom: 1px solid var(--ink); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
+</style>

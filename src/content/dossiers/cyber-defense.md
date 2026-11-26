@@ -1,7 +1,7 @@
 ---
 titre: "Cybersécurité et défense : rattraper le retard"
 axe: securite
-ordre: 9
+ordre: 10
 chapeau: "Longtemps avant-dernière de l'OTAN pour son effort de défense, la Belgique a augmenté ses dépenses militaires plus vite que tout autre pays de l'UE. Ce rattrapage alimente une nouvelle contestation, alors que la cybersécurité de l'État fédéral reste en retard."
 statut: en-suspens
 registres: [controle, politique]
@@ -28,6 +28,15 @@ essentiel:
   - "Côté cybersécurité, la Cour des comptes doute que l'administration fédérale soit prête pour les nouvelles obligations européennes d'avril 2027."
 concepts: ["nis2"]
 lectures: ["tsebelis2002"]
+justification: "Le rattrapage budgétaire de la défense est engagé, mais son financement dépend du budget 2027, non voté. La conformité NIS2 se joue en avril 2027 : l'issue reste ouverte."
+reponse_sources: [79, 84, 37]
+pistes:
+  - instance: "Cour des comptes"
+    piste: "Donner au Centre pour la Cybersécurité Belgique tous les outils nécessaires à l'exercice de ses compétences."
+    source: 80
+  - instance: "Organisations pacifistes"
+    piste: "Ouvrir un débat parlementaire sur l'arbitrage entre dépenses militaires et dépenses sociales."
+    source: 146
 maj: 2026-11-26
 ---
 

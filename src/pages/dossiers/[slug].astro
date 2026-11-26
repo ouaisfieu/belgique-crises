@@ -13,25 +13,26 @@ export async function getStaticPaths() {
   const all = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
   return all.map((d, i) => ({
     params: { slug: d.id },
-    props: { d, prev: all[i - 1] ?? null, next: all[i + 1] ?? null },
+    props: { d, prev: all[i - 1] ?? null, next: all[i + 1] ?? null, total: all.length },
   }));
 }
 
-const { d, prev, next } = Astro.props;
+const { d, prev, next, total } = Astro.props;
 const { Content, headings } = await render(d);
 const data = d.data;
 const axe = AXES[data.axe];
 const st = STATUTS[data.statut];
 const body = d.body ?? '';
-const yamlRefs = [data.chiffre.source, ...data.verdicts.map((v) => v.source)];
+const yamlRefs = [data.chiffre.source, ...data.verdicts.map((v) => v.source), ...data.reponse_sources, ...data.pistes.map((p) => p.source).filter((x): x is number => typeof x === 'number')];
 const refs = [...new Set([...refsIn(body), ...yamlRefs, ...refsIn(data.reponse)])].sort((a, b) => a - b);
 const srcMap = new Map(sources.map((s) => [s.id, s]));
 const charts = indicateurs.filter((i) => i.dossier === d.id);
 const events = chrono.filter((e) => e.dossier === d.id).sort((a, b) => a.date.localeCompare(b.date));
 const toc = headings.filter((h) => h.depth === 2);
 const bibMap = new Map(bibliographie.map((b) => [b.id, b]));
+const pisteBibs = data.pistes.map((p) => p.bib).filter(Boolean) as string[];
 const bibCited = [...new Set([...(body.matchAll(/\[@([^\]]+)\]/g))].flatMap((m) => m[1].split(';').map((x) => x.trim().replace(/^@/, '').split(',')[0])))];
-const lectures = [...new Set([...data.lectures, ...bibCited])].map((k) => bibMap.get(k)).filter(Boolean);
+const lectures = [...new Set([...data.lectures, ...bibCited, ...pisteBibs])].map((k) => bibMap.get(k)).filter(Boolean);
 const concepts = data.concepts.map((k) => lexique.find((l) => l.id === k)).filter(Boolean);
 const profil = Object.entries(TYPES)
   .map(([k, v]) => ({ k, ...v, n: refs.filter((r) => srcMap.get(r)?.type === k).length }))
@@ -39,6 +40,7 @@ const profil = Object.entries(TYPES)
 const totalProfil = profil.reduce((a, b) => a + b.n, 0);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const citation = `« ${data.titre} », Belgique, état des crises, mis à jour le ${formatDate(data.maj.toISOString().slice(0, 10))}. ${pageUrl}`;
+const refsSup = (ns: number[]) => ns.length ? `<sup class="ref">${ns.map((n) => `<a href="${url("sources/#s" + n)}" data-ref="${n}">${n}</a>`).join('<span class="sep">,</span>')}</sup>` : '';
 const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" data-ref="${n}">${n}</a></sup>`;
 ---
 
@@ -47,13 +49,19 @@ const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" 
     <header class="head">
       <div class="wrap">
         <p class="kicker crumbs">
-          <a href={url('dossiers/')}>Dossiers</a> / <span data-pagefind-meta="axe">{axe.label}</span> / <span class="mono">{String(data.ordre).padStart(2, '0')} sur 16</span>
+          <a href={url('dossiers/')}>Dossiers</a> / <span data-pagefind-meta="axe">{axe.label}</span> / <span class="mono">{String(data.ordre).padStart(2, '0')} sur {total}</span>
         </p>
         <h1 data-pagefind-meta="title">{data.titre}</h1>
         <p class="lede">{data.chapeau}</p>
         <div class="meta">
           <span class={`badge st-${data.statut}`} title={st.desc}>{st.label}</span>
           {data.registres.map((r) => <span class="chip" title={REGISTRES[r].desc}>{REGISTRES[r].label}</span>)}
+          {data.justification && (
+            <details class="why">
+              <summary>Pourquoi « {st.label.toLowerCase()} » ?</summary>
+              <p>{data.justification} <a href={url('methode/#statuts')}>Critères</a></p>
+            </details>
+          )}
           <span class="note">Mis à jour le {formatDate(data.maj.toISOString().slice(0, 10))} · {readingTime(body)} min de lecture</span>
         </div>
       </div>
@@ -74,6 +82,7 @@ const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" 
             {data.verdicts.length > 0 && <li><a href="#v-title">Les instances</a></li>}
             {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
             <li><a href="#position">En bref : position officielle</a></li>
+            {data.pistes.length > 0 && <li><a href="#pistes">Pistes de réforme</a></li>}
             <li><a href="#sources-dossier">Sources</a></li>
           </ol>
         </nav>
@@ -117,8 +126,24 @@ const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" 
 
         <section class="reponse" id="position">
           <h2 class="kicker">La position des pouvoirs publics</h2>
-          <p>{data.reponse}</p>
+          <p>{data.reponse}<Fragment set:html={refsSup(data.reponse_sources)} /></p>
+          {data.reponse_sources.length === 0 && <p class="note">Position non sourcée : synthèse éditoriale des mesures connues.</p>}
         </section>
+
+        {data.pistes.length > 0 && (
+          <section class="pistes" id="pistes">
+            <h2 class="kicker">Pistes de réforme proposées</h2>
+            <p class="note">Ces propositions viennent des instances et acteurs cités. Ce site ne les reprend pas à son compte.</p>
+            <ul>
+              {data.pistes.map((p) => (
+                <li>
+                  <strong>{p.instance}</strong>
+                  <span>{p.piste}{p.source && <Fragment set:html={ref(p.source)} />}{p.bib && bibMap.get(p.bib) && <span class="cite"> (<a href={url('bibliographie/#' + p.bib)} data-bib={p.bib}>{shortAuthors(bibMap.get(p.bib))}, {bibMap.get(p.bib)!.annee}</a>)</span>}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
 
       <aside class="side" data-pagefind-ignore>
@@ -171,7 +196,7 @@ const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" 
     </div>
 
     <section class="wrap srcs" id="sources-dossier" data-pagefind-ignore>
-      <div class="rule-title"><h2>Sources de ce dossier</h2><span class="note">{refs.length} références · {lectures.length} travaux scientifiques</span></div>
+      <div class="rule-title"><h2>Sources de ce dossier</h2><span class="note">{refs.length} références · {lectures.length} {lectures.length > 1 ? 'travaux scientifiques' : 'travail scientifique'}</span></div>
       <div class="profil">
         <p class="kicker">Profil des sources</p>
         <div class="bar" role="img" aria-label={profil.map((p) => `${p.label} : ${p.n}`).join(', ')}>
@@ -220,6 +245,14 @@ const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" 
 </script>
 
 <style>
+  .why { font-family: var(--sans); font-size: .82rem; color: var(--ink-2); }
+  .why summary { cursor: pointer; text-decoration: underline dotted; }
+  .why p { max-width: 40rem; margin: .4rem 0 0; background: var(--card); border: 1px solid var(--rule); padding: .6rem .8rem; line-height: 1.45; }
+  .pistes { max-width: var(--measure); margin-top: 2rem; border-top: 3px solid var(--green); padding-top: 1rem; }
+  .pistes ul { list-style: none; padding: 0; margin: .8rem 0 0; display: grid; gap: .8rem; }
+  .pistes li { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding-bottom: .8rem; border-bottom: 1px solid var(--rule); font-size: 1rem; line-height: 1.45; }
+  .pistes strong { font-family: var(--sans); font-size: .85rem; }
+  @media (max-width: 560px) { .pistes li { grid-template-columns: 1fr; gap: .2rem; } }
   .essentiel { max-width: var(--measure); background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--ink); padding: 1.1rem 1.3rem .4rem; margin-bottom: 1.5rem; }
   .essentiel ol { margin: .7rem 0 .8rem; padding-left: 1.3rem; display: grid; gap: .55rem; font-size: 1.08rem; line-height: 1.5; }
   .essentiel li::marker { font-family: var(--mono); color: var(--accent); font-size: .9em; }

@@ -1,0 +1,121 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, MAJ } from '../lib/meta';
+import audit from '../data/audit.json';
+import sources from '../data/sources.json';
+
+const dossiers = await getCollection('dossiers');
+const titre = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+const V = {
+  confirme: { label: 'Confirmé', c: 'var(--green)' },
+  precise: { label: 'Confirmé et précisé', c: 'var(--green)' },
+  recoupe: { label: 'Recoupé partiellement', c: 'var(--amber)' },
+  corrige: { label: 'Corrigé', c: 'var(--accent)' },
+  ajoute: { label: 'Omission comblée', c: 'var(--blue)' },
+  'non-verifie': { label: 'Non vérifié', c: 'var(--muted)' },
+} as const;
+const count = (k: string) => audit.filter((a) => a.verdict === k).length;
+const nInst = sources.filter((s) => ['institution', 'international', 'juridiction', 'recherche'].includes(s.type)).length;
+---
+
+<Base title="Autocritique et audit" current="methode" index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">Transparence · {MAJ}</p>
+      <h1>Autocritique</h1>
+      <p class="lede">
+        Un observatoire qui critique l'État doit s'appliquer la même exigence. Cette page dresse la liste des failles de la première version du site,
+        présente ce qui a été corrigé et dit franchement ce qui reste fragile.
+      </p>
+    </div>
+  </header>
+
+  <div class="wrap prose" style="padding-top:1rem;max-width:52rem">
+    <h2>Les failles de la première version</h2>
+    <ol class="failles">
+      <li>
+        <strong>Une base de travail non vérifiée.</strong> La première version reprenait largement un rapport de synthèse dont plusieurs notes ne correspondaient pas à leur source.
+        <span class="fix">Fait : un audit de {audit.length} affirmations clés (ci-dessous), avec {count('corrige')} corrections et {count('ajoute')} omissions comblées.</span>
+      </li>
+      <li>
+        <strong>Aucune comparaison internationale.</strong> Dire que la Belgique va mal n'a de sens que par rapport à d'autres pays.
+        <span class="fix">Fait : une page de <a href={url('comparaisons/')}>comparaisons</a> sur 9 indicateurs. Elle montre que la Belgique est un cas à part sur certains plans, mais pas sur tous.</span>
+      </li>
+      <li>
+        <strong>Des « statuts » subjectifs.</strong> Les étiquettes « en aggravation » ou « persistant » n'avaient pas de critères explicites.
+        <span class="fix">Fait : des <a href={url('methode/#statuts')}>critères écrits</a>, et une justification propre à chaque dossier.</span>
+      </li>
+      <li>
+        <strong>Des positions officielles non sourcées.</strong> L'encadré « position des pouvoirs publics » était souvent une synthèse sans référence.
+        <span class="fix">Fait : chaque position est sourcée. Quand elle ne peut pas l'être, le dossier le signale.</span>
+      </li>
+      <li>
+        <strong>Des angles morts.</strong> Certains sujets majeurs manquaient : la crise financière bruxelloise, les malades de longue durée, l'écart d'emploi selon l'origine.
+        <span class="fix">Fait : trois nouveaux dossiers.</span>
+      </li>
+      <li>
+        <strong>Critiquer sans proposer.</strong> Le site décrivait les problèmes sans dire ce que les instances recommandent.
+        <span class="fix">Fait : chaque dossier présente les pistes de réforme formulées par les instances et acteurs cités, en précisant qui les propose.</span>
+      </li>
+      <li>
+        <strong>Un biais négatif.</strong> Un observatoire des « crises » sélectionne ce qui va mal.
+        <span class="fix">En partie traité : contre-indicateurs, statut « amélioration partielle » pour les finances bruxelloises, mention des progrès lorsqu'ils existent (PISA et équité en Fédération Wallonie-Bruxelles, baisse de l'AROPE, sous-objectif d'emploi atteint).</span>
+      </li>
+      <li>
+        <strong>Une dépendance à la presse.</strong>
+        <span class="fix">En partie traité : {nInst} sources sur {sources.length} sont désormais des décisions de justice, des institutions, des organisations internationales ou des travaux de recherche, et la bibliographie scientifique a été élargie.</span>
+      </li>
+      <li>
+        <strong>Des données non réutilisables.</strong>
+        <span class="fix">Fait : toutes les données sont <a href={url('donnees/')}>téléchargeables</a> (CSV et JSON).</span>
+      </li>
+    </ol>
+
+    <h2 id="audit">Audit des affirmations clés</h2>
+    <p>
+      Chaque affirmation a été confrontée, quand c'était possible, à une source primaire ou à une source indépendante de celle citée par la base de travail.
+      Résultat : {count('confirme') + count('precise')} confirmées, {count('recoupe')} recoupées partiellement, {count('corrige')} corrigées, {count('ajoute')} omissions comblées et {count('non-verifie')} non vérifiées.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="audit">
+      {audit.map((a) => (
+        <article>
+          <span class="v" style={`--c:${V[a.verdict as keyof typeof V].c}`}>{V[a.verdict as keyof typeof V].label}</span>
+          <h3>{a.affirmation}</h3>
+          <p class="b">Source initiale : {a.base}</p>
+          <p>{a.detail}<sup class="ref">{a.sources.map((s, i) => <>{i > 0 && <span class="sep">,</span>}<a href={url('sources/#s' + s)} data-ref={s}>{s}</a></>)}</sup></p>
+          <a class="note" href={url(`dossiers/${a.dossier}/`)}>{titre[a.dossier]} →</a>
+        </article>
+      ))}
+    </div>
+  </div>
+
+  <div class="wrap prose" style="max-width:52rem">
+    <h2>Ce qui reste fragile</h2>
+    <ul>
+      <li><strong>Une vérification qui n'est pas exhaustive.</strong> L'audit a porté sur les affirmations les plus exposées, pas sur chacune des centaines de données du site. Les chiffres repris de la base de travail qui ne figurent pas dans le tableau n'ont pas été recoupés individuellement.</li>
+      <li><strong>Peu de sources en néerlandais.</strong> La plupart des sources sont francophones ou anglophones. La Flandre est donc vue en partie depuis l'extérieur, ce qui est une limite réelle pour un sujet belge.</li>
+      <li><strong>Des angles morts qui demeurent.</strong> Les soins de santé et les hôpitaux, la mobilité et les infrastructures (tunnels, rail), les finances communales, la lutte contre la fraude fiscale et la liberté de la presse ne sont pas encore traités.</li>
+      <li><strong>Une actualité mouvante.</strong> Plusieurs dossiers dépendent de décisions attendues dans les semaines qui viennent : budget fédéral avant le 31 décembre 2026, rapport belge au GRECO, Sénat. Les dates de mise à jour figurent sur chaque page.</li>
+      <li><strong>Une rédaction assistée par l'IA.</strong> Les textes ont été rédigés avec l'aide d'un modèle de langage, à partir du rapport de travail et de recherches documentaires. Cette page existe précisément parce que ce mode de production exige une vérification systématique. Les erreurs signalées sont corrigées et documentées ici.</li>
+    </ul>
+    <p>Vous avez repéré une erreur ? Signalez-la sur le <a href="https://github.com/ouaisfieu/belgique-crises/issues">dépôt GitHub</a>, idéalement avec une source publique.</p>
+  </div>
+</Base>
+
+<style>
+  .failles { padding-left: 1.3rem; }
+  .failles li { margin-bottom: 1rem; }
+  .failles li::marker { font-family: var(--mono); color: var(--accent); }
+  .fix { display: block; margin-top: .3rem; font-family: var(--sans); font-size: .9rem; color: var(--green); }
+  .audit { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin: 1.5rem 0 3rem; }
+  .audit article { background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--rule); padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; }
+  .v { font-family: var(--sans); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--c); }
+  .audit h3 { font-size: 1.08rem; }
+  .audit p { margin: 0; font-size: .95rem; line-height: 1.45; }
+  .b { font-family: var(--sans); font-size: .78rem !important; color: var(--muted); }
+  .audit .note { margin-top: auto; padding-top: .4rem; text-decoration: none; }
+</style>

@@ -10,6 +10,10 @@ chiffre:
   legende: "déficit public attendu en 2026 (projection BNB à politique inchangée), pour un plafond européen de 3 %"
   source: 10
 verdicts:
+  - instance: "Agences de notation"
+    date: "juin 2025 – avr. 2026"
+    constat: "Fitch (AA- → A+), Moody's (Aa3 → A1, première dégradation en 15 ans) puis S&P (AA → AA-) abaissent la note souveraine belge."
+    source: 186
   - instance: "Banque nationale de Belgique"
     date: "juin 2026"
     constat: "Déficit de 5,2 % du PIB en 2025, puis 5,7 % en 2028 à politique inchangée. Dette de 107,9 % à 114,8 % du PIB."
@@ -33,6 +37,21 @@ essentiel:
   - "La difficulté est aussi institutionnelle : l'effort doit être réparti entre le fédéral, les Régions et les Communautés, et l'accord de coopération budgétaire de 2013 n'a jamais été vraiment appliqué."
 concepts: ["procedure-deficit-excessif", "solde-structurel", "douziemes-provisoires", "accord-cooperation", "acteurs-de-veto"]
 lectures: ["thonet2025", "broquet2025", "tsebelis2002"]
+justification: "Le déficit était le plus élevé de la zone euro en 2025. Les trois grandes agences de notation ont dégradé la Belgique entre juin 2025 et avril 2026, et aucun budget n'est voté pour 2027."
+reponse_sources: [143, 139, 4]
+pistes:
+  - instance: "OCDE"
+    piste: "Privilégier la maîtrise des dépenses, les gains d'efficience et la prévention en santé plutôt qu'une hausse de la pression fiscale."
+    source: 49
+  - instance: "Banque nationale de Belgique"
+    piste: "Adopter un cadre budgétaire contraignant qui lie tous les niveaux de pouvoir."
+    source: 19
+  - instance: "CERPE (UNamur)"
+    piste: "Appliquer enfin l'accord de coopération budgétaire de 2013 et clarifier la répartition de l'effort entre entités."
+    bib: "broquet2025"
+  - instance: "Comité de monitoring"
+    piste: "Combler un écart de 7,7 milliards d'euros d'ici 2029 pour respecter la trajectoire européenne."
+    source: 138
 maj: 2026-11-26
 ---
 
@@ -44,9 +63,11 @@ En Belgique, l'État fédéral n'est pas seul en cause : les Régions et les Com
 
 ## Le constat
 
-Au début des années 2000, les finances publiques belges étaient à l'équilibre. Le pays s'est depuis installé dans un déficit structurel profond [19]. Selon les projections publiées par la BNB en juin 2026, le déficit est passé à 5,2 % du PIB en 2025. À politique inchangée, il atteindrait 5,3 % en 2026 puis 5,7 % en 2028, et la dette passerait de 107,9 % à 114,8 % du PIB [10]. Ces niveaux placent la Belgique, avec la France, en tête des déficits de la zone euro [4]. Des projections plus récentes relayées par la presse économique en novembre 2026 évoquent une dette de 115,8 % [4]. Une note de BNP Paribas Fortis l'envisage même à 123 % en 2031 sans ajustement [48].
+Au début des années 2000, les finances publiques belges étaient à l'équilibre. Le pays s'est depuis installé dans un déficit structurel profond [19]. Selon les projections publiées par la BNB en juin 2026, le déficit est passé à 5,2 % du PIB en 2025. À politique inchangée, il atteindrait 5,3 % en 2026 puis 5,7 % en 2028, et la dette passerait de 107,9 % à 114,8 % du PIB [10]. Selon Eurostat, la Belgique a enregistré en 2025 le déficit le plus élevé de la zone euro (5,2 % du PIB), devant la France (5,1 %), pour une moyenne de 2,9 % [174, 222]. Sa dette (107,9 %) reste inférieure à celles de la Grèce, de l'Italie et de la France, mais c'est elle qui a le plus augmenté [174, 175]. Voir les [comparaisons internationales](../../comparaisons/). Des projections plus récentes relayées par la presse économique en novembre 2026 évoquent une dette de 115,8 % [4]. Une note de BNP Paribas Fortis l'envisage même à 123 % en 2031 sans ajustement [48].
 
 Les dépenses publiques atteignaient 53,5 % du PIB en 2023, contre 49,5 % dans la zone euro [1]. Le MR les projette à 54,5 % en 2026 [2]. Le CNCD-11.11.11 conteste toutefois la pertinence de cet indicateur, qui mélange des dépenses de natures très différentes [22].
+
+Les marchés en ont pris acte. En moins d'un an, les trois grandes agences de notation ont dégradé la Belgique. Fitch l'a fait en juin 2025, de AA- à A+ [223]. Moody's a suivi le 17 avril 2026, de Aa3 à A1 : c'était sa première dégradation de la Belgique en quinze ans, et elle a justifié sa décision par la conviction que le gouvernement ne pourra pas prendre de mesures suffisantes pour stabiliser la dette [186, 188]. S&P a fait de même le 24 avril, de AA à AA- [187]. Par effet mécanique, la note de la Wallonie et celles des Communautés française et flamande ont été abaissées à leur tour [189].
 
 La remontée des taux renchérit rapidement la facture. Selon l'OCDE, le rendement des obligations belges à dix ans est passé d'environ 0 % en 2021 à plus de 4 % en 2026 [49]. Le MR estime la charge d'intérêts fédérale à quelque 12,5 milliards d'euros en 2026 [2].
 

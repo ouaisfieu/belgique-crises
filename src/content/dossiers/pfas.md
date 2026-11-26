@@ -1,7 +1,7 @@
 ---
 titre: "PFAS : une pollution connue, tue, puis étalée dans le temps"
 axe: environnement-international
-ordre: 14
+ordre: 17
 chapeau: "Les autorités flamandes savaient depuis 2017 que des sols étaient contaminés. Une plainte collective qualifie aujourd'hui la Belgique de territoire le plus pollué d'Europe aux PFAS, et 3M ferme son site de Zwijndrecht."
 statut: aggravation
 registres: [juridique, controle, politique]
@@ -29,6 +29,15 @@ essentiel:
   - "Le problème n'est pas que flamand : une plainte européenne vise aussi des rejets en Wallonie et l'eau qui alimente Bruxelles."
 concepts: ["pfas", "biosurveillance"]
 lectures: ["vlaanderen2025", "jansen2025"]
+justification: "La contamination est désormais mesurée à grande échelle (près d'un riverain sur deux au-dessus des valeurs de l'EFSA). Une réclamation européenne est pendante, et les révélations s'étendent à la Wallonie et à Bruxelles."
+reponse_sources: [162, 163]
+pistes:
+  - instance: "ClientEarth"
+    piste: "Adopter des mesures contraignantes pour faire cesser la pollution et protéger en priorité les enfants."
+    source: 214
+  - instance: "Canopea"
+    piste: "Accélérer le contrôle des industries émettrices en Wallonie, au lieu de l'étaler sur 20 ans."
+    source: 117
 maj: 2026-11-26
 ---
 
@@ -40,7 +49,7 @@ Pour savoir à quoi une population est réellement exposée, on mesure les subst
 
 ## Le constat
 
-La gestion des substances perfluoroalkylées (PFAS) expose l'État et les régions à des accusations graves en matière de santé publique. Le 8 juillet 2026, des juristes soutenus par ClientEarth ont déposé une plainte collective en droits humains contre la Belgique devant le Comité européen des droits sociaux. Ils qualifient le pays de territoire le plus pollué d'Europe aux PFAS [114].
+La gestion des substances perfluoroalkylées (PFAS) expose l'État et les régions à des accusations graves en matière de santé publique. Le 8 juillet 2026, des juristes soutenus par ClientEarth ont déposé une plainte collective en droits humains contre la Belgique devant le Comité européen des droits sociaux. Ils qualifient le pays de territoire le plus pollué d'Europe aux PFAS [114]. La réclamation, enregistrée le 9 juillet sous le n° 266/2026, invoque une violation du droit à la protection de la santé (article 11 de la Charte sociale européenne révisée). Une décision sur sa recevabilité est attendue en 2027 [213, 214].
 
 En Flandre, le scandale du site 3M de Zwijndrecht et du chantier d'Oosterweel a conduit le Conseil d'État à suspendre deux fois les travaux. Il a aussi révélé que les autorités flamandes, l'agence publique des déchets OVAM et le maître d'ouvrage Lantis savaient dès 2017 que les sols étaient contaminés, sans en informer la population [116]. En novembre 2026, 3M a annoncé l'intention de fermer le site, ce qui touche plus de 200 personnes. L'entreprise reste propriétaire du terrain, fortement pollué [115, 150].
 

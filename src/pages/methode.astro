@@ -58,13 +58,19 @@ const r = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" da
         Chaque dossier s'ouvre par <strong>l'essentiel en 30 secondes</strong> : trois phrases sans jargon. Viennent ensuite une section <strong>Pour comprendre</strong>, qui pose le contexte, puis le constat détaillé, une section <strong>Ce qu'en dit la recherche</strong> et les points de débat. Les termes techniques sont expliqués dans la marge et dans le <a href={url('lexique/')}>lexique</a>. Au survol ou au focus, chaque appel de note affiche le titre de la source.
       </p>
 
-      <h2>La tendance de chaque dossier</h2>
+      <h2 id="statuts">La tendance de chaque dossier : critères</h2>
+      <p>Chaque dossier reçoit une tendance, attribuée selon des critères écrits. Chaque page justifie la tendance retenue (lien « Pourquoi ? » sous le titre).</p>
       <dl class="reg">
-        {Object.entries(STATUTS).map(([k, x]) => (
-          <><dt><span class={`badge st-${k}`}>{x.label}</span></dt><dd>{x.desc}</dd></>
-        ))}
+        <dt><span class="badge st-aggravation">{STATUTS.aggravation.label}</span></dt>
+        <dd>Au moins deux de ces signaux sur les 24 derniers mois : l'indicateur principal se dégrade ; une juridiction ou un organe de contrôle formule un constat nouveau et plus sévère ; les capacités publiques consacrées au problème sont réduites.</dd>
+        <dt><span class="badge st-persistance">{STATUTS.persistance.label}</span></dt>
+        <dd>Problème documenté depuis au moins cinq ans, sans amélioration ni dégradation nette de l'indicateur principal sur les 24 derniers mois.</dd>
+        <dt><span class="badge st-amelioration-partielle">{STATUTS['amelioration-partielle'].label}</span></dt>
+        <dd>Amélioration mesurable de l'indicateur principal, ou constat favorable d'un organe de contrôle, sur les 24 derniers mois, alors que la situation reste en deçà de la norme.</dd>
+        <dt><span class="badge st-en-suspens">{STATUTS['en-suspens'].label}</span></dt>
+        <dd>L'évolution dépend principalement d'une décision politique, judiciaire ou européenne attendue dans les 12 mois, ou les données sur les effets d'une réforme ne sont pas encore disponibles.</dd>
       </dl>
-      <p>Cette tendance est un jugement éditorial, fondé sur l'évolution des indicateurs et des décisions entre 2023 et fin 2026. Ce n'est pas une note.</p>
+      <p>Ces critères restent un jugement : ils rendent la tendance discutable, mais pas incontestable.</p>
 
       <h2>La position des pouvoirs publics</h2>
       <p>
@@ -84,6 +90,7 @@ const r = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" da
       </p>
 
       <h2>Corrections apportées à la base de travail</h2>
+      <p>L'audit complet, avec le statut de vérification de chaque affirmation clé, figure sur la page <a href={url('autocritique/')}>Autocritique</a>. Premières corrections :</p>
       <p>Le croisement des notes du rapport de travail avec leurs sources a fait apparaître quelques décalages. Ils ont été corrigés sur le site :</p>
       <ul>
         <li>La note 60 renvoie à l'arrêt n° 174/2025 de la Cour constitutionnelle, alors que le texte cite l'arrêt n° 115/2025 sur la LEZ bruxelloise. Les deux arrêts sont désormais mentionnés.</li>

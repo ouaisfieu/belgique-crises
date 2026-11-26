@@ -21,8 +21,8 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
       <p class="kicker">Observatoire · état au {MAJ}</p>
       <h1>Belgique,<br /><em>état des crises</em></h1>
       <p class="dek">
-        Un État parmi les plus dépensiers d'Europe, régulièrement condamné par ses propres juges et par les juridictions européennes.
-        Seize dossiers, {sources.length} sources publiques, {bib.length} travaux scientifiques, et une règle : séparer ce qu'ont constaté les tribunaux,
+        Un État parmi les plus dépensiers d'Europe, régulièrement condamné par ses propres juges et par les juridictions européennes.{' '}
+        {dossiers.length} dossiers, {sources.length} sources publiques, {bib.length} travaux scientifiques, et une règle : séparer ce qu'ont constaté les tribunaux,
         ce qu'ont mesuré les organes de contrôle et ce que dénoncent les acteurs politiques.
       </p>
       <div class="statuts" aria-label="Répartition des dossiers par tendance">
@@ -34,6 +34,14 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
         ))}
       </div>
     </div>
+  </section>
+
+  <section class="wrap strip" aria-label="Nouveautés">
+    <span class="kicker">Mise à jour du 26 novembre 2026</span>
+    <a href={url('autocritique/')}>Autocritique et audit : 22 affirmations vérifiées, 4 corrections</a>
+    <a href={url('comparaisons/')}>La Belgique et ses voisins : 9 comparaisons</a>
+    <a href={url('dossiers/incapacite-travail/')}>3 nouveaux dossiers</a>
+    <a href={url('en/')} lang="en">English summary</a>
   </section>
 
   <section class="wrap these">
@@ -131,6 +139,8 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
   .statut { display: flex; align-items: center; gap: .6rem; }
   .statut .n { font-size: 2rem; line-height: 1; }
 
+  .strip { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; align-items: center; padding: 1rem 1.25rem; margin-top: 1.5rem; background: var(--card); border: 1px solid var(--rule); font-family: var(--sans); font-size: .88rem; }
+  .strip a { text-decoration: none; border-bottom: 1px solid var(--accent); }
   .these { padding-top: 3.5rem; }
   .these-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; }
   .these h2 { font-size: 2rem; font-weight: 500; margin-top: .5rem; }
