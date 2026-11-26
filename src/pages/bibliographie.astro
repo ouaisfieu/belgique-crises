@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, formatBiblio, biblioLink } from '../lib/meta';
+import bib from '../data/bibliographie.json';
+
+const dossiers = await getCollection('dossiers');
+const titre = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+const sorted = [...bib].sort((a, b) => a.auteurs[0].localeCompare(b.auteurs[0], 'fr') || a.annee - b.annee);
+const disciplines = [...new Set(bib.map((b) => b.discipline))].sort();
+const nLibre = bib.filter((b) => b.acces === 'libre').length;
+const bibtex = (b: any) => {
+  const type = b.type === 'article' ? 'article' : b.type === 'chapitre' ? 'incollection' : b.type === 'rapport' ? 'techreport' : 'book';
+  const f: string[] = [`  author = {${b.auteurs.join(' and ')}}`, `  title = {${b.titre}}`, `  year = {${b.annee}}`];
+  if (b.type === 'article' && b.conteneur) f.push(`  journal = {${b.conteneur}}`);
+  if (b.type === 'chapitre' && b.conteneur) f.push(`  booktitle = {${b.conteneur}}`);
+  if (b.editeur) f.push(`  ${b.type === 'rapport' ? 'institution' : 'publisher'} = {${b.editeur}}`);
+  if (b.volume) f.push(`  volume = {${b.volume}}`);
+  if (b.numero) f.push(`  number = {${b.numero}}`);
+  if (b.pages) f.push(`  pages = {${b.pages.replace('-', '--')}}`);
+  if (b.doi) f.push(`  doi = {${b.doi}}`);
+  else if (b.url) f.push(`  url = {${b.url}}`);
+  return `@${type}{${b.id},\n${f.join(',\n')}\n}`;
+};
+const allBib = sorted.map(bibtex).join('\n\n');
+---
+
+<Base title="Bibliographie scientifique" current="sources">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{bib.length} travaux · {disciplines.length} disciplines · {nLibre} en accès libre</p>
+      <h1>Bibliographie scientifique</h1>
+      <p class="lede">
+        Les ouvrages et articles de recherche sur lesquels s'appuient les sections « Ce qu'en dit la recherche » et l'<a href={url('analyse/')}>analyse transversale</a>.
+        Chaque référence a été vérifiée auprès de l'éditeur ou d'un dépôt institutionnel. Le résumé qui l'accompagne est le nôtre.
+      </p>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="tools">
+      <label class="kicker" for="disc">Discipline</label>
+      <select id="disc">
+        <option value="">Toutes</option>
+        {disciplines.map((d) => <option value={d}>{d}</option>)}
+      </select>
+      <label><input type="checkbox" id="oa" /> Accès libre seulement</label>
+      <a class="dl" href={`data:text/plain;charset=utf-8,${encodeURIComponent(allBib)}`} download="belgique-crises.bib">Télécharger en BibTeX</a>
+    </div>
+    <ol class="bib">
+      {sorted.map((b) => (
+        <li id={b.id} data-disc={b.discipline} data-oa={b.acces === 'libre' ? '1' : '0'}>
+          <p class="ref-txt"><Fragment set:html={formatBiblio(b)} />{biblioLink(b) && <> <a href={biblioLink(b)!} rel="noopener">{b.doi ? `doi:${b.doi}` : 'Lien'}</a></>}</p>
+          <p class="resume">{b.note}</p>
+          <p class="meta">
+            <span class="chip">{b.discipline}</span>
+            {b.acces === 'libre' && <span class="chip oa">Accès libre</span>}
+            {b.dossiers.map((d) => <a href={url(`dossiers/${d}/`)}>{titre[d]}</a>)}
+          </p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>
+
+<script>
+  const disc = document.getElementById('disc') as HTMLSelectElement;
+  const oa = document.getElementById('oa') as HTMLInputElement;
+  const items = [...document.querySelectorAll<HTMLLIElement>('.bib li')];
+  function apply() {
+    items.forEach((li) => { li.hidden = (!!disc.value && li.dataset.disc !== disc.value) || (oa.checked && li.dataset.oa !== '1'); });
+  }
+  disc.addEventListener('change', apply);
+  oa.addEventListener('change', apply);
+</script>
+
+<style>
+  .tools { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; padding: 1.5rem 0; font-family: var(--sans); font-size: .9rem; }
+  select { font: inherit; padding: .4rem .6rem; background: var(--card); color: var(--ink); border: 1px solid var(--rule); }
+  input { accent-color: var(--accent); }
+  .dl { margin-left: auto; }
+  .bib { list-style: none; padding: 0; margin: 0; max-width: 52rem; }
+  .bib li { padding: 1.1rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 5rem; }
+  .bib li[hidden] { display: none; }
+  .bib li:target { background: var(--green-soft); outline: 8px solid var(--green-soft); }
+  .ref-txt { margin: 0 0 .4rem; font-size: 1.02rem; line-height: 1.5; padding-left: 1.5rem; text-indent: -1.5rem; }
+  .ref-txt a { font-family: var(--mono); font-size: .8rem; word-break: break-all; }
+  .resume { margin: 0 0 .5rem; font-size: .97rem; color: var(--ink-2); }
+  .meta { display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: center; margin: 0; font-family: var(--sans); font-size: .78rem; }
+  .meta a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  .oa { color: var(--green); border-color: var(--green); }
+</style>

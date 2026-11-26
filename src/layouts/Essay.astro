@@ -1,0 +1,39 @@
+---
+import Base from './Base.astro';
+const { frontmatter, headings = [] } = Astro.props;
+const toc = headings.filter((h: any) => h.depth === 2);
+---
+
+<Base title={frontmatter.titre} description={frontmatter.chapeau} current={frontmatter.nav} index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{frontmatter.kicker}</p>
+      <h1>{frontmatter.titre}</h1>
+      <p class="lede">{frontmatter.chapeau}</p>
+      {frontmatter.lecture && <p class="note" style="margin-top:1rem">{frontmatter.lecture}</p>}
+    </div>
+  </header>
+  <div class="wrap essay">
+    <aside class="etoc" data-pagefind-ignore>
+      <p class="kicker">Plan</p>
+      <ul>{toc.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+    </aside>
+    <article class="prose">
+      <slot />
+    </article>
+  </div>
+</Base>
+
+<style>
+  .essay { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 3rem; padding-top: 2.5rem; }
+  .etoc { position: sticky; top: 5rem; align-self: start; font-family: var(--sans); font-size: .85rem; }
+  .etoc ul { list-style: none; padding-left: 0; margin: .6rem 0 0; display: grid; gap: .45rem; }
+  .etoc a { text-decoration: none; color: var(--ink-2); }
+  .etoc a:hover { color: var(--accent); }
+  @media (max-width: 900px) { .essay { grid-template-columns: 1fr; } .etoc { position: static; } }
+  .essay :global(.prose blockquote) { margin: 1.6rem 0; padding: 1rem 1.3rem; background: var(--card); border-left: 3px solid var(--ink); }
+  .essay :global(.prose blockquote p:last-child) { margin-bottom: 0; }
+  .essay :global(.prose table) { font-family: var(--sans); font-size: .88rem; margin: 1.2rem 0 1.6rem; }
+  .essay :global(.prose th), .essay :global(.prose td) { text-align: left; vertical-align: top; padding: .55rem .6rem .55rem 0; border-bottom: 1px solid var(--rule); }
+  .essay :global(.prose th) { border-bottom: 1px solid var(--ink); font-weight: 650; }
+</style>

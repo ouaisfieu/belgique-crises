@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, MAJ } from '../lib/meta';
+const site = 'https://ouaisfieu.github.io/belgique-crises/';
+const apa = `Belgique, état des crises. (2026). Observatoire documenté des défaillances de l'État belge (version du ${MAJ}). ${site}`;
+const bib = `@misc{belgiquecrises2026,
+  title = {Belgique, état des crises : observatoire documenté des défaillances de l'État belge},
+  year = {2026},
+  note = {Version du ${MAJ}},
+  howpublished = {\\url{${site}}}
+}`;
+---
+
+<Base title="Citer ce site">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">Réutilisation</p>
+      <h1>Citer ce site</h1>
+      <p class="lede">Les textes sont sous licence CC BY-SA 4.0 : vous pouvez les reprendre, y compris à des fins commerciales, à condition de citer la source et de partager vos adaptations sous la même licence.</p>
+    </div>
+  </header>
+  <div class="wrap prose" style="padding-top:1rem">
+    <h2>Citer le site</h2>
+    <p class="mono box">{apa}</p>
+    <h2>En BibTeX</h2>
+    <pre class="mono box">{bib}</pre>
+    <h2>Citer un dossier</h2>
+    <p>Chaque dossier propose en bas de page une citation prête à copier, avec sa date de mise à jour. Le contenu évolue : indiquez toujours la date de consultation.</p>
+    <h2>Citer les sources</h2>
+    <p>Ce site est une synthèse, pas une source primaire. Pour un travail académique, citez de préférence directement les décisions de justice, rapports et travaux de recherche vers lesquels il renvoie. Voir la <a href={url('sources/')}>liste des sources</a> et la <a href={url('bibliographie/')}>bibliographie scientifique</a>, téléchargeable en BibTeX.</p>
+  </div>
+</Base>
+
+<style>
+  .box { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1.2rem; font-size: .85rem; white-space: pre-wrap; word-break: break-word; }
+</style>

@@ -43,3 +43,43 @@ export function refsIn(body: string): number[] {
 export function readingTime(body: string) {
   return Math.max(1, Math.round(body.split(/\s+/).length / 220));
 }
+
+export const TYPES = {
+  juridiction: { label: 'Décision de justice', court: 'Justice', color: 'var(--accent)', rang: 1 },
+  international: { label: 'Organisation internationale', court: 'International', color: '#7a3e9d', rang: 2 },
+  institution: { label: 'Institution publique', court: 'Institution', color: 'var(--blue)', rang: 3 },
+  recherche: { label: 'Recherche scientifique', court: 'Recherche', color: 'var(--green)', rang: 4 },
+  presse: { label: 'Presse', court: 'Presse', color: 'var(--muted)', rang: 5 },
+  'societe-civile': { label: 'ONG et société civile', court: 'Société civile', color: 'var(--amber)', rang: 6 },
+  acteur: { label: 'Parti, syndicat, patronat', court: 'Acteur engagé', color: '#b5651d', rang: 7 },
+  encyclopedie: { label: 'Encyclopédie', court: 'Encyclopédie', color: '#999', rang: 8 },
+  compagnon: { label: 'Projet compagnon', court: 'Compagnon', color: '#bbb', rang: 9 },
+} as const;
+
+export function formatBiblio(b: any): string {
+  const auteurs = b.auteurs.join(', ') + (b.role ? ` (${b.role})` : '');
+  const t = b.type === 'article' || b.type === 'chapitre' ? `« ${b.titre} »` : `<em>${b.titre}</em>`;
+  let s = `${auteurs} (${b.annee}). ${t}`;
+  if (b.type === 'chapitre') s += `, dans ${b.directeurs ? b.directeurs.join(', ') + ' (dir.), ' : ''}<em>${b.conteneur}</em>`;
+  else if (b.conteneur && b.type === 'article') s += `, <em>${b.conteneur}</em>`;
+  else if (b.conteneur) s += `, ${b.conteneur}`;
+  if (b.volume) s += `, vol. ${b.volume}`;
+  if (b.numero) s += `, n° ${b.numero}`;
+  if (b.pages) s += `, p. ${b.pages}`;
+  if (b.edition) s += `, ${b.edition}`;
+  const pub = [b.lieu, b.editeur].filter(Boolean).join(' : ');
+  if (pub && b.type !== 'article') s += `. ${pub}`;
+  s += '.';
+  return s;
+}
+
+export function biblioLink(b: any): string | null {
+  return b.doi ? `https://doi.org/${b.doi}` : b.url ?? null;
+}
+
+export function shortAuthors(b: any) {
+  const fam = b.auteurs.map((a: string) => a.split(',')[0].trim());
+  if (fam.length === 1) return fam[0];
+  if (fam.length === 2) return `${fam[0]} et ${fam[1]}`;
+  return `${fam[0]} et al.`;
+}

@@ -5,6 +5,8 @@ import { getCollection } from 'astro:content';
 import { url, AXES, STATUTS, REGISTRES, MAJ, formatDate } from '../lib/meta';
 import chrono from '../data/chronologie.json';
 import sources from '../data/sources.json';
+import bib from '../data/bibliographie.json';
+import lexique from '../data/lexique.json';
 
 const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
 const parAxe = Object.entries(AXES).map(([k, v]) => ({ k, ...v, items: dossiers.filter((d) => d.data.axe === k) }));
@@ -20,7 +22,7 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
       <h1>Belgique,<br /><em>état des crises</em></h1>
       <p class="dek">
         Un État parmi les plus dépensiers d'Europe, régulièrement condamné par ses propres juges et par les juridictions européennes.
-        Seize dossiers documentés, {sources.length} sources publiques, et une règle : séparer ce qu'ont constaté les tribunaux,
+        Seize dossiers, {sources.length} sources publiques, {bib.length} travaux scientifiques, et une règle : séparer ce qu'ont constaté les tribunaux,
         ce qu'ont mesuré les organes de contrôle et ce que dénoncent les acteurs politiques.
       </p>
       <div class="statuts" aria-label="Répartition des dossiers par tendance">
@@ -51,9 +53,16 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
           <li><strong>Une dépense peu efficace.</strong> La justice manque de magistrats alors que son coût par habitant dépasse la moyenne européenne. Les aides aux entreprises atteignent des records européens sans conditions contraignantes.</li>
           <li><strong>Un fossé entre les lois et leur application.</strong> Plus de 10 000 décisions de justice sur l'accueil n'ont pas été exécutées, et les prisons restent surpeuplées malgré les astreintes.</li>
         </ol>
-        <p><a href={url('methode/')}>Lire la méthode et les contre-indicateurs →</a></p>
+        <p><a href={url('analyse/')}>Lire l'analyse : quatre grilles de lecture issues de la recherche →</a></p>
       </div>
     </div>
+  </section>
+
+  <section class="wrap levels" aria-label="Niveaux de lecture">
+    <a href={url('dossiers/')} class="lvl"><span class="kicker">5 minutes</span><strong>L'essentiel</strong><span>Chaque dossier s'ouvre par trois phrases sans jargon.</span></a>
+    <a href={url('analyse/')} class="lvl"><span class="kicker">15 minutes</span><strong>L'analyse</strong><span>Consensus, particratie, acteurs de veto, mise en œuvre : ce que la recherche explique, et ce qu'elle n'explique pas.</span></a>
+    <a href={url('lexique/')} class="lvl"><span class="kicker">{lexique.length} notions</span><strong>Le lexique</strong><span>Douzièmes provisoires, arrêt pilote, coin fiscal… expliqués simplement.</span></a>
+    <a href={url('bibliographie/')} class="lvl"><span class="kicker">{bib.length} références</span><strong>La bibliographie</strong><span>Ouvrages et articles vérifiés, résumés, téléchargeables en BibTeX.</span></a>
   </section>
 
   <section class="wrap">
@@ -129,6 +138,16 @@ const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]
   .patho li::marker { font-family: var(--mono); color: var(--accent); }
   @media (max-width: 860px) { .these-grid { grid-template-columns: 1fr; gap: 1rem; } }
 
+  .levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+  .lvl { display: grid; gap: .35rem; align-content: start; padding: 1.1rem; border: 1px solid var(--rule); border-top: 3px solid var(--ink); text-decoration: none; background: var(--card); }
+  .lvl:nth-child(2) { border-top-color: var(--accent); }
+  .lvl:nth-child(3) { border-top-color: var(--amber); }
+  .lvl:nth-child(4) { border-top-color: var(--green); }
+  .lvl strong { font-size: 1.3rem; font-weight: 600; }
+  .lvl span:last-child { font-size: .98rem; color: var(--ink-2); line-height: 1.45; }
+  .lvl:hover { border-color: var(--ink); color: var(--ink); }
+  @media (max-width: 900px) { .levels { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .levels { grid-template-columns: 1fr; } }
   .axe-n { color: var(--accent); font-size: 1rem; margin-right: .5rem; vertical-align: middle; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
 

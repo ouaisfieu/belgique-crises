@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../lib/meta';
+import lexique from '../data/lexique.json';
+
+const dossiers = await getCollection('dossiers');
+const used = (id: string) => dossiers.filter((d) => d.data.concepts.includes(id));
+const sorted = [...lexique].sort((a, b) => a.terme.localeCompare(b.terme, 'fr', { sensitivity: 'base' }));
+const lettres = [...new Set(sorted.map((l) => l.terme.replace(/^[«\s]+/, '')[0].toUpperCase().normalize('NFD')[0]))];
+---
+
+<Base title="Lexique" current="lexique" index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{lexique.length} notions</p>
+      <h1>Lexique</h1>
+      <p class="lede">Les mots des institutions, du droit et de la recherche, expliqués simplement. Chaque notion renvoie aux dossiers où elle intervient.</p>
+    </div>
+  </header>
+  <div class="wrap">
+    <nav class="az" aria-label="Lettres">{lettres.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
+    <dl class="lex">
+      {sorted.map((l, i) => {
+        const L = l.terme.replace(/^[«\s]+/, '')[0].toUpperCase().normalize('NFD')[0];
+        const prevL = i > 0 ? sorted[i - 1].terme.replace(/^[«\s]+/, '')[0].toUpperCase().normalize('NFD')[0] : '';
+        return (
+          <div class="entry" id={l.id}>
+            {L !== prevL && <span class="letter mono" id={`l-${L}`}>{L}</span>}
+            <dt>{l.terme} <span class="dom">{l.domaine}</span></dt>
+            <dd>
+              <p>{l.def}</p>
+              {used(l.id).length > 0 && (
+                <p class="note">Voir : {used(l.id).map((d, j) => <>{j > 0 && ' · '}<a href={url(`dossiers/${d.id}/`)}>{d.data.titre}</a></>)}</p>
+              )}
+            </dd>
+          </div>
+        );
+      })}
+    </dl>
+  </div>
+</Base>
+
+<style>
+  .az { display: flex; flex-wrap: wrap; gap: .3rem; padding: 1.5rem 0; font-family: var(--mono); }
+  .az a { text-decoration: none; padding: .2rem .5rem; border: 1px solid var(--rule); }
+  .lex { max-width: 50rem; margin: 0; }
+  .entry { padding: .9rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 5rem; }
+  .entry:target { background: var(--amber-soft); outline: 8px solid var(--amber-soft); }
+  .letter { display: block; font-size: 1.6rem; color: var(--accent); margin: 1.2rem 0 .4rem; scroll-margin-top: 5rem; }
+  dt { font-size: 1.2rem; font-weight: 600; }
+  .dom { font-family: var(--sans); font-size: .7rem; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-left: .5rem; }
+  dd { margin: .3rem 0 0; }
+  dd p { margin: 0 0 .3rem; }
+</style>

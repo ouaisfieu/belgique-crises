@@ -2,7 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import Chart from '../../components/Chart.astro';
 import { getCollection, render } from 'astro:content';
-import { url, AXES, STATUTS, REGISTRES, refsIn, readingTime, formatDate } from '../../lib/meta';
+import { url, AXES, STATUTS, REGISTRES, TYPES, refsIn, readingTime, formatDate, formatBiblio, biblioLink, shortAuthors } from '../../lib/meta';
+import bibliographie from '../../data/bibliographie.json';
+import lexique from '../../data/lexique.json';
 import sources from '../../data/sources.json';
 import indicateurs from '../../data/indicateurs.json';
 import chrono from '../../data/chronologie.json';
@@ -16,7 +18,7 @@ export async function getStaticPaths() {
 }
 
 const { d, prev, next } = Astro.props;
-const { Content } = await render(d);
+const { Content, headings } = await render(d);
 const data = d.data;
 const axe = AXES[data.axe];
 const st = STATUTS[data.statut];
@@ -26,7 +28,18 @@ const refs = [...new Set([...refsIn(body), ...yamlRefs, ...refsIn(data.reponse)]
 const srcMap = new Map(sources.map((s) => [s.id, s]));
 const charts = indicateurs.filter((i) => i.dossier === d.id);
 const events = chrono.filter((e) => e.dossier === d.id).sort((a, b) => a.date.localeCompare(b.date));
-const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${n}</a></sup>`;
+const toc = headings.filter((h) => h.depth === 2);
+const bibMap = new Map(bibliographie.map((b) => [b.id, b]));
+const bibCited = [...new Set([...(body.matchAll(/\[@([^\]]+)\]/g))].flatMap((m) => m[1].split(';').map((x) => x.trim().replace(/^@/, '').split(',')[0])))];
+const lectures = [...new Set([...data.lectures, ...bibCited])].map((k) => bibMap.get(k)).filter(Boolean);
+const concepts = data.concepts.map((k) => lexique.find((l) => l.id === k)).filter(Boolean);
+const profil = Object.entries(TYPES)
+  .map(([k, v]) => ({ k, ...v, n: refs.filter((r) => srcMap.get(r)?.type === k).length }))
+  .filter((x) => x.n > 0);
+const totalProfil = profil.reduce((a, b) => a + b.n, 0);
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const citation = `« ${data.titre} », Belgique, état des crises, mis à jour le ${formatDate(data.maj.toISOString().slice(0, 10))}. ${pageUrl}`;
+const ref = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" data-ref="${n}">${n}</a></sup>`;
 ---
 
 <Base title={data.titre} description={data.chapeau} current="dossiers" index>
@@ -48,7 +61,23 @@ const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">
 
     <div class="wrap layout">
       <div class="main">
-        <div class="keyfig">
+        {data.essentiel.length > 0 && (
+          <section class="essentiel" aria-labelledby="ess-title">
+            <h2 id="ess-title" class="kicker">L'essentiel en 30 secondes</h2>
+            <ol>{data.essentiel.map((e) => <li>{e}</li>)}</ol>
+          </section>
+        )}
+        <nav class="toc" aria-label="Sommaire du dossier" data-pagefind-ignore>
+          <span class="kicker">Dans ce dossier</span>
+          <ol>
+            <li><a href="#chiffre">Le chiffre clé</a></li>
+            {data.verdicts.length > 0 && <li><a href="#v-title">Les instances</a></li>}
+            {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            <li><a href="#position">En bref : position officielle</a></li>
+            <li><a href="#sources-dossier">Sources</a></li>
+          </ol>
+        </nav>
+        <div class="keyfig" id="chiffre">
           <p class="mono v">{data.chiffre.valeur}</p>
           <p class="l">{data.chiffre.legende}<Fragment set:html={ref(data.chiffre.source)} /></p>
         </div>
@@ -86,13 +115,41 @@ const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">
           </section>
         )}
 
-        <section class="reponse">
+        <section class="reponse" id="position">
           <h2 class="kicker">La position des pouvoirs publics</h2>
           <p>{data.reponse}</p>
         </section>
       </div>
 
       <aside class="side" data-pagefind-ignore>
+        {concepts.length > 0 && (
+          <div class="box">
+            <h2 class="kicker">Mots expliqués</h2>
+            <dl class="gloss">
+              {concepts.map((c: any) => (
+                <details>
+                  <summary>{c.terme}</summary>
+                  <p>{c.def}</p>
+                </details>
+              ))}
+            </dl>
+            <a class="note" href={url('lexique/')}>Tout le lexique →</a>
+          </div>
+        )}
+        {lectures.length > 0 && (
+          <div class="box">
+            <h2 class="kicker">Pour aller plus loin</h2>
+            <ul class="reads">
+              {lectures.map((b: any) => (
+                <li>
+                  <a href={url('bibliographie/#' + b.id)}><strong>{shortAuthors(b)} ({b.annee})</strong></a>
+                  <span>{b.titre}</span>
+                  {b.acces === 'libre' && <span class="oa">accès libre</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {data.surveiller.length > 0 && (
           <div class="box">
             <h2 class="kicker">À surveiller</h2>
@@ -113,19 +170,38 @@ const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">
       </aside>
     </div>
 
-    <section class="wrap srcs" data-pagefind-ignore>
-      <div class="rule-title"><h2>Sources de ce dossier</h2><span class="note">{refs.length} références</span></div>
+    <section class="wrap srcs" id="sources-dossier" data-pagefind-ignore>
+      <div class="rule-title"><h2>Sources de ce dossier</h2><span class="note">{refs.length} références · {lectures.length} travaux scientifiques</span></div>
+      <div class="profil">
+        <p class="kicker">Profil des sources</p>
+        <div class="bar" role="img" aria-label={profil.map((p) => `${p.label} : ${p.n}`).join(', ')}>
+          {profil.map((p) => <span style={`flex:${p.n};background:${p.color}`} title={`${p.label} : ${p.n}`}></span>)}
+        </div>
+        <ul class="legend">
+          {profil.map((p) => <li><i style={`background:${p.color}`}></i>{p.court} <span class="mono">{p.n}</span></li>)}
+        </ul>
+        <p class="note">Une décision de justice ou un rapport d'organe de contrôle n'a pas le même statut qu'un article de presse ou une prise de position partisane. <a href={url('methode/#preuve')}>Comment lire ce profil</a>.</p>
+      </div>
       <ol class="srclist">
         {refs.map((n) => {
           const s = srcMap.get(n);
           return (
             <li id={`r${n}`}>
               <span class="mono n">{n}</span>
-              {s ? (s.url ? <a href={s.url} rel="noopener">{s.title}</a> : <span>{s.title}</span>) : <span>Source {n}</span>}
+              <span>
+                {s ? (s.url ? <a href={s.url} rel="noopener">{s.title}</a> : <span>{s.title}</span>) : <span>Source {n}</span>}
+                {s && <span class="ty" style={`--c:${TYPES[s.type as keyof typeof TYPES]?.color}`}>{TYPES[s.type as keyof typeof TYPES]?.court}</span>}
+              </span>
             </li>
           );
         })}
       </ol>
+    </section>
+
+    <section class="wrap cite-box" data-pagefind-ignore>
+      <h2 class="kicker">Citer ce dossier</h2>
+      <p class="mono">{citation}</p>
+      <button type="button" class="copy" data-copy={citation}>Copier la citation</button>
     </section>
 
     <nav class="wrap pager" aria-label="Dossiers voisins" data-pagefind-ignore>
@@ -135,7 +211,43 @@ const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">
   </article>
 </Base>
 
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy').forEach((b) =>
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.copy || ''); b.textContent = 'Citation copiée'; } catch { b.textContent = 'Copie impossible'; }
+    }),
+  );
+</script>
+
 <style>
+  .essentiel { max-width: var(--measure); background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--ink); padding: 1.1rem 1.3rem .4rem; margin-bottom: 1.5rem; }
+  .essentiel ol { margin: .7rem 0 .8rem; padding-left: 1.3rem; display: grid; gap: .55rem; font-size: 1.08rem; line-height: 1.5; }
+  .essentiel li::marker { font-family: var(--mono); color: var(--accent); font-size: .9em; }
+  .toc { max-width: var(--measure); margin: 0 0 2rem; font-family: var(--sans); font-size: .85rem; }
+  .toc ol { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem .5rem; }
+  .toc a { text-decoration: none; border: 1px solid var(--rule); padding: .2rem .55rem; display: inline-block; border-radius: 2px; color: var(--ink-2); }
+  .toc a:hover { border-color: var(--ink); color: var(--ink); }
+  .gloss { margin: .6rem 0 .8rem; display: grid; gap: .35rem; }
+  .gloss summary { cursor: pointer; font-family: var(--sans); font-size: .9rem; font-weight: 600; list-style: none; }
+  .gloss summary::before { content: '+ '; color: var(--accent); font-family: var(--mono); }
+  .gloss details[open] summary::before { content: '− '; }
+  .gloss p { margin: .3rem 0 .5rem; font-size: .92rem; line-height: 1.45; color: var(--ink-2); }
+  .reads { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; gap: .7rem; font-size: .9rem; line-height: 1.35; }
+  .reads li { display: grid; gap: .1rem; }
+  .reads a { text-decoration: none; font-family: var(--sans); font-size: .85rem; }
+  .reads span { color: var(--ink-2); }
+  .oa { font-family: var(--sans); font-size: .68rem; color: var(--green) !important; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+  .profil { margin: 0 0 1.6rem; max-width: 46rem; }
+  .bar { display: flex; height: 12px; margin: .5rem 0; gap: 2px; }
+  .bar span { display: block; min-width: 4px; }
+  .legend { list-style: none; padding: 0; margin: 0 0 .4rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
+  .legend i { display: inline-block; width: .65rem; height: .65rem; margin-right: .3rem; vertical-align: -1px; }
+  .ty { font-family: var(--sans); font-size: .68rem; margin-left: .45rem; padding: 0 .35rem; border-left: 3px solid var(--c); color: var(--muted); white-space: nowrap; }
+  .cite-box { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+  .cite-box p { font-size: .82rem; background: var(--card); border: 1px solid var(--rule); padding: .8rem 1rem; margin: .6rem 0; word-break: break-word; }
+  .copy { font-family: var(--sans); font-size: .82rem; background: none; border: 1px solid var(--ink); color: var(--ink); padding: .4rem .8rem; cursor: pointer; }
+  .copy:hover { background: var(--ink); color: var(--paper); }
+
   .head { padding: 3rem 0 2.2rem; border-bottom: 1px solid var(--rule-strong); }
   .crumbs a { text-decoration: none; }
   h1 { font-size: clamp(2.2rem, 5.2vw, 3.8rem); font-weight: 500; letter-spacing: -0.02em; margin: .8rem 0 1rem; max-width: 52rem; }

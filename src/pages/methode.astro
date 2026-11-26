@@ -1,7 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { url, STATUTS, REGISTRES } from '../lib/meta';
-const r = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${n}</a></sup>`;
+import { url, STATUTS, REGISTRES, TYPES } from '../lib/meta';
+import sources from '../data/sources.json';
+import bib from '../data/bibliographie.json';
+const prof = Object.entries(TYPES).map(([k, v]) => ({ k, ...v, n: sources.filter((s) => s.type === k).length })).filter((x) => x.n);
+const r = (n: number) => `<sup class="ref"><a href="${url("sources/#s" + n)}" data-ref="${n}">${n}</a></sup>`;
 ---
 
 <Base title="Méthode" current="methode" index>
@@ -29,6 +32,30 @@ const r = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${
       </dl>
       <p>
         Les registres n'ont pas le même poids. Une condamnation définitive de la CEDH ou de la Cour de cassation est un fait juridique. Une projection de la BNB est une estimation d'expert, révisable. Une statistique avancée par un parti, un syndicat ou une fédération patronale est un argument dans un débat. Dans ce dernier cas, le texte nomme toujours qui parle.
+      </p>
+
+      <h2 id="preuve">Le statut des sources</h2>
+      <p>
+        Toutes les sources ne se valent pas. Le site classe chacune de ses {sources.length} références numérotées selon sa nature, et affiche ce classement à côté de chaque source ainsi que sous forme de « profil » en bas de chaque dossier.
+      </p>
+      <dl class="reg">
+        <dt>Décision de justice</dt><dd>Fait juridique. C'est ce qu'a tranché une juridiction, dans les limites du litige qui lui était soumis.</dd>
+        <dt>Organisation internationale, institution publique</dt><dd>Données officielles, évaluations et rapports d'organes de contrôle (BNB, Cour des comptes, GRECO, CPT, OCDE…). Leurs méthodes sont publiques, mais leurs projections restent révisables.</dd>
+        <dt>Recherche scientifique</dt><dd>Travaux soumis à une évaluation par les pairs ou publiés par des centres de recherche. Ils sont à privilégier pour expliquer les causes. Le site les cite au format auteur-date, par exemple <span class="cite"><a href={url('bibliographie/#tsebelis2002')} data-bib="tsebelis2002">Tsebelis, 2002</a></span>, et les recense dans une <a href={url('bibliographie/')}>bibliographie</a> séparée de {bib.length} titres.</dd>
+        <dt>Presse</dt><dd>Utilisée surtout pour dater et rapporter des faits récents. Quand elle relaie un rapport, le site cherche à citer aussi le rapport lui-même.</dd>
+        <dt>Société civile, acteurs engagés</dt><dd>Partis, syndicats, organisations patronales, ONG. Leurs chiffres sont signalés comme tels et lus comme des arguments.</dd>
+      </dl>
+      <div class="pbar" role="img" aria-label={prof.map((p) => `${p.label} : ${p.n}`).join(', ')}>
+        {prof.map((p) => <span style={`flex:${p.n};background:${p.color}`} title={`${p.label} : ${p.n}`}></span>)}
+      </div>
+      <p class="note">{prof.map((p, i) => <>{i > 0 && ' · '}{p.court} : {p.n}</>)}</p>
+      <p>
+        La presse et les institutions dominent ce profil. Cela reflète la nature du sujet : l'actualité de 2025-2026 n'a pas encore été étudiée par la recherche. C'est aussi une limite, que la bibliographie scientifique vise à compenser.
+      </p>
+
+      <h2>Deux niveaux de lecture</h2>
+      <p>
+        Chaque dossier s'ouvre par <strong>l'essentiel en 30 secondes</strong> : trois phrases sans jargon. Viennent ensuite une section <strong>Pour comprendre</strong>, qui pose le contexte, puis le constat détaillé, une section <strong>Ce qu'en dit la recherche</strong> et les points de débat. Les termes techniques sont expliqués dans la marge et dans le <a href={url('lexique/')}>lexique</a>. Au survol ou au focus, chaque appel de note affiche le titre de la source.
       </p>
 
       <h2>La tendance de chaque dossier</h2>
@@ -82,4 +109,6 @@ const r = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${
   .reg dt { font-family: var(--sans); font-size: .9rem; font-weight: 600; }
   .reg dd { margin: 0; font-size: 1rem; }
   @media (max-width: 600px) { .reg { grid-template-columns: 1fr; gap: .2rem; } .reg dd { margin-bottom: .6rem; } }
+  .pbar { display: flex; height: 14px; gap: 2px; margin: 1rem 0 .4rem; }
+  .pbar span { display: block; }
 </style>

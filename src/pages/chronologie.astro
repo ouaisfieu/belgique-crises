@@ -31,7 +31,7 @@ const annees = [...new Set(events.map((e) => e.date.slice(0, 4)))];
             <li class={`t-${e.type}`}>
               <time class="mono">{formatDate(e.date, e.precision)}{e.date > '2026-11-26' && ' · à venir'}</time>
               <h3>{e.titre}</h3>
-              <p>{e.texte}<sup class="ref">{e.sources.map((s: number, i: number) => <>{i > 0 && <span class="sep">,</span>}<a href={url('sources/#s' + s)}>{s}</a></>)}</sup></p>
+              <p>{e.texte}<sup class="ref">{e.sources.map((s: number, i: number) => <>{i > 0 && <span class="sep">,</span>}<a href={url('sources/#s' + s)} data-ref={s}>{s}</a></>)}</sup></p>
               <a class="note" href={url(`dossiers/${e.dossier}/`)}>Dossier : {titre[e.dossier]} →</a>
             </li>
           ))}

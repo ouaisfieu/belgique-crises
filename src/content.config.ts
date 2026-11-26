@@ -35,6 +35,9 @@ const dossiers = defineCollection({
       .default([]),
     reponse: z.string(),
     surveiller: z.array(z.string()).default([]),
+    essentiel: z.array(z.string()).default([]),
+    concepts: z.array(z.string()).default([]),
+    lectures: z.array(z.string()).default([]),
     maj: z.coerce.date(),
   }),
 });

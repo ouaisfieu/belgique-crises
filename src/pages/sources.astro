@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { url, refsIn } from '../lib/meta';
+import { url, refsIn, TYPES } from '../lib/meta';
 import sources from '../data/sources.json';
 import chrono from '../data/chronologie.json';
 import indicateurs from '../data/indicateurs.json';
@@ -42,15 +42,21 @@ const nBase = sources.filter((s) => s.origine === 'base').length;
     <div class="tools">
       <label for="q" class="kicker">Filtrer</label>
       <input id="q" type="search" placeholder="Institution, média, mot-clé…" autocomplete="off" />
+      <select id="ty" aria-label="Type de source">
+        <option value="">Tous les types</option>
+        {Object.entries(TYPES).map(([k, v]) => <option value={k}>{v.label} ({sources.filter((s) => s.type === k).length})</option>)}
+      </select>
       <span class="note" id="n" aria-live="polite"></span>
+      <a href={url('bibliographie/')} style="margin-left:auto;font-family:var(--sans);font-size:.88rem">Bibliographie scientifique →</a>
     </div>
     <ol class="list">
       {sources.map((s) => (
-        <li id={`s${s.id}`} data-text={`${s.title} ${host(s.url)}`.toLowerCase()}>
+        <li id={`s${s.id}`} data-type={s.type} data-text={`${s.title} ${host(s.url)}`.toLowerCase()}>
           <span class="mono num">{s.id}</span>
           <div>
             {s.url ? <a href={s.url} rel="noopener" class="t">{s.title}</a> : <span class="t">{s.title}</span>}
             <div class="meta">
+              <span class="ty" style={`--c:${TYPES[s.type as keyof typeof TYPES]?.color}`}>{TYPES[s.type as keyof typeof TYPES]?.label}</span>
               {host(s.url) && <span class="mono host">{host(s.url)}</span>}
               {s.origine === 'complement' && <span class="chip">complément</span>}
               {(citedBy.get(s.id) ?? []).map((d) => <a class="cite" href={url(`dossiers/${d.id}/`)}>{d.titre}</a>)}
@@ -65,13 +71,16 @@ const nBase = sources.filter((s) => s.origine === 'base').length;
 <script>
   const q = document.getElementById('q') as HTMLInputElement;
   const n = document.getElementById('n')!;
+  const ty = document.getElementById('ty') as HTMLSelectElement;
   const items = [...document.querySelectorAll<HTMLLIElement>('.list li')];
-  q.addEventListener('input', () => {
+  function apply() {
     const v = q.value.trim().toLowerCase();
     let c = 0;
-    items.forEach((li) => { const ok = !v || (li.dataset.text || '').includes(v); li.hidden = !ok; if (ok) c++; });
-    n.textContent = v ? `${c} résultat${c > 1 ? 's' : ''}` : '';
-  });
+    items.forEach((li) => { const ok = (!v || (li.dataset.text || '').includes(v)) && (!ty.value || li.dataset.type === ty.value); li.hidden = !ok; if (ok) c++; });
+    n.textContent = v || ty.value ? `${c} résultat${c > 1 ? 's' : ''}` : '';
+  }
+  q.addEventListener('input', apply);
+  ty.addEventListener('change', apply);
 </script>
 
 <style>
@@ -87,4 +96,6 @@ const nBase = sources.filter((s) => s.origine === 'base').length;
   .meta { display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: center; margin-top: .25rem; font-family: var(--sans); font-size: .76rem; color: var(--muted); }
   .cite { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
   .cite:hover { color: var(--accent); }
+  select { font: inherit; font-family: var(--sans); font-size: .9rem; padding: .5rem .6rem; background: var(--card); color: var(--ink); border: 1px solid var(--rule); }
+  .ty { border-left: 3px solid var(--c); padding-left: .35rem; }
 </style>

@@ -23,8 +23,20 @@ surveiller:
   - "Accord budgétaire fédéral avant le 31 décembre 2026, ou chute du gouvernement"
   - "Vote de la suppression proprement dite du Sénat (majorité des deux tiers requise)"
   - "Garantie d'une représentation germanophone au niveau fédéral"
+essentiel:
+  - "La Belgique met souvent très longtemps à former ses gouvernements : 541 jours au fédéral en 2010-2011, 615 jours à Bruxelles en 2024-2026."
+  - "Fin novembre 2026, le gouvernement fédéral n'a toujours pas de budget pour 2027 et le Premier ministre se donne jusqu'au 31 décembre."
+  - "Les politologues expliquent ces blocages par le nombre de partis à mettre d'accord, la séparation des systèmes de partis du nord et du sud, et des règles conçues pour éviter qu'une communauté impose sa volonté à l'autre."
+concepts: ["affaires-courantes", "douziemes-provisoires", "consociativisme", "acteurs-de-veto", "vetocratie", "federalisme-centrifuge", "majorite-speciale", "revision-constitution"]
+lectures: ["deschouwer2026", "dumont2021", "dewinter2022", "swenden2006", "popelier2015", "tsebelis2002"]
 maj: 2026-11-26
 ---
+
+## Pour comprendre
+
+Depuis les années 1970, la Belgique est passée par six réformes de l'État, d'un pays unitaire à un État fédéral composé de trois Régions et de trois Communautés. Contrairement aux États-Unis ou à la Suisse, ce fédéralisme ne réunit pas des États qui existaient avant lui : il est né en **transférant des compétences du centre vers les entités fédérées** [@hooghe2004]. Les grands partis nationaux se sont scindés selon la frontière linguistique dans les années 1970. Depuis lors, il n'existe plus de parti présent dans tout le pays : chaque électeur vote pour des partis de sa seule communauté, alors que le gouvernement fédéral doit réunir les deux.
+
+Pour former une majorité, il faut donc mettre d'accord des partis qui ne rendent pas de comptes aux mêmes électeurs. Les règles constitutionnelles imposent en outre la parité linguistique au Conseil des ministres et des majorités spéciales pour toucher aux institutions. Ces règles, conçues pour protéger chaque communauté, multiplient les points où une réforme peut être bloquée.
 
 ## Le constat
 
@@ -42,6 +54,16 @@ Les critiques portent autant sur la méthode que sur le fond :
 
 - **La méthode.** Le Premier ministre a présenté la réforme comme ne nécessitant que « huit votes », ce que le CRISP a examiné de près [31]. L'opposition, notamment le PTB, reproche à la majorité d'avoir accéléré les votes et refusé les auditions d'experts et de citoyens [31, 33].
 - **Le fond.** Le PTB estime que le schéma retenu renforce l'exécutif et accentue la division du pays [32]. Des partenaires de la majorité eux-mêmes, le MR et Les Engagés, posent des conditions : une représentation garantie de la Communauté germanophone, l'association des entités fédérées et le refus de dépendre des voix de l'extrême droite pour modifier la Constitution [34, 35]. Le PS conditionne son soutien à la création d'une assemblée citoyenne et à l'inscription du droit à l'avortement dans la Constitution [136].
+
+## Ce qu'en dit la recherche
+
+La science politique décrit la Belgique comme le cas le plus abouti de **démocratie consociative** [@lijphart1977; @deschouwer2012]. Ce modèle repose sur de grandes coalitions, des vetos mutuels et une répartition proportionnelle des postes : il apaise les conflits entre groupes, mais au prix de négociations longues et de compromis complexes. Lijphart soutient que les démocraties consensuelles ne sont pas moins efficaces que les démocraties majoritaires [@lijphart2012]. Le cas belge récent met cette thèse à l'épreuve.
+
+Dumont et De Winter montrent que la Belgique avait déjà, entre 1946 et 1999, le système de négociation des coalitions le plus complexe d'Europe occidentale. La situation s'est encore aggravée depuis : le système de partis s'est fragmenté, les partis traditionnels ont perdu du terrain et le clivage communautaire s'est durci, avec l'essor d'un parti indépendantiste dont les positions restent inacceptables pour les partis francophones [@dumont2021]. Le pays atteint des valeurs record sur presque toutes les variables qui rendent une coalition difficile à former. Les auteurs relient explicitement ces difficultés à l'inertie et à l'inefficacité des politiques publiques. Ils se demandent même si le système peut encore gouverner « deux démocraties séparées » [@dewinter2022].
+
+La théorie des **acteurs de veto** éclaire ce mécanisme : plus le nombre d'acteurs dont l'accord est nécessaire augmente et plus leurs préférences s'écartent, plus le statu quo devient probable [@tsebelis2002]. Fukuyama parle de **vétocratie** pour désigner un système où la multiplication des points de blocage empêche l'action collective [@fukuyama2014]. Côté juridique, Popelier et Lemmens décrivent un fédéralisme dual, fait de compétences exclusives, d'instruments de consensus et d'obstruction, et d'éléments confédéraux. Ils y voient une « énigme » du fédéralisme comparé [@popelier2015]. Swenden et Jans soulignaient dès 2006 la lenteur du développement des relations intergouvernementales, tout en relevant que le système dispose aussi d'amortisseurs [@swenden2006].
+
+**Ce que la recherche ne dit pas.** Ces travaux expliquent la *difficulté* de gouverner. Ils n'établissent pas que la crise budgétaire de 2026 découle mécaniquement des institutions. Les désaccords de fond entre partenaires, sur la TVA, la part des recettes dans l'effort ou la taxation du capital, pèsent aussi lourd que les règles.
 
 ## Points de débat
 

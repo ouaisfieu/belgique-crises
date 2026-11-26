@@ -17,8 +17,10 @@ const desc =
 
 const nav = [
   ['dossiers', 'Dossiers'],
+  ['analyse', 'Analyse'],
   ['chronologie', 'Chronologie'],
   ['indicateurs', 'Indicateurs'],
+  ['lexique', 'Lexique'],
   ['sources', 'Sources'],
   ['methode', 'Méthode'],
   ['recherche', 'Recherche'],
@@ -73,6 +75,8 @@ const nav = [
           <h2>Explorer</h2>
           <ul>
             {nav.map(([href, label]) => <li><a href={url(href + '/')}>{label}</a></li>)}
+            <li><a href={url('bibliographie/')}>Bibliographie</a></li>
+            <li><a href={url('citer/')}>Citer ce site</a></li>
             <li><a href={url('a-propos/')}>À propos</a></li>
           </ul>
         </div>
@@ -86,7 +90,10 @@ const nav = [
         </div>
       </div>
     </footer>
+    <div class="pop" role="tooltip" hidden></div>
     <script>
+      import { initPreviews } from '../lib/previews';
+      initPreviews();
       const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
       const nav = document.getElementById('nav');
       btn?.addEventListener('click', () => {

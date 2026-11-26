@@ -157,3 +157,24 @@ sup.ref .sep { color: var(--muted); }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 .note { font-family: var(--sans); font-size: .82rem; color: var(--muted); line-height: 1.5; }
 table { border-collapse: collapse; width: 100%; }
+
+/* —— Author-date citations —— */
+.cite { font-size: .92em; color: var(--ink-2); white-space: normal; }
+.cite a { text-decoration: none; border-bottom: 1px dotted var(--green); color: var(--green); }
+.cite a:hover { border-bottom-style: solid; }
+
+/* —— Note preview —— */
+.pop { position: absolute; z-index: 20; max-width: 22rem; background: var(--ink); color: var(--paper); font-family: var(--sans); font-size: .8rem; line-height: 1.4; padding: .7rem .85rem; box-shadow: 0 6px 24px rgba(0,0,0,.18); pointer-events: none; }
+.pop b { display: block; font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; opacity: .7; margin-bottom: .25rem; font-weight: 600; }
+.pop[hidden] { display: none; }
+
+/* —— Print —— */
+@media print {
+  :root { --paper: #fff; --card: #fff; --ink: #000; }
+  .site-header, .site-footer, .side, .toc, .pager, .copy, .nav-toggle, .skip { display: none !important; }
+  body { font-size: 11pt; }
+  .layout { display: block !important; }
+  a[href^='http']::after { content: ' (' attr(href) ')'; font-size: 8pt; color: #555; word-break: break-all; }
+  sup.ref a::after, .cite a::after { content: '' !important; }
+  .chart-box, .essentiel, .reponse, .keyfig { break-inside: avoid; }
+}
