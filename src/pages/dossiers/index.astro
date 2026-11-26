@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import DossierCard from '../../components/DossierCard.astro';
+import { getCollection } from 'astro:content';
+import { AXES, STATUTS, REGISTRES } from '../../lib/meta';
+
+const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+---
+
+<Base title="Dossiers" current="dossiers">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">16 dossiers · 6 axes</p>
+      <h1>Les dossiers</h1>
+      <p class="lede">Chaque dossier rassemble le constat chiffré, les décisions des juridictions et des organes de contrôle, les critiques politiques, la position des pouvoirs publics et ce qu'il faut surveiller.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <form class="filters" aria-label="Filtrer les dossiers">
+      <fieldset>
+        <legend class="kicker">Tendance</legend>
+        <label><input type="radio" name="statut" value="" checked /> Toutes</label>
+        {Object.entries(STATUTS).map(([k, v]) => <label><input type="radio" name="statut" value={k} /> {v.label}</label>)}
+      </fieldset>
+      <fieldset>
+        <legend class="kicker">Registre</legend>
+        <label><input type="radio" name="registre" value="" checked /> Tous</label>
+        {Object.entries(REGISTRES).map(([k, v]) => <label><input type="radio" name="registre" value={k} /> {v.court}</label>)}
+      </fieldset>
+    </form>
+    <p class="note" id="count" aria-live="polite"></p>
+
+    {Object.entries(AXES).map(([k, axe]) => (
+      <section class="axe" data-axe={k}>
+        <div class="rule-title"><h2><span class="mono n">{axe.n}</span> {axe.label}</h2></div>
+        <div class="grid">
+          {dossiers.filter((d) => d.data.axe === k).map((d) => (
+            <div class="item" data-statut={d.data.statut} data-registres={d.data.registres.join(' ')}>
+              <DossierCard d={d} />
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<script>
+  const form = document.querySelector('.filters') as HTMLFormElement;
+  const count = document.getElementById('count')!;
+  function apply() {
+    const fd = new FormData(form);
+    const s = fd.get('statut') as string;
+    const r = fd.get('registre') as string;
+    let n = 0;
+    document.querySelectorAll<HTMLElement>('.item').forEach((el) => {
+      const ok = (!s || el.dataset.statut === s) && (!r || (el.dataset.registres || '').split(' ').includes(r));
+      el.hidden = !ok;
+      if (ok) n++;
+    });
+    document.querySelectorAll<HTMLElement>('.axe').forEach((a) => {
+      a.hidden = !a.querySelector('.item:not([hidden])');
+    });
+    count.textContent = s || r ? `${n} dossier${n > 1 ? 's' : ''} correspondant${n > 1 ? 's' : ''}` : '';
+  }
+  form.addEventListener('change', apply);
+</script>
+
+<style>
+  .filters { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; padding: 1.5rem 0 .5rem; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; font-family: var(--sans); font-size: .88rem; }
+  legend { float: left; margin-right: .8rem; }
+  label { cursor: pointer; display: inline-flex; gap: .35rem; align-items: center; }
+  input { accent-color: var(--accent); }
+  .n { color: var(--accent); font-size: 1rem; margin-right: .4rem; vertical-align: middle; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+  .item[hidden], .axe[hidden] { display: none; }
+</style>

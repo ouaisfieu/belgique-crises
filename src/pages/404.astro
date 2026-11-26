@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/meta';
+---
+<Base title="Page introuvable">
+  <header class="page-head"><div class="wrap">
+    <p class="kicker">Erreur 404</p>
+    <h1>Cette page n'existe pas</h1>
+    <p class="lede">Elle a peut-être été déplacée. <a href={url('')}>Retour à l'accueil</a> ou <a href={url('dossiers/')}>liste des dossiers</a>.</p>
+  </div></header>
+</Base>

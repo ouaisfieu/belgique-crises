@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Chart from '../components/Chart.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../lib/meta';
+import indicateurs from '../data/indicateurs.json';
+
+const dossiers = await getCollection('dossiers');
+const titre = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+---
+
+<Base title="Indicateurs" current="indicateurs">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{indicateurs.length} séries</p>
+      <h1>Indicateurs</h1>
+      <p class="lede">Les chiffres clés des dossiers, avec leur source et leur millésime. Les projections sont signalées par un « p ». En rouge : la valeur qui retient l'attention. En vert : un contre-indicateur.</p>
+    </div>
+  </header>
+  <div class="wrap grid">
+    {indicateurs.map((c) => (
+      <article class="box" id={'i-' + c.id}>
+        <h2>{c.titre}</h2>
+        <p class="note u">{c.unite}</p>
+        <Chart ind={c as any} />
+        <p class="note">
+          {c.note && <>{c.note} </>}Sources : {c.sources.map((s, i) => <>{i > 0 && ', '}<a href={url('sources/#s' + s)}>{s}</a></>)}.
+        </p>
+        <a class="link" href={url(`dossiers/${c.dossier}/`)}>{titre[c.dossier]} →</a>
+      </article>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: 1.2rem; padding-top: 2rem; }
+  .box { background: var(--card); border: 1px solid var(--rule); padding: 1.3rem 1.3rem 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
+  h2 { font-family: var(--sans); font-size: 1.05rem; font-weight: 650; }
+  .u { margin: 0 0 .8rem; }
+  .link { font-family: var(--sans); font-size: .85rem; margin-top: auto; padding-top: .6rem; border-top: 1px solid var(--rule); text-decoration: none; }
+</style>

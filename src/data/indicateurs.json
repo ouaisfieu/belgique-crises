@@ -1,0 +1,174 @@
+[
+  {
+    "id": "deficit",
+    "titre": "Solde des administrations publiques",
+    "unite": "% du PIB",
+    "type": "barres-verticales",
+    "note": "2026 à 2028 : projections BNB à politique inchangée (juin 2026). Seuil du Pacte de stabilité : −3 %.",
+    "seuil": { "valeur": -3, "label": "Seuil UE −3 %" },
+    "series": [
+      { "label": "2025", "valeur": -5.2 },
+      { "label": "2026p", "valeur": -5.3 },
+      { "label": "2027p", "valeur": -5.5 },
+      { "label": "2028p", "valeur": -5.7 }
+    ],
+    "sources": [10],
+    "dossier": "finances-publiques"
+  },
+  {
+    "id": "dette",
+    "titre": "Dette publique consolidée",
+    "unite": "% du PIB",
+    "type": "barres-verticales",
+    "note": "Projections BNB à politique inchangée (juin 2026). Seuil du Pacte : 60 %.",
+    "seuil": { "valeur": 60, "label": "Seuil UE 60 %" },
+    "series": [
+      { "label": "2025", "valeur": 107.9 },
+      { "label": "2026p", "valeur": 111.3 },
+      { "label": "2027p", "valeur": 112.9 },
+      { "label": "2028p", "valeur": 114.8 }
+    ],
+    "sources": [10],
+    "dossier": "finances-publiques"
+  },
+  {
+    "id": "coin-fiscal",
+    "titre": "Coin fiscal, salarié isolé au salaire moyen (2025)",
+    "unite": "% du coût du travail",
+    "type": "barres",
+    "note": "Moyenne OCDE : donnée 2024. La Belgique est au 1er rang de l'OCDE.",
+    "series": [
+      { "label": "Belgique", "valeur": 52.5, "accent": true },
+      { "label": "Allemagne", "valeur": 49.3 },
+      { "label": "France", "valeur": 47.2 },
+      { "label": "Moyenne OCDE", "valeur": 34.9 }
+    ],
+    "sources": [11],
+    "dossier": "fiscalite-aides"
+  },
+  {
+    "id": "prisons",
+    "titre": "Population carcérale",
+    "unite": "détenus",
+    "type": "barres-verticales",
+    "note": "Capacité officielle à la mi-septembre 2026 : 11 388 places.",
+    "seuil": { "valeur": 11388, "label": "Places : 11 388" },
+    "series": [
+      { "label": "2016", "valeur": 10500 },
+      { "label": "janv. 2025", "valeur": 12596 },
+      { "label": "juin 2025", "valeur": 13118 },
+      { "label": "déc. 2025", "valeur": 13537 },
+      { "label": "sept. 2026", "valeur": 13604 }
+    ],
+    "sources": [125, 3, 153, 56, 57],
+    "dossier": "prisons"
+  },
+  {
+    "id": "ipc",
+    "titre": "Indice de perception de la corruption",
+    "unite": "score sur 100",
+    "type": "barres-verticales",
+    "note": "Plus le score est élevé, moins la corruption est perçue. Score stable à 69 en 2024 et 2025.",
+    "series": [
+      { "label": "2016", "valeur": 77 },
+      { "label": "2021", "valeur": 73 },
+      { "label": "2024", "valeur": 69 },
+      { "label": "2025", "valeur": 69 }
+    ],
+    "base": 60,
+    "sources": [23],
+    "dossier": "integrite-publique"
+  },
+  {
+    "id": "greco",
+    "titre": "Recommandations GRECO, 5e cycle (nov. 2025)",
+    "unite": "recommandations sur 22",
+    "type": "barres",
+    "series": [
+      { "label": "Mises en œuvre", "valeur": 8 },
+      { "label": "Partiellement", "valeur": 10 },
+      { "label": "Non mises en œuvre", "valeur": 4, "accent": true }
+    ],
+    "sources": [6, 155],
+    "dossier": "integrite-publique"
+  },
+  {
+    "id": "justice",
+    "titre": "Moyens de la justice : Belgique et moyenne européenne",
+    "unite": "pour 100 000 habitants",
+    "type": "groupes",
+    "note": "CEPEJ, cycle 2024 (données 2022).",
+    "groupes": ["Belgique", "Moyenne européenne"],
+    "series": [
+      { "label": "Juges", "valeurs": [14.4, 22] },
+      { "label": "Procureurs", "valeurs": [7.5, 12] }
+    ],
+    "sources": [21],
+    "dossier": "justice-police"
+  },
+  {
+    "id": "fedasil",
+    "titre": "Dotation de Fedasil",
+    "unite": "millions d'euros",
+    "type": "barres-verticales",
+    "note": "Trajectoire annoncée par le gouvernement, telle que relevée par Myria et l'IFDH : −83 % entre 2023 et 2029.",
+    "series": [
+      { "label": "2023", "valeur": 838 },
+      { "label": "2029 (prévu)", "valeur": 138, "accent": true }
+    ],
+    "sources": [133],
+    "dossier": "accueil-asile"
+  },
+  {
+    "id": "pauvrete-regions",
+    "titre": "Pauvreté subjective par région (2025)",
+    "unite": "% de la population",
+    "type": "barres",
+    "series": [
+      { "label": "Bruxelles", "valeur": 29.4, "accent": true },
+      { "label": "Wallonie", "valeur": 21.9 },
+      { "label": "Flandre", "valeur": 9.4 }
+    ],
+    "sources": [29],
+    "dossier": "pauvrete-logement-numerique"
+  },
+  {
+    "id": "arope",
+    "titre": "Risque de pauvreté ou d'exclusion sociale (AROPE)",
+    "unite": "% de la population",
+    "type": "barres-verticales",
+    "note": "Baisse statistiquement significative selon Statbel : l'un des contre-indicateurs du constat.",
+    "series": [
+      { "label": "2019", "valeur": 20.1 },
+      { "label": "2025", "valeur": 16.5, "positif": true }
+    ],
+    "sources": [29],
+    "dossier": "pauvrete-logement-numerique"
+  },
+  {
+    "id": "anvers",
+    "titre": "Arrestations liées aux stupéfiants, port d'Anvers",
+    "unite": "arrestations",
+    "type": "barres-verticales",
+    "series": [
+      { "label": "2024", "valeur": 128 },
+      { "label": "2025", "valeur": 207, "accent": true }
+    ],
+    "sources": [76],
+    "dossier": "narcotrafic-blanchiment"
+  },
+  {
+    "id": "defense",
+    "titre": "Dépenses de défense",
+    "unite": "% du PIB",
+    "type": "barres-verticales",
+    "note": "2035 : objectif OTAN fixé au sommet de La Haye (3,5 % de défense « de base » et 1,5 % de dépenses connexes).",
+    "series": [
+      { "label": "2024", "valeur": 1.3 },
+      { "label": "2025", "valeur": 2.0 },
+      { "label": "2035 (objectif)", "valeur": 5.0, "accent": true }
+    ],
+    "sources": [81, 83, 85],
+    "dossier": "cyber-defense"
+  }
+]

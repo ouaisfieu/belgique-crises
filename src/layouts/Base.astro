@@ -1,0 +1,98 @@
+---
+import '../styles/global.css';
+import { url, MAJ } from '../lib/meta';
+
+interface Props {
+  title?: string;
+  description?: string;
+  current?: string;
+  index?: boolean;
+}
+const { title, description, current = '', index = false } = Astro.props;
+const siteName = 'Belgique, état des crises';
+const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : observatoire des défaillances de l'État belge`;
+const desc =
+  description ??
+  "Observatoire documenté des défaillances de l'État belge : 16 dossiers, des centaines de sources, les verdicts des juridictions et des organes de contrôle, et les réponses des pouvoirs publics.";
+
+const nav = [
+  ['dossiers', 'Dossiers'],
+  ['chronologie', 'Chronologie'],
+  ['indicateurs', 'Indicateurs'],
+  ['sources', 'Sources'],
+  ['methode', 'Méthode'],
+  ['recherche', 'Recherche'],
+];
+---
+
+<!doctype html>
+<html lang="fr-BE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_BE" />
+    <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={url('')}>
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          {siteName}
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Navigation principale">
+          {nav.map(([href, label]) => (
+            <a href={url(href + '/')} aria-current={current === href ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main id="contenu" data-pagefind-body={index ? '' : undefined}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap cols">
+        <div>
+          <h2>{siteName}</h2>
+          <p style="max-width:30rem;margin:0 0 .8rem">
+            Observatoire indépendant et sourcé. Chaque affirmation renvoie à une source publique numérotée. Les critiques sont classées selon leur nature : constat judiciaire, constat d'un organe de contrôle ou critique politique.
+          </p>
+          <p style="margin:0">Mis à jour le {MAJ}. Textes sous licence CC BY-SA 4.0.</p>
+        </div>
+        <div>
+          <h2>Explorer</h2>
+          <ul>
+            {nav.map(([href, label]) => <li><a href={url(href + '/')}>{label}</a></li>)}
+            <li><a href={url('a-propos/')}>À propos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Projets liés</h2>
+          <ul>
+            <li><a href="https://ouaisfieu.github.io/failles/">Failles : anatomie critique</a></li>
+            <li><a href="https://ouaisfieu.github.io/belgique-greco/">Belgique × GRECO</a></li>
+            <li><a href="https://github.com/ouaisfieu/belgique-crises">Code source</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
+      const nav = document.getElementById('nav');
+      btn?.addEventListener('click', () => {
+        const open = nav?.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(!!open));
+      });
+    </script>
+  </body>
+</html>

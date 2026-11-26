@@ -1,0 +1,127 @@
+---
+// Build-time SVG chart: no client JavaScript.
+interface Point { label: string; valeur?: number; valeurs?: number[]; accent?: boolean; positif?: boolean }
+interface Props {
+  ind: {
+    id: string;
+    titre: string;
+    unite: string;
+    type: 'barres' | 'barres-verticales' | 'groupes';
+    series: Point[];
+    seuil?: { valeur: number; label: string };
+    base?: number;
+    groupes?: string[];
+  };
+}
+const { ind } = Astro.props;
+const fmt = (n: number) => n.toLocaleString('fr-BE', { maximumFractionDigits: 1 });
+const fill = (p: Point) => (p.accent ? 'var(--accent)' : p.positif ? 'var(--green)' : 'var(--ink-2)');
+
+let svg = '';
+const W = 600;
+
+if (ind.type === 'barres') {
+  const rowH = 34;
+  const labelW = 150;
+  const valW = 64;
+  const H = ind.series.length * rowH + 8;
+  const max = Math.max(...ind.series.map((s) => s.valeur ?? 0));
+  const scale = (v: number) => ((W - labelW - valW) * v) / max;
+  svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ind.titre}">` +
+    ind.series
+      .map((s, i) => {
+        const y = i * rowH + 4;
+        const w = scale(s.valeur ?? 0);
+        return `<text x="${labelW - 10}" y="${y + 19}" text-anchor="end" class="lbl">${s.label}</text>
+        <rect x="${labelW}" y="${y + 5}" width="${w}" height="${rowH - 14}" fill="${fill(s)}" />
+        <text x="${labelW + w + 8}" y="${y + 19}" class="val">${fmt(s.valeur ?? 0)}</text>`;
+      })
+      .join('') +
+    `</svg>`;
+}
+
+if (ind.type === 'groupes') {
+  const groups = ind.groupes ?? [];
+  const barH = 16;
+  const blockH = groups.length * (barH + 4) + 18;
+  const labelW = 110;
+  const valW = 50;
+  const H = ind.series.length * blockH + 34;
+  const max = Math.max(...ind.series.flatMap((s) => s.valeurs ?? []));
+  const scale = (v: number) => ((W - labelW - valW) * v) / max;
+  const colors = ['var(--accent)', 'var(--muted)'];
+  svg =
+    `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ind.titre}">` +
+    groups
+      .map((g, gi) => `<rect x="${labelW + gi * 190}" y="4" width="12" height="12" fill="${colors[gi]}"/><text x="${labelW + gi * 190 + 18}" y="15" class="lbl">${g}</text>`)
+      .join('') +
+    ind.series
+      .map((s, i) => {
+        const y0 = 34 + i * blockH;
+        return (
+          `<text x="${labelW - 10}" y="${y0 + 16}" text-anchor="end" class="lbl">${s.label}</text>` +
+          (s.valeurs ?? [])
+            .map((v, gi) => {
+              const y = y0 + gi * (barH + 4);
+              const w = scale(v);
+              return `<rect x="${labelW}" y="${y}" width="${w}" height="${barH}" fill="${colors[gi]}"/><text x="${labelW + w + 6}" y="${y + 13}" class="val">${fmt(v)}</text>`;
+            })
+            .join('')
+        );
+      })
+      .join('') +
+    `</svg>`;
+}
+
+if (ind.type === 'barres-verticales') {
+  const H = 260;
+  const padT = ind.seuil ? 46 : 28, padB = 34, padL = 8, padR = 8;
+  const vals = ind.series.map((s) => s.valeur ?? 0);
+  const extra = ind.seuil ? [ind.seuil.valeur] : [];
+  let min = ind.base ?? Math.min(0, ...vals, ...extra);
+  let max = Math.max(ind.base ?? 0, ...vals, ...extra);
+  if (max <= 0) max = 0;
+  const span = max - min || 1;
+  const y = (v: number) => padT + ((max - v) / span) * (H - padT - padB);
+  const zero = y(Math.max(min, Math.min(max, ind.base ?? 0)));
+  const n = ind.series.length;
+  const slot = (W - padL - padR) / n;
+  const bw = Math.min(84, slot * 0.56);
+  const neg = max <= 0;
+  svg =
+    `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ind.titre}">` +
+    `<line x1="${padL}" x2="${W - padR}" y1="${zero}" y2="${zero}" stroke="var(--rule-strong)" stroke-width="1"/>` +
+    ind.series
+      .map((s, i) => {
+        const v = s.valeur ?? 0;
+        const cx = padL + slot * i + slot / 2;
+        const yv = y(v);
+        const top = Math.min(yv, zero);
+        const h = Math.abs(zero - yv);
+        const vy = neg ? yv + 18 : yv - 8;
+        const ly = neg ? padT - 8 : H - 10;
+        return `<rect x="${cx - bw / 2}" y="${top}" width="${bw}" height="${Math.max(h, 1)}" fill="${fill(s)}"/>
+          <text x="${cx}" y="${vy}" text-anchor="middle" class="val">${fmt(v)}</text>
+          <text x="${cx}" y="${ly}" text-anchor="middle" class="lbl">${s.label}</text>`;
+      })
+      .join('') +
+    (ind.seuil
+      ? `<line x1="${padL}" x2="${W - padR}" y1="${y(ind.seuil.valeur)}" y2="${y(ind.seuil.valeur)}" stroke="var(--accent)" stroke-dasharray="5 4" stroke-width="1.5"/>
+         <line x1="${padL}" x2="${padL + 26}" y1="8" y2="8" stroke="var(--accent)" stroke-dasharray="5 4" stroke-width="1.5"/>
+         <text x="${padL + 34}" y="12" class="seuil">${ind.seuil.label}</text>`
+      : '') +
+    `</svg>`;
+}
+---
+
+<figure class="chart" id={ind.id}>
+  <Fragment set:html={svg} />
+</figure>
+
+<style>
+  .chart { margin: 0; }
+  .chart :global(svg) { width: 100%; height: auto; display: block; overflow: visible; }
+  .chart :global(.lbl) { font-family: var(--sans); font-size: 13px; fill: var(--muted); }
+  .chart :global(.val) { font-family: var(--mono); font-size: 13px; fill: var(--ink); font-weight: 500; }
+  .chart :global(.seuil) { font-family: var(--sans); font-size: 12px; fill: var(--accent); font-weight: 600; }
+</style>

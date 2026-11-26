@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/meta';
+---
+
+<Base title="À propos">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">Le projet</p>
+      <h1>À propos</h1>
+      <p class="lede">Un observatoire statique, ouvert et sourcé, pour suivre les crises de l'État belge dans la durée.</p>
+    </div>
+  </header>
+  <div class="wrap prose" style="padding-top:1rem">
+    <h2>Pourquoi ce site</h2>
+    <p>
+      Les critiques adressées à l'État belge sont nombreuses, mais dispersées entre les arrêts de la CEDH, les rapports de la BNB, les évaluations du GRECO et du GAFI, les avis du Conseil pénitentiaire et les communiqués syndicaux ou patronaux. Ce site les rassemble en seize dossiers. Il distingue ce qui est jugé, ce qui est mesuré et ce qui est débattu.
+    </p>
+    <h2>Projets voisins</h2>
+    <p>
+      <a href="https://ouaisfieu.github.io/failles/"><strong>Failles</strong></a> propose une anatomie critique et engagée de l'État belge.
+      <a href="https://ouaisfieu.github.io/belgique-greco/"><strong>Belgique × GRECO</strong></a> suit en détail les recommandations anticorruption du Conseil de l'Europe.
+      <em>Belgique, état des crises</em> est complémentaire de ces deux projets. Il adopte un ton d'observatoire : il donne la position des pouvoirs publics et des contre-indicateurs, et il présente les tendances dossier par dossier.
+    </p>
+    <h2>Technique</h2>
+    <p>
+      Le site est construit en JAMstack avec <a href="https://astro.build">Astro</a>. Le contenu est rédigé en Markdown, et les données (sources, chronologie, indicateurs) sont stockées en JSON. Les graphiques sont des SVG générés à la compilation, sans JavaScript, et la recherche plein texte utilise <a href="https://pagefind.app">Pagefind</a>. Le site n'utilise ni cookies ni traceurs, et ses polices sont hébergées localement. Il est déployé sur GitHub Pages à chaque modification de la branche principale.
+    </p>
+    <h2>Contribuer</h2>
+    <p>
+      Chaque dossier est un fichier Markdown dans <code>src/content/dossiers/</code>. Pour citer une source, il suffit d'écrire son numéro entre crochets, par exemple [12]. Le lien vers la page des sources est créé automatiquement. Les nouvelles sources s'ajoutent dans <code>src/data/sources.json</code>.
+    </p>
+    <h2>Licence</h2>
+    <p>Les textes sont publiés sous licence Creative Commons BY-SA 4.0. Le code est libre.</p>
+    <p><a class="btn primary" href={url('dossiers/')}>Parcourir les dossiers</a></p>
+  </div>
+</Base>

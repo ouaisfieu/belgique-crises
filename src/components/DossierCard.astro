@@ -1,0 +1,41 @@
+---
+import { url, STATUTS, REGISTRES } from '../lib/meta';
+const { d } = Astro.props;
+const st = STATUTS[d.data.statut as keyof typeof STATUTS];
+---
+
+<a class="card" href={url(`dossiers/${d.id}/`)}>
+  <div class="top">
+    <span class={`badge st-${d.data.statut}`}>{st.label}</span>
+    <span class="num mono">{String(d.data.ordre).padStart(2, '0')}</span>
+  </div>
+  <p class="fig mono">{d.data.chiffre.valeur}</p>
+  <p class="fig-leg">{d.data.chiffre.legende}</p>
+  <h3>{d.data.titre}</h3>
+  <div class="chips">
+    {d.data.registres.map((r: string) => <span class="chip">{REGISTRES[r as keyof typeof REGISTRES].court}</span>)}
+  </div>
+</a>
+
+<style>
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: 1.1rem 1.1rem 1.2rem;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    text-decoration: none;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+    min-height: 100%;
+  }
+  .card:hover { border-color: var(--ink); color: var(--ink); transform: translateY(-2px); }
+  .card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .num { font-size: .8rem; color: var(--muted); }
+  .fig { font-size: 2rem; line-height: 1; margin: .7rem 0 0; font-weight: 500; letter-spacing: -0.02em; }
+  .fig-leg { font-family: var(--sans); font-size: .78rem; line-height: 1.4; color: var(--muted); margin: 0 0 .4rem; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  h3 { font-size: 1.22rem; font-weight: 600; margin-top: auto; padding-top: .6rem; border-top: 1px solid var(--rule); }
+  .chips { display: flex; gap: .3rem; flex-wrap: wrap; }
+</style>

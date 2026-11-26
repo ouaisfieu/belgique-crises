@@ -1,0 +1,158 @@
+---
+import Base from '../layouts/Base.astro';
+import DossierCard from '../components/DossierCard.astro';
+import { getCollection } from 'astro:content';
+import { url, AXES, STATUTS, REGISTRES, MAJ, formatDate } from '../lib/meta';
+import chrono from '../data/chronologie.json';
+import sources from '../data/sources.json';
+
+const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+const parAxe = Object.entries(AXES).map(([k, v]) => ({ k, ...v, items: dossiers.filter((d) => d.data.axe === k) }));
+const compte = Object.keys(STATUTS).map((s) => ({ s, n: dossiers.filter((d) => d.data.statut === s).length }));
+const recents = [...chrono].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+const titreDossier = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+---
+
+<Base current="">
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Observatoire · état au {MAJ}</p>
+      <h1>Belgique,<br /><em>état des crises</em></h1>
+      <p class="dek">
+        Un État parmi les plus dépensiers d'Europe, régulièrement condamné par ses propres juges et par les juridictions européennes.
+        Seize dossiers documentés, {sources.length} sources publiques, et une règle : séparer ce qu'ont constaté les tribunaux,
+        ce qu'ont mesuré les organes de contrôle et ce que dénoncent les acteurs politiques.
+      </p>
+      <div class="statuts" aria-label="Répartition des dossiers par tendance">
+        {compte.map(({ s, n }) => (
+          <div class="statut">
+            <span class="mono n">{n}</span>
+            <span class={`badge st-${s}`}>{STATUTS[s as keyof typeof STATUTS].label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap these">
+    <div class="these-grid">
+      <div>
+        <p class="kicker">Le diagnostic</p>
+        <h2>Pas un manque d'argent, mais une crise d'exécution</h2>
+      </div>
+      <div class="prose">
+        <p>
+          Les dépenses publiques belges atteignaient 53,5 % du PIB en 2023, contre 49,5 % dans la zone euro<sup class="ref"><a href={url('sources/#s1')}>1</a></sup>.
+          Pourtant, l'État accumule les manquements à ses propres lois, à ses engagements européens et à l'État de droit.
+          Trois défaillances liées les unes aux autres reviennent dans tous les dossiers :
+        </p>
+        <ol class="patho">
+          <li><strong>La fragmentation du pouvoir et le poids des partis.</strong> La responsabilité budgétaire et climatique se dilue entre niveaux de pouvoir, et les blocages se multiplient : 615 jours sans gouvernement bruxellois, un budget fédéral 2027 toujours introuvable fin novembre 2026.</li>
+          <li><strong>Une dépense peu efficace.</strong> La justice manque de magistrats alors que son coût par habitant dépasse la moyenne européenne. Les aides aux entreprises atteignent des records européens sans conditions contraignantes.</li>
+          <li><strong>Un fossé entre les lois et leur application.</strong> Plus de 10 000 décisions de justice sur l'accueil n'ont pas été exécutées, et les prisons restent surpeuplées malgré les astreintes.</li>
+        </ol>
+        <p><a href={url('methode/')}>Lire la méthode et les contre-indicateurs →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    {parAxe.map((axe) => (
+      <div class="axe">
+        <div class="rule-title">
+          <h2><span class="mono axe-n">{axe.n}</span> {axe.label}</h2>
+        </div>
+        <div class="grid">
+          {axe.items.map((d) => <DossierCard d={d} />)}
+        </div>
+      </div>
+    ))}
+  </section>
+
+  <section class="wrap">
+    <div class="rule-title"><h2>Trois registres de critique</h2><a href={url('methode/')}>Méthode</a></div>
+    <div class="registres">
+      {Object.entries(REGISTRES).map(([k, r], i) => (
+        <div class="reg">
+          <span class="mono reg-n">{i + 1}</span>
+          <h3>{r.label}</h3>
+          <p>{r.desc}</p>
+          <p class="note">{dossiers.filter((d) => d.data.registres.includes(k as any)).length} dossiers concernés</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap duo">
+    <div>
+      <div class="rule-title"><h2>Derniers jalons</h2><a href={url('chronologie/')}>Toute la chronologie</a></div>
+      <ol class="recent">
+        {recents.map((e) => (
+          <li>
+            <time class="mono">{formatDate(e.date, e.precision)}{e.date > '2026-11-26' && <span class="avenir">à venir</span>}</time>
+            <div>
+              <a href={url(`dossiers/${e.dossier}/`)}><strong>{e.titre}</strong></a>
+              <span class="note"> · {titreDossier[e.dossier]}</span>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+    <aside class="contre">
+      <p class="kicker">Contre-indicateurs</p>
+      <h2>Ce qui tempère le constat</h2>
+      <ul>
+        <li><span class="mono big">60,1 % du PIB</span>Une position extérieure nette largement créditrice<sup class="ref"><a href={url('sources/#s26')}>26</a></sup></li>
+        <li><span class="mono big">3,48 % du PIB</span>Pour la R&D en 2020, au-dessus de l'objectif européen de 3 %<sup class="ref"><a href={url('sources/#s27')}>27</a></sup></li>
+        <li><span class="mono big">20,1 → 16,5 %</span>Baisse du risque de pauvreté ou d'exclusion sociale entre 2019 et 2025<sup class="ref"><a href={url('sources/#s29')}>29</a></sup></li>
+        <li><span class="mono big">Gini 23,4</span>Une dispersion des revenus contenue en Flandre et en Wallonie (2024)<sup class="ref"><a href={url('sources/#s28')}>28</a></sup></li>
+      </ul>
+    </aside>
+  </section>
+</Base>
+
+<style>
+  .hero { padding: 4.5rem 0 3rem; border-bottom: 1px solid var(--rule-strong); background:
+    linear-gradient(90deg, var(--ink) 0 6px, var(--amber) 6px 12px, var(--accent) 12px 18px, transparent 18px) left top / 18px 100% no-repeat; }
+  .hero .wrap { padding-left: 2.5rem; }
+  h1 { font-size: clamp(3rem, 9vw, 6.6rem); font-weight: 400; line-height: .95; letter-spacing: -0.03em; margin: 1rem 0 1.6rem; }
+  h1 em { font-style: italic; color: var(--accent); }
+  .dek { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.45; max-width: 44rem; color: var(--ink-2); margin: 0 0 2.2rem; }
+  .statuts { display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; }
+  .statut { display: flex; align-items: center; gap: .6rem; }
+  .statut .n { font-size: 2rem; line-height: 1; }
+
+  .these { padding-top: 3.5rem; }
+  .these-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem; }
+  .these h2 { font-size: 2rem; font-weight: 500; margin-top: .5rem; }
+  .patho { padding-left: 1.2rem; }
+  .patho li::marker { font-family: var(--mono); color: var(--accent); }
+  @media (max-width: 860px) { .these-grid { grid-template-columns: 1fr; gap: 1rem; } }
+
+  .axe-n { color: var(--accent); font-size: 1rem; margin-right: .5rem; vertical-align: middle; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+
+  .registres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .reg { border-left: 3px solid var(--ink); padding-left: 1rem; }
+  .reg:nth-child(2) { border-color: var(--amber); }
+  .reg:nth-child(3) { border-color: var(--accent); }
+  .reg-n { font-size: .8rem; color: var(--muted); }
+  .reg h3 { font-size: 1.2rem; margin: .3rem 0 .5rem; }
+  .reg p { margin: 0 0 .4rem; font-size: 1rem; }
+  @media (max-width: 760px) { .registres { grid-template-columns: 1fr; } }
+
+  .duo { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: start; }
+  @media (max-width: 860px) { .duo { grid-template-columns: 1fr; } }
+  .recent { list-style: none; padding: 0; margin: 0; }
+  .recent li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+  .recent time { font-size: .78rem; color: var(--muted); padding-top: .2rem; }
+  .recent a { text-decoration: none; }
+  .avenir { display: block; color: var(--blue); font-family: var(--sans); font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; margin-top: .2rem; }
+  @media (max-width: 560px) { .recent li { grid-template-columns: 1fr; gap: .2rem; } }
+
+  .contre { margin-top: 4rem; background: var(--green-soft); padding: 1.5rem; border-top: 3px solid var(--green); }
+  .contre .kicker { color: var(--green); }
+  .contre h2 { font-size: 1.4rem; font-weight: 500; margin: .4rem 0 1rem; }
+  .contre ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; font-size: .98rem; line-height: 1.4; }
+  .contre .big { display: block; font-size: 1.25rem; color: var(--green); font-weight: 500; }
+</style>

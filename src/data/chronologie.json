@@ -1,0 +1,433 @@
+[
+ {
+  "date": "2014-11-25",
+  "titre": "Arrêt Vasilescu c. Belgique",
+  "texte": "La CEDH condamne la Belgique pour des conditions de détention inhumaines liées à la surpopulation. Dix ans plus tard, l'exécution de l'arrêt est toujours sous surveillance du Comité des ministres.",
+  "dossier": "prisons",
+  "type": "juridique",
+  "sources": [
+   125,
+   154
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2019-06-01",
+  "titre": "Rejet d'une loi climat fédérale",
+  "texte": "Un projet de loi climat spéciale est rejeté. La politique climatique reste répartie entre le fédéral et les trois régions, sans cadre contraignant commun.",
+  "dossier": "climat-energie",
+  "type": "politique",
+  "sources": [
+   20
+  ],
+  "precision": "annee"
+ },
+ {
+  "date": "2020-01-23",
+  "titre": "GRECO : 22 recommandations (5e cycle)",
+  "texte": "Publication du rapport d'évaluation sur l'exécutif central et la police fédérale : 22 recommandations adressées à la Belgique.",
+  "dossier": "integrite-publique",
+  "type": "controle",
+  "sources": [
+   6,
+   155
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2021-06-01",
+  "titre": "Révélation de la pollution PFAS autour de 3M",
+  "texte": "Des concentrations anormales de PFAS sont mesurées autour du site 3M de Zwijndrecht et du chantier Oosterweel.",
+  "dossier": "pfas",
+  "type": "controle",
+  "sources": [
+   116
+  ],
+  "precision": "annee"
+ },
+ {
+  "date": "2021-06-17",
+  "titre": "Affaire Climat : première condamnation",
+  "texte": "Le tribunal de première instance de Bruxelles reconnaît une faute des autorités fédérale et régionales dans leur politique climatique.",
+  "dossier": "climat-energie",
+  "type": "juridique",
+  "sources": [
+   8
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2022-12-19",
+  "titre": "Échec de la commission « passé colonial »",
+  "texte": "La commission parlementaire spéciale créée en 2020 se sépare sans adopter de recommandations.",
+  "dossier": "passe-colonial",
+  "type": "politique",
+  "sources": [
+   119,
+   120
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2023-07-18",
+  "titre": "Arrêt pilote Camara c. Belgique",
+  "texte": "La CEDH constate un manquement systémique : l'État refuse d'exécuter les décisions de justice ordonnant l'accueil des demandeurs d'asile.",
+  "dossier": "accueil-asile",
+  "type": "juridique",
+  "sources": [
+   5,
+   54
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2023-11-30",
+  "titre": "Affaire Climat : la cour d'appel va plus loin",
+  "texte": "La cour d'appel de Bruxelles confirme la faute et y ajoute une violation des droits humains, avec une injonction de réduction des émissions.",
+  "dossier": "climat-energie",
+  "type": "juridique",
+  "sources": [
+   8,
+   111
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2024-06-09",
+  "titre": "Élections fédérales, régionales et européennes",
+  "texte": "Point de départ de la crise bruxelloise : il faudra 615 jours pour installer un gouvernement régional de plein exercice.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   18
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2024-12-02",
+  "titre": "Enfants métis : crime contre l'humanité",
+  "texte": "La cour d'appel de Bruxelles condamne l'État pour l'enlèvement et la ségrégation de cinq femmes métisses nées au Congo belge.",
+  "dossier": "passe-colonial",
+  "type": "juridique",
+  "sources": [
+   9
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2025-02-03",
+  "titre": "Le gouvernement De Wever (« Arizona ») prête serment",
+  "texte": "N-VA, MR, Les Engagés, Vooruit et CD&V gouvernent sur la base d'un accord qui prévoit la suppression du Sénat, la limitation des allocations de chômage et une réforme des pensions.",
+  "dossier": "reformes-arizona",
+  "type": "politique",
+  "sources": [
+   37
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2025-02-15",
+  "titre": "Prisons : premières astreintes",
+  "texte": "La cour d'appel de Bruxelles (puis celle de Mons en avril) condamne l'État à réduire la surpopulation sous astreinte de 2 000 € par jour.",
+  "dossier": "prisons",
+  "type": "juridique",
+  "sources": [
+   58
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2025-05-15",
+  "titre": "Visite du CPT dans les prisons belges",
+  "texte": "Le Comité européen pour la prévention de la torture visite plusieurs établissements, dont Turnhout et Gand.",
+  "dossier": "prisons",
+  "type": "controle",
+  "sources": [
+   65,
+   127
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2025-06-27",
+  "titre": "GAFI : la Belgique sous suivi renforcé",
+  "texte": "Le rapport d'évaluation mutuelle relève de sérieuses lacunes d'efficacité dans la lutte contre le blanchiment.",
+  "dossier": "narcotrafic-blanchiment",
+  "type": "controle",
+  "sources": [
+   13
+  ],
+  "precision": "annee"
+ },
+ {
+  "date": "2025-07-18",
+  "titre": "Loi d'urgence sur la surpopulation carcérale",
+  "texte": "Adoptée en juillet, elle n'a pas, selon le Conseil pénitentiaire, enrayé les entrées fin 2025.",
+  "dossier": "prisons",
+  "type": "politique",
+  "sources": [
+   56
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2025-07-20",
+  "titre": "Chômage limité dans le temps",
+  "texte": "La loi limite les allocations de chômage à 24 mois au maximum ; les fins de droit commencent par vagues en 2026.",
+  "dossier": "reformes-arizona",
+  "type": "politique",
+  "sources": [
+   14,
+   105
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2025-11-21",
+  "titre": "GRECO : 8 recommandations sur 22",
+  "texte": "L'addendum au 2e rapport de conformité constate que seules 8 recommandations sont mises en œuvre de façon satisfaisante.",
+  "dossier": "integrite-publique",
+  "type": "controle",
+  "sources": [
+   6,
+   155
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2025-11-24",
+  "titre": "Accord budgétaire 2026",
+  "texte": "Après des semaines de crise, la coalition s'accorde sur un effort de 9,2 milliards d'euros d'ici 2029, au premier jour d'une grève nationale.",
+  "dossier": "finances-publiques",
+  "type": "politique",
+  "sources": [
+   152
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2025-12-04",
+  "titre": "Conseil pénitentiaire : « catastrophe carcérale »",
+  "texte": "Avis 4 : 13 537 détenus et près de 700 personnes dormant au sol.",
+  "dossier": "prisons",
+  "type": "controle",
+  "sources": [
+   56
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-01-26",
+  "titre": "PNEC jugé non conforme",
+  "texte": "La Commission européenne estime que le plan énergie-climat belge ne respecte pas les trajectoires 2030.",
+  "dossier": "climat-energie",
+  "type": "controle",
+  "sources": [
+   25
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-02-08",
+  "titre": "Fin de la crise bruxelloise",
+  "texte": "Accord de majorité à Bruxelles ; le gouvernement Dilliès prête serment 615 jours après le scrutin, un record.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   18
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-04-03",
+  "titre": "Le Sénat vote la première étape de sa suppression",
+  "texte": "La révision transitoire de l'article 195 passe de justesse (36 pour, 8 contre, 14 abstentions), avec des fissures dans la majorité.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   135
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-04-09",
+  "titre": "CEDH : M.V. et autres c. Belgique",
+  "texte": "Condamnation unanime pour traitement dégradant de demandeurs d'asile laissés à la rue malgré des décisions de justice.",
+  "dossier": "accueil-asile",
+  "type": "juridique",
+  "sources": [
+   7,
+   130
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-05-15",
+  "titre": "Cassation : l'arrêt sur les métis devient définitif",
+  "texte": "La Cour de cassation confirme la condamnation de l'État pour crime contre l'humanité.",
+  "dossier": "passe-colonial",
+  "type": "juridique",
+  "sources": [
+   62,
+   118
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2026-05-22",
+  "titre": "La Cour constitutionnelle annule des restrictions à l'accueil",
+  "texte": "Annulation de mesures de juillet 2025 qui supprimaient l'aide financière à certains demandeurs d'asile.",
+  "dossier": "accueil-asile",
+  "type": "juridique",
+  "sources": [
+   131
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-05-30",
+  "titre": "Le directeur de la prison de Haren démissionne",
+  "texte": "Il dénonce une surpopulation devenue institutionnalisée.",
+  "dossier": "prisons",
+  "type": "politique",
+  "sources": [
+   126
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-07-01",
+  "titre": "Surpensions : 32 ex-députés déboutés",
+  "texte": "Le tribunal de première instance de Bruxelles refuse de rétablir les pensions parlementaires dépassant le plafond légal.",
+  "dossier": "integrite-publique",
+  "type": "juridique",
+  "sources": [
+   36
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-07-02",
+  "titre": "La Chambre adopte la révision de l'article 195",
+  "texte": "96 voix pour, 16 contre, 10 abstentions. La suppression proprement dite du Sénat reste à voter.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   136
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-07-06",
+  "titre": "Comité de monitoring : 7,7 milliards à trouver",
+  "texte": "L'écart à combler d'ici 2029 pour respecter les engagements européens atteint 7,7 milliards (9,8 milliards d'ici 2031).",
+  "dossier": "finances-publiques",
+  "type": "controle",
+  "sources": [
+   138
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-07-08",
+  "titre": "Plainte PFAS devant le Comité européen des droits sociaux",
+  "texte": "Des juristes soutenus par ClientEarth qualifient la Belgique de territoire le plus pollué d'Europe aux PFAS.",
+  "dossier": "pfas",
+  "type": "juridique",
+  "sources": [
+   114
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-07-16",
+  "titre": "Fermeture de 700 places d'accueil d'urgence",
+  "texte": "La ministre de l'Asile annonce la suppression de 700 places à Bruxelles.",
+  "dossier": "accueil-asile",
+  "type": "politique",
+  "sources": [
+   5
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-08-19",
+  "titre": "Cour des comptes : la cybersécurité fédérale en retard",
+  "texte": "La majorité des entités fédérales risquent de manquer l'échéance NIS2 d'avril 2027.",
+  "dossier": "cyber-defense",
+  "type": "controle",
+  "sources": [
+   80
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-09-08",
+  "titre": "Rapport du CPT publié",
+  "texte": "Le Comité pointe des mauvais traitements par du personnel pénitentiaire et des détenus disposant de moins de 4 m².",
+  "dossier": "prisons",
+  "type": "controle",
+  "sources": [
+   127
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-11-05",
+  "titre": "Douzièmes provisoires pour 2027",
+  "texte": "Faute d'accord, le Premier ministre confirme que 2027 commencera sans budget voté. Il parle lui-même d'« échec cuisant ».",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   139,
+   151
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-11-06",
+  "titre": "Le Roi refuse la démission du Premier ministre",
+  "texte": "Le Palais demande la reprise immédiate des négociations budgétaires.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   140
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-11-12",
+  "titre": "3M annonce la fermeture de Zwijndrecht",
+  "texte": "Plus de 200 personnes concernées ; l'entreprise reste propriétaire du site fortement pollué.",
+  "dossier": "pfas",
+  "type": "politique",
+  "sources": [
+   115,
+   150
+  ],
+  "precision": "mois"
+ },
+ {
+  "date": "2026-11-23",
+  "titre": "Manifestation nationale et ultimatum budgétaire",
+  "texte": "Pendant la manifestation syndicale, le Premier ministre se donne jusqu'au 31 décembre : sans accord, le gouvernement ne pourra plus gouverner.",
+  "dossier": "gouvernabilite",
+  "type": "politique",
+  "sources": [
+   142,
+   148
+  ],
+  "precision": "jour"
+ },
+ {
+  "date": "2026-11-30",
+  "titre": "Échéance GRECO",
+  "texte": "Date limite pour le rapport belge sur les recommandations encore en suspens.",
+  "dossier": "integrite-publique",
+  "type": "controle",
+  "sources": [
+   144
+  ],
+  "precision": "jour"
+ }
+]

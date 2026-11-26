@@ -1,0 +1,191 @@
+---
+import Base from '../../layouts/Base.astro';
+import Chart from '../../components/Chart.astro';
+import { getCollection, render } from 'astro:content';
+import { url, AXES, STATUTS, REGISTRES, refsIn, readingTime, formatDate } from '../../lib/meta';
+import sources from '../../data/sources.json';
+import indicateurs from '../../data/indicateurs.json';
+import chrono from '../../data/chronologie.json';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+  return all.map((d, i) => ({
+    params: { slug: d.id },
+    props: { d, prev: all[i - 1] ?? null, next: all[i + 1] ?? null },
+  }));
+}
+
+const { d, prev, next } = Astro.props;
+const { Content } = await render(d);
+const data = d.data;
+const axe = AXES[data.axe];
+const st = STATUTS[data.statut];
+const body = d.body ?? '';
+const yamlRefs = [data.chiffre.source, ...data.verdicts.map((v) => v.source)];
+const refs = [...new Set([...refsIn(body), ...yamlRefs, ...refsIn(data.reponse)])].sort((a, b) => a - b);
+const srcMap = new Map(sources.map((s) => [s.id, s]));
+const charts = indicateurs.filter((i) => i.dossier === d.id);
+const events = chrono.filter((e) => e.dossier === d.id).sort((a, b) => a.date.localeCompare(b.date));
+const ref = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${n}</a></sup>`;
+---
+
+<Base title={data.titre} description={data.chapeau} current="dossiers" index>
+  <article>
+    <header class="head">
+      <div class="wrap">
+        <p class="kicker crumbs">
+          <a href={url('dossiers/')}>Dossiers</a> / <span data-pagefind-meta="axe">{axe.label}</span> / <span class="mono">{String(data.ordre).padStart(2, '0')} sur 16</span>
+        </p>
+        <h1 data-pagefind-meta="title">{data.titre}</h1>
+        <p class="lede">{data.chapeau}</p>
+        <div class="meta">
+          <span class={`badge st-${data.statut}`} title={st.desc}>{st.label}</span>
+          {data.registres.map((r) => <span class="chip" title={REGISTRES[r].desc}>{REGISTRES[r].label}</span>)}
+          <span class="note">Mis à jour le {formatDate(data.maj.toISOString().slice(0, 10))} · {readingTime(body)} min de lecture</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <div class="main">
+        <div class="keyfig">
+          <p class="mono v">{data.chiffre.valeur}</p>
+          <p class="l">{data.chiffre.legende}<Fragment set:html={ref(data.chiffre.source)} /></p>
+        </div>
+
+        {data.verdicts.length > 0 && (
+          <section class="verdicts" aria-labelledby="v-title">
+            <h2 id="v-title" class="kicker">Ce qu'ont établi les instances</h2>
+            <table>
+              <tbody>
+                {data.verdicts.map((v) => (
+                  <tr>
+                    <th scope="row"><span>{v.instance}</span><span class="mono date">{v.date}</span></th>
+                    <td>{v.constat}<Fragment set:html={ref(v.source)} /></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        )}
+
+        <div class="prose">
+          <Content />
+        </div>
+
+        {charts.length > 0 && (
+          <section class="charts">
+            <h2 class="kicker">En chiffres</h2>
+            {charts.map((c) => (
+              <div class="chart-box">
+                <h3>{c.titre} <span class="note">({c.unite})</span></h3>
+                <Chart ind={c as any} />
+                <p class="note">{c.note} Sources : {c.sources.map((s, i) => <>{i > 0 && ', '}<a href={url('sources/#s' + s)}>{s}</a></>)}.</p>
+              </div>
+            ))}
+          </section>
+        )}
+
+        <section class="reponse">
+          <h2 class="kicker">La position des pouvoirs publics</h2>
+          <p>{data.reponse}</p>
+        </section>
+      </div>
+
+      <aside class="side" data-pagefind-ignore>
+        {data.surveiller.length > 0 && (
+          <div class="box">
+            <h2 class="kicker">À surveiller</h2>
+            <ul>{data.surveiller.map((s) => <li>{s}</li>)}</ul>
+          </div>
+        )}
+        {events.length > 0 && (
+          <div class="box">
+            <h2 class="kicker">Jalons</h2>
+            <ol class="mini">
+              {events.map((e) => (
+                <li><time class="mono">{formatDate(e.date, e.precision)}</time><span>{e.titre}</span></li>
+              ))}
+            </ol>
+            <a class="note" href={url('chronologie/')}>Chronologie complète →</a>
+          </div>
+        )}
+      </aside>
+    </div>
+
+    <section class="wrap srcs" data-pagefind-ignore>
+      <div class="rule-title"><h2>Sources de ce dossier</h2><span class="note">{refs.length} références</span></div>
+      <ol class="srclist">
+        {refs.map((n) => {
+          const s = srcMap.get(n);
+          return (
+            <li id={`r${n}`}>
+              <span class="mono n">{n}</span>
+              {s ? (s.url ? <a href={s.url} rel="noopener">{s.title}</a> : <span>{s.title}</span>) : <span>Source {n}</span>}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+
+    <nav class="wrap pager" aria-label="Dossiers voisins" data-pagefind-ignore>
+      {prev ? <a href={url(`dossiers/${prev.id}/`)}><span class="kicker">← Précédent</span><span>{prev.data.titre}</span></a> : <span />}
+      {next ? <a class="r" href={url(`dossiers/${next.id}/`)}><span class="kicker">Suivant →</span><span>{next.data.titre}</span></a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .head { padding: 3rem 0 2.2rem; border-bottom: 1px solid var(--rule-strong); }
+  .crumbs a { text-decoration: none; }
+  h1 { font-size: clamp(2.2rem, 5.2vw, 3.8rem); font-weight: 500; letter-spacing: -0.02em; margin: .8rem 0 1rem; max-width: 52rem; }
+  .lede { font-size: 1.3rem; line-height: 1.45; color: var(--ink-2); max-width: 46rem; margin: 0 0 1.4rem; }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem .6rem; align-items: center; }
+
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: 3.5rem; padding-top: 2.5rem; }
+  @media (max-width: 960px) { .layout { grid-template-columns: 1fr; gap: 1rem; } }
+
+  .keyfig { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: center; border-top: 3px solid var(--accent); border-bottom: 1px solid var(--rule); padding: 1.2rem 0; margin-bottom: 2rem; max-width: var(--measure); }
+  .keyfig .v { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1; margin: 0; letter-spacing: -0.03em; font-weight: 500; }
+  .keyfig .l { margin: 0; font-family: var(--sans); font-size: .92rem; line-height: 1.45; color: var(--ink-2); }
+  @media (max-width: 560px) { .keyfig { grid-template-columns: 1fr; gap: .4rem; } }
+
+  .verdicts { max-width: var(--measure); margin-bottom: 2rem; }
+  .verdicts h2, .charts h2, .reponse h2 { margin-bottom: .8rem; }
+  .verdicts table { font-size: 1rem; }
+  .verdicts tr { border-top: 1px solid var(--rule); }
+  .verdicts tr:last-child { border-bottom: 1px solid var(--rule); }
+  .verdicts th { text-align: left; vertical-align: top; width: 34%; padding: .8rem 1rem .8rem 0; font-family: var(--sans); font-size: .85rem; font-weight: 600; }
+  .verdicts th span { display: block; }
+  .verdicts th .date { font-weight: 400; color: var(--muted); font-size: .75rem; margin-top: .2rem; }
+  .verdicts td { padding: .8rem 0; vertical-align: top; line-height: 1.5; }
+  @media (max-width: 560px) { .verdicts tr, .verdicts th, .verdicts td { display: block; width: auto; } .verdicts th { padding-bottom: .2rem; } }
+
+  .charts { max-width: var(--measure); margin-top: 2.5rem; }
+  .chart-box { border: 1px solid var(--rule); background: var(--card); padding: 1.2rem; margin-bottom: 1rem; }
+  .chart-box h3 { font-family: var(--sans); font-size: .95rem; font-weight: 600; margin-bottom: .9rem; }
+  .chart-box .note { margin: .8rem 0 0; }
+
+  .reponse { max-width: var(--measure); margin-top: 2.5rem; background: var(--blue-soft); border-left: 3px solid var(--blue); padding: 1.2rem 1.4rem; }
+  .reponse h2 { color: var(--blue); }
+  .reponse p { margin: 0; }
+
+  .side { position: sticky; top: 5rem; align-self: start; display: grid; gap: 1.5rem; }
+  @media (max-width: 960px) { .side { position: static; } }
+  .box { border-top: 1px solid var(--rule-strong); padding-top: .8rem; }
+  .box ul { margin: .6rem 0 0; padding-left: 1.1rem; font-size: .98rem; line-height: 1.45; display: grid; gap: .5rem; }
+  .mini { list-style: none; padding: 0; margin: .6rem 0 .8rem; display: grid; gap: .65rem; font-size: .95rem; line-height: 1.35; }
+  .mini li { display: grid; gap: .1rem; }
+  .mini time { font-size: .72rem; color: var(--muted); }
+
+  .srclist { list-style: none; padding: 0; margin: 0; columns: 2 28rem; column-gap: 2.5rem; font-family: var(--sans); font-size: .85rem; line-height: 1.45; }
+  .srclist li { break-inside: avoid; display: grid; grid-template-columns: 2.4rem 1fr; padding: .35rem 0; border-bottom: 1px solid var(--rule); }
+  .srclist .n { color: var(--accent); font-size: .78rem; }
+  .srclist a { text-decoration: none; word-break: break-word; }
+  .srclist a:hover { text-decoration: underline; }
+
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3rem; }
+  .pager a { display: grid; gap: .3rem; padding: 1rem; border: 1px solid var(--rule); text-decoration: none; font-size: 1.1rem; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .r { text-align: right; }
+</style>

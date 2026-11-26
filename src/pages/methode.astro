@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import { url, STATUTS, REGISTRES } from '../lib/meta';
+const r = (n: number) => `<sup class="ref"><a href="${url('sources/#s' + n)}">${n}</a></sup>`;
+---
+
+<Base title="Méthode" current="methode" index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">Transparence</p>
+      <h1>Méthode</h1>
+      <p class="lede">Comment ce site choisit, classe et source les critiques adressées à l'État belge, et ce qu'il ne prétend pas faire.</p>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <div class="prose">
+      <h2>Le point de départ</h2>
+      <p>
+        Le site s'appuie sur un rapport de travail intitulé <em>Anatomie des défaillances de l'État belge</em>. Ce document compile des évaluations internationales, des décisions de justice et des rapports institutionnels disponibles fin 2026, avec 124 sources numérotées. Ces sources gardent leur numéro sur le site. Elles ont été complétées par une recherche menée jusqu'au 26 novembre 2026 pour vérifier les faits les plus récents et suivre leur évolution : crise budgétaire fédérale, suppression du Sénat, prisons, accueil, PFAS. Les sources ajoutées sont numérotées à partir de 125 et signalées « complément ».
+      </p>
+
+      <h2>Trois registres, jamais confondus</h2>
+      <p>Pour éviter l'amalgame, chaque critique est rattachée à l'un de ces trois registres. Un même dossier peut en combiner plusieurs.</p>
+      <dl class="reg">
+        {Object.values(REGISTRES).map((x) => (
+          <><dt>{x.label}</dt><dd>{x.desc}</dd></>
+        ))}
+      </dl>
+      <p>
+        Les registres n'ont pas le même poids. Une condamnation définitive de la CEDH ou de la Cour de cassation est un fait juridique. Une projection de la BNB est une estimation d'expert, révisable. Une statistique avancée par un parti, un syndicat ou une fédération patronale est un argument dans un débat. Dans ce dernier cas, le texte nomme toujours qui parle.
+      </p>
+
+      <h2>La tendance de chaque dossier</h2>
+      <dl class="reg">
+        {Object.entries(STATUTS).map(([k, x]) => (
+          <><dt><span class={`badge st-${k}`}>{x.label}</span></dt><dd>{x.desc}</dd></>
+        ))}
+      </dl>
+      <p>Cette tendance est un jugement éditorial, fondé sur l'évolution des indicateurs et des décisions entre 2023 et fin 2026. Ce n'est pas une note.</p>
+
+      <h2>La position des pouvoirs publics</h2>
+      <p>
+        Chaque dossier comporte un encadré sur la position des pouvoirs publics. On y trouve les mesures adoptées, les arguments avancés par le gouvernement ou les régions, et les chiffres qu'ils mettent en avant. Un observatoire qui ne rapporterait que les critiques ne serait pas plus crédible que la communication gouvernementale.
+      </p>
+
+      <h2>Les contre-indicateurs</h2>
+      <p>Le constat d'ensemble doit être tempéré par plusieurs données :</p>
+      <ul>
+        <li>une position extérieure nette largement créditrice (60,1 % du PIB) et une dette extérieure brute maîtrisée (62,2 % du PIB)<Fragment set:html={r(26)} /> ;</li>
+        <li>un effort de recherche et développement supérieur à l'objectif européen de 3 % du PIB (3,48 % en 2020, un ratio en partie gonflé par la contraction du PIB pendant la pandémie)<Fragment set:html={r(27)} /> ;</li>
+        <li>une dispersion des revenus contenue en Flandre et en Wallonie après transferts sociaux (indice de Gini de 23,4 en 2024), mais plus forte à Bruxelles (31,6)<Fragment set:html={r(28)} /> ;</li>
+        <li>une baisse statistiquement significative du risque de pauvreté ou d'exclusion sociale, de 20,1 % en 2019 à 16,5 % en 2025<Fragment set:html={r(29)} />.</li>
+      </ul>
+      <p>
+        Le bilan n'est donc pas celui d'un État insolvable ou dépourvu d'amortisseurs sociaux. C'est celui d'une puissance publique en crise d'exécution, d'efficacité et de légitimité.
+      </p>
+
+      <h2>Corrections apportées à la base de travail</h2>
+      <p>Le croisement des notes du rapport de travail avec leurs sources a fait apparaître quelques décalages. Ils ont été corrigés sur le site :</p>
+      <ul>
+        <li>La note 60 renvoie à l'arrêt n° 174/2025 de la Cour constitutionnelle, alors que le texte cite l'arrêt n° 115/2025 sur la LEZ bruxelloise. Les deux arrêts sont désormais mentionnés.</li>
+        <li>La note 86 porte sur un procès pour blanchiment, et non sur les manifestations contre les dépenses militaires. Celles-ci sont désormais sourcées par les références 146, 147 et 161. La grande marche contre la militarisation a eu lieu le 14 juin 2026. Une nouvelle manifestation était annoncée pour le 22 novembre.</li>
+        <li>Les chiffres des dossiers de stupéfiants au tribunal de Bruxelles, que le texte attribue aux Engagés, renvoient désormais à leur source (77) plutôt qu'à la note 75.</li>
+        <li>Sur le Sénat, le rapport situe les votes accélérés « début avril ». Le Sénat a voté le 3 avril 2026, puis la Chambre le 2 juillet 2026<Fragment set:html={r(135) + r(136)} />.</li>
+      </ul>
+
+      <h2>Ce que ce site ne fait pas</h2>
+      <p>
+        Il ne prend pas position pour un parti ni pour une réforme. Il ne prédit pas l'issue des négociations en cours. Il ne reproduit pas les textes des sources : il les résume et y renvoie. Les liens externes peuvent cesser de fonctionner avec le temps.
+      </p>
+
+      <h2>Signaler une erreur</h2>
+      <p>Les corrections sont bienvenues, par une <em>issue</em> ou une <em>pull request</em> sur le <a href="https://github.com/ouaisfieu/belgique-crises">dépôt GitHub</a>. Merci d'indiquer une source publique.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .layout { padding-top: 1rem; }
+  .reg { display: grid; grid-template-columns: minmax(10rem, 16rem) 1fr; gap: .7rem 1.5rem; margin: 1rem 0 1.4rem; padding: 1rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .reg dt { font-family: var(--sans); font-size: .9rem; font-weight: 600; }
+  .reg dd { margin: 0; font-size: 1rem; }
+  @media (max-width: 600px) { .reg { grid-template-columns: 1fr; gap: .2rem; } .reg dd { margin-bottom: .6rem; } }
+</style>

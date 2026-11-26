@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, formatDate, REGISTRES } from '../lib/meta';
+import chrono from '../data/chronologie.json';
+
+const dossiers = await getCollection('dossiers');
+const titre = Object.fromEntries(dossiers.map((d) => [d.id, d.data.titre]));
+const events = [...chrono].sort((a, b) => a.date.localeCompare(b.date));
+const annees = [...new Set(events.map((e) => e.date.slice(0, 4)))];
+---
+
+<Base title="Chronologie" current="chronologie" index>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{events.length} jalons · {annees[0]}–{annees.at(-1)}</p>
+      <h1>Chronologie</h1>
+      <p class="lede">Les décisions de justice, les rapports des organes de contrôle et les tournants politiques qui structurent les seize dossiers.</p>
+      <div class="legend">
+        {Object.entries(REGISTRES).map(([k, r]) => <span class={`lg t-${k}`}>{r.court}</span>)}
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap tl">
+    {annees.map((a) => (
+      <section class="year">
+        <h2 class="mono">{a}</h2>
+        <ol>
+          {events.filter((e) => e.date.startsWith(a)).map((e) => (
+            <li class={`t-${e.type}`}>
+              <time class="mono">{formatDate(e.date, e.precision)}{e.date > '2026-11-26' && ' · à venir'}</time>
+              <h3>{e.titre}</h3>
+              <p>{e.texte}<sup class="ref">{e.sources.map((s: number, i: number) => <>{i > 0 && <span class="sep">,</span>}<a href={url('sources/#s' + s)}>{s}</a></>)}</sup></p>
+              <a class="note" href={url(`dossiers/${e.dossier}/`)}>Dossier : {titre[e.dossier]} →</a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .legend { display: flex; gap: 1.2rem; margin-top: 1.4rem; font-family: var(--sans); font-size: .8rem; }
+  .lg::before { content: ''; display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .4rem; background: var(--c); vertical-align: -1px; }
+  .t-juridique { --c: var(--accent); }
+  .t-controle { --c: var(--amber); }
+  .t-politique { --c: var(--blue); }
+  .tl { padding-top: 2rem; max-width: 54rem; }
+  .year { display: grid; grid-template-columns: 6rem 1fr; gap: 1.5rem; }
+  .year h2 { font-size: 1.6rem; font-weight: 500; position: sticky; top: 4.5rem; align-self: start; padding-top: 1.4rem; }
+  ol { list-style: none; margin: 0; padding: 0 0 0 1.6rem; border-left: 1px solid var(--rule-strong); }
+  li { position: relative; padding: 1.4rem 0 1.4rem; border-bottom: 1px solid var(--rule); }
+  li::before { content: ''; position: absolute; left: calc(-1.6rem - 6px); top: 1.85rem; width: 11px; height: 11px; border-radius: 50%; background: var(--c); border: 2px solid var(--paper); }
+  time { font-size: .78rem; color: var(--muted); }
+  h3 { font-size: 1.3rem; margin: .25rem 0 .4rem; }
+  li p { margin: 0 0 .4rem; }
+  li .note { text-decoration: none; }
+  @media (max-width: 640px) { .year { grid-template-columns: 1fr; gap: 0; } .year h2 { position: static; } }
+</style>

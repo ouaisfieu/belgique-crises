@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/meta';
+---
+
+<Base title="Recherche" current="recherche">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">Recherche plein texte</p>
+      <h1>Rechercher</h1>
+      <p class="lede">Dans les seize dossiers et la chronologie. La recherche fonctionne entièrement dans votre navigateur.</p>
+    </div>
+  </header>
+  <div class="wrap" style="padding-top:2rem;max-width:52rem">
+    <link href={url('pagefind/pagefind-ui.css')} rel="stylesheet" />
+    <div id="search"></div>
+    <script is:inline define:vars={{ bundle: url('pagefind/') }}>
+      const s = document.createElement('script');
+      s.src = bundle + 'pagefind-ui.js';
+      s.onload = () => {
+        new PagefindUI({
+          element: '#search',
+          showSubResults: true,
+          showImages: false,
+          translations: { placeholder: 'Ex. : astreintes, GRECO, Fedasil, PFAS…', zero_results: 'Aucun résultat pour [SEARCH_TERM]' },
+        });
+        const q = new URLSearchParams(location.search).get('q');
+        if (q) { const i = document.querySelector('#search input'); if (i) { i.value = q; i.dispatchEvent(new Event('input')); } }
+      };
+      document.body.appendChild(s);
+    </script>
+  </div>
+</Base>
+
+<style is:global>
+  #search {
+    --pagefind-ui-scale: .9;
+    --pagefind-ui-primary: var(--accent);
+    --pagefind-ui-text: var(--ink);
+    --pagefind-ui-background: var(--card);
+    --pagefind-ui-border: var(--rule);
+    --pagefind-ui-tag: var(--paper-2);
+    --pagefind-ui-border-radius: 2px;
+    --pagefind-ui-font: var(--sans);
+  }
+</style>

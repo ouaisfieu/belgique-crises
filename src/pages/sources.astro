@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, refsIn } from '../lib/meta';
+import sources from '../data/sources.json';
+import chrono from '../data/chronologie.json';
+import indicateurs from '../data/indicateurs.json';
+
+const dossiers = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+const citedBy = new Map<number, { id: string; titre: string }[]>();
+for (const d of dossiers) {
+  const ids = new Set([
+    ...refsIn(d.body ?? ''),
+    d.data.chiffre.source,
+    ...d.data.verdicts.map((v) => v.source),
+    ...chrono.filter((e) => e.dossier === d.id).flatMap((e) => e.sources),
+    ...indicateurs.filter((i) => i.dossier === d.id).flatMap((i) => i.sources),
+  ]);
+  ids.forEach((n) => {
+    if (!citedBy.has(n)) citedBy.set(n, []);
+    citedBy.get(n)!.push({ id: d.id, titre: d.data.titre });
+  });
+}
+const host = (u?: string | null) => {
+  try { return u ? new URL(u).hostname.replace(/^www\./, '') : ''; } catch { return ''; }
+};
+const nBase = sources.filter((s) => s.origine === 'base').length;
+---
+
+<Base title="Sources" current="sources">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="kicker">{sources.length} références</p>
+      <h1>Sources</h1>
+      <p class="lede">
+        La liste numérotée à laquelle renvoient tous les appels de note du site. Les {nBase} premières viennent du rapport de travail
+        « Anatomie des défaillances de l'État belge ». Les suivantes, marquées « complément », ont été ajoutées pour vérifier et actualiser les faits jusqu'au 26 novembre 2026.
+      </p>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="tools">
+      <label for="q" class="kicker">Filtrer</label>
+      <input id="q" type="search" placeholder="Institution, média, mot-clé…" autocomplete="off" />
+      <span class="note" id="n" aria-live="polite"></span>
+    </div>
+    <ol class="list">
+      {sources.map((s) => (
+        <li id={`s${s.id}`} data-text={`${s.title} ${host(s.url)}`.toLowerCase()}>
+          <span class="mono num">{s.id}</span>
+          <div>
+            {s.url ? <a href={s.url} rel="noopener" class="t">{s.title}</a> : <span class="t">{s.title}</span>}
+            <div class="meta">
+              {host(s.url) && <span class="mono host">{host(s.url)}</span>}
+              {s.origine === 'complement' && <span class="chip">complément</span>}
+              {(citedBy.get(s.id) ?? []).map((d) => <a class="cite" href={url(`dossiers/${d.id}/`)}>{d.titre}</a>)}
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>
+
+<script>
+  const q = document.getElementById('q') as HTMLInputElement;
+  const n = document.getElementById('n')!;
+  const items = [...document.querySelectorAll<HTMLLIElement>('.list li')];
+  q.addEventListener('input', () => {
+    const v = q.value.trim().toLowerCase();
+    let c = 0;
+    items.forEach((li) => { const ok = !v || (li.dataset.text || '').includes(v); li.hidden = !ok; if (ok) c++; });
+    n.textContent = v ? `${c} résultat${c > 1 ? 's' : ''}` : '';
+  });
+</script>
+
+<style>
+  .tools { display: flex; align-items: center; gap: 1rem; padding: 1.5rem 0; flex-wrap: wrap; }
+  input { font: inherit; font-family: var(--sans); font-size: .95rem; padding: .55rem .8rem; border: 1px solid var(--rule); background: var(--card); color: var(--ink); min-width: min(100%, 22rem); }
+  .list { list-style: none; padding: 0; margin: 0; }
+  .list li { display: grid; grid-template-columns: 3.2rem 1fr; gap: .5rem; padding: .75rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 5rem; }
+  .list li[hidden] { display: none; }
+  .list li:target { background: var(--accent-soft); outline: 6px solid var(--accent-soft); }
+  .num { color: var(--accent); font-size: .85rem; padding-top: .15rem; }
+  .t { font-size: 1.02rem; text-decoration: none; word-break: break-word; }
+  a.t:hover { text-decoration: underline; }
+  .meta { display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: center; margin-top: .25rem; font-family: var(--sans); font-size: .76rem; color: var(--muted); }
+  .cite { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  .cite:hover { color: var(--accent); }
+</style>
