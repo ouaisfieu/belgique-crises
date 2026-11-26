@@ -1,7 +1,7 @@
 ---
 titre: "Climat et énergie : condamnée, mais toujours en retard"
 axe: environnement-international
-ordre: 16
+ordre: 18
 chapeau: "Condamnée en justice pour inaction climatique, jugée insuffisante par la Commission européenne sur les renouvelables et l’efficacité énergétique et contrainte de prolonger deux réacteurs nucléaires : la Belgique accumule les retards de mise en œuvre."
 statut: persistance
 registres: [juridique, controle]

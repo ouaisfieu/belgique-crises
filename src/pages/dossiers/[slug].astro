@@ -7,6 +7,7 @@ import bibliographie from '../../data/bibliographie.json';
 import lexique from '../../data/lexique.json';
 import sources from '../../data/sources.json';
 import indicateurs from '../../data/indicateurs.json';
+import comparaisons from '../../data/comparaisons.json';
 import chrono from '../../data/chronologie.json';
 
 export async function getStaticPaths() {
@@ -26,7 +27,10 @@ const body = d.body ?? '';
 const yamlRefs = [data.chiffre.source, ...data.verdicts.map((v) => v.source), ...data.reponse_sources, ...data.pistes.map((p) => p.source).filter((x): x is number => typeof x === 'number')];
 const refs = [...new Set([...refsIn(body), ...yamlRefs, ...refsIn(data.reponse)])].sort((a, b) => a - b);
 const srcMap = new Map(sources.map((s) => [s.id, s]));
-const charts = indicateurs.filter((i) => i.dossier === d.id);
+const charts = [
+  ...indicateurs.filter((i) => i.dossier === d.id),
+  ...comparaisons.filter((c) => c.dossier === d.id).map((c) => ({ ...c, type: 'barres', titre: c.titre + ' : la Belgique et ses voisins' })),
+];
 const events = chrono.filter((e) => e.dossier === d.id).sort((a, b) => a.date.localeCompare(b.date));
 const toc = headings.filter((h) => h.depth === 2);
 const bibMap = new Map(bibliographie.map((b) => [b.id, b]));

@@ -1,7 +1,7 @@
 ---
 titre: "Des prisons hors la loi"
 axe: etat-de-droit
-ordre: 7
+ordre: 8
 chapeau: "Plus de 13 600 détenus pour environ 11 400 places, des centaines de personnes qui dorment au sol, des astreintes judiciaires et un rapport du CPT accablant : douze ans après l'arrêt Vasilescu, la surpopulation carcérale atteint des records."
 statut: aggravation
 registres: [juridique, controle, politique]

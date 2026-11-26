@@ -1,865 +1,1062 @@
 [
- {
-  "id": "deschouwer2026",
-  "type": "livre",
-  "auteurs": [
-   "Deschouwer, K.",
-   "Caluwaerts, D.",
-   "Meier, P.",
-   "Reuchamps, M.",
-   "Sinardet, D.",
-   "van Haute, E."
-  ],
-  "annee": 2026,
-  "titre": "The Politics of Belgium: Governing a Divided Society",
-  "edition": "3e éd.",
-  "editeur": "Routledge",
-  "lieu": "Londres",
-  "url": "https://www.routledge.com/The-Politics-of-Belgium-Governing-a-Divided-Society/Deschouwer-Caluwaerts-Meier-Reuchamps-Sinardet-vanHaute/p/book/9781032957395",
-  "acces": "libre",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite",
-   "integrite-publique"
-  ],
-  "note": "La synthèse de référence sur le système politique belge, mise à jour après la sixième réforme de l'État. Elle pose la question centrale : une société divisée peut-elle être gouvernée de manière à la fois efficace et légitime ?"
- },
- {
-  "id": "deschouwer2012",
-  "type": "livre",
-  "auteurs": [
-   "Deschouwer, K."
-  ],
-  "annee": 2012,
-  "titre": "The Politics of Belgium: Governing a Divided Society",
-  "edition": "2e éd.",
-  "editeur": "Palgrave Macmillan",
-  "lieu": "Basingstoke",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "Écrite après les 541 jours de la crise de 2010-2011, cette édition analyse la Belgique comme le cas le plus abouti de démocratie consociative, et les tensions que ce modèle génère."
- },
- {
-  "id": "lijphart1977",
-  "type": "livre",
-  "auteurs": [
-   "Lijphart, A."
-  ],
-  "annee": 1977,
-  "titre": "Democracy in Plural Societies: A Comparative Exploration",
-  "editeur": "Yale University Press",
-  "lieu": "New Haven",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "Texte fondateur de la théorie consociative : grandes coalitions, veto mutuel, proportionnalité et autonomie segmentaire comme moyens de pacifier une société divisée. La Belgique y figure comme cas type."
- },
- {
-  "id": "lijphart2012",
-  "type": "livre",
-  "auteurs": [
-   "Lijphart, A."
-  ],
-  "annee": 2012,
-  "titre": "Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries",
-  "edition": "2e éd.",
-  "editeur": "Yale University Press",
-  "lieu": "New Haven",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "Comparaison des démocraties majoritaires et consensuelles. Selon l'auteur, les secondes ne sont pas moins performantes sur le plan économique et le sont davantage sur le plan social. Cette thèse est discutée."
- },
- {
-  "id": "dewinter2003",
-  "type": "chapitre",
-  "auteurs": [
-   "De Winter, L.",
-   "Dumont, P."
-  ],
-  "annee": 2003,
-  "titre": "Belgium: Delegation and Accountability under Partitocratic Rule",
-  "conteneur": "Delegation and Accountability in Parliamentary Democracies",
-  "directeurs": [
-   "Strøm, K.",
-   "Müller, W. C.",
-   "Bergman, T."
-  ],
-  "editeur": "Oxford University Press",
-  "lieu": "Oxford",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "integrite-publique",
-   "gouvernabilite"
-  ],
-  "note": "Les partis dominent chaque maillon de la chaîne de délégation (électeurs, députés, ministres, fonctionnaires). Selon les auteurs, la particratie est fonctionnelle pour la stabilité du système, mais elle fragilise sa légitimité et sa gouvernabilité."
- },
- {
-  "id": "dewinter2006",
-  "type": "article",
-  "auteurs": [
-   "De Winter, L.",
-   "Dumont, P."
-  ],
-  "annee": 2006,
-  "titre": "Do Belgian Parties Undermine the Democratic Chain of Delegation?",
-  "conteneur": "West European Politics",
-  "volume": "29",
-  "numero": "5",
-  "pages": "957-976",
-  "url": "https://hdl.handle.net/2078.5/68977",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "integrite-publique",
-   "gouvernabilite"
-  ],
-  "note": "Les partis sont les véritables mandants du système : ils réduisent députés, ministres et hauts fonctionnaires au rôle d'agents partisans. L'article relève aussi un déclin progressif de ce modèle depuis les années 1990."
- },
- {
-  "id": "dumont2021",
-  "type": "chapitre",
-  "auteurs": [
-   "Dumont, P.",
-   "De Winter, L."
-  ],
-  "annee": 2021,
-  "titre": "Belgium: From Highly Constrained and Complex Bargaining Settings to Paralysis?",
-  "conteneur": "Coalition Governments in Western Europe",
-  "directeurs": [
-   "Bergman, T.",
-   "Bäck, H.",
-   "Hellström, J."
-  ],
-  "editeur": "Oxford University Press",
-  "lieu": "Oxford",
-  "url": "http://hdl.handle.net/1885/310937",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "La fragmentation du système de partis, la scission linguistique et la radicalisation du clivage communautaire rendent la formation des gouvernements fédéraux de plus en plus difficile. La Belgique se retrouve souvent sans gouvernement de plein exercice."
- },
- {
-  "id": "dewinter2022",
-  "type": "chapitre",
-  "auteurs": [
-   "De Winter, L.",
-   "Dumont, P."
-  ],
-  "annee": 2022,
-  "titre": "Coalition Formation in Belgium: From Exceptional Complexity to Regime Breakdown?",
-  "conteneur": "Belgian Exceptionalism",
-  "directeurs": [
-   "Caluwaerts, D.",
-   "Reuchamps, M."
-  ],
-  "editeur": "Routledge",
-  "lieu": "Londres",
-  "doi": "10.4324/9781003104643-10",
-  "acces": "libre",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "La Belgique atteint des valeurs record sur la plupart des déterminants de la complexité des coalitions. Les auteurs relient ces difficultés à l'inertie et à l'inefficacité des politiques publiques, et se demandent si le système peut encore gouverner « deux démocraties séparées »."
- },
- {
-  "id": "baudewyns2022",
-  "type": "livre",
-  "auteurs": [
-   "Baudewyns, P.",
-   "Brans, M.",
-   "Reuchamps, M.",
-   "Rihoux, B.",
-   "Van Ingelgom, V."
-  ],
-  "role": "dir.",
-  "annee": 2022,
-  "titre": "The Winter of Democracy: Partitocracy in Belgium",
-  "editeur": "Presses universitaires de Louvain",
-  "lieu": "Louvain-la-Neuve",
-  "url": "https://hdl.handle.net/2078.5/243472",
-  "acces": "libre",
-  "discipline": "Science politique",
-  "dossiers": [
-   "integrite-publique",
-   "gouvernabilite"
-  ],
-  "note": "Une douzaine de contributions sur la particratie belge, qui y aurait atteint son plus haut degré d'élaboration. Elles portent sur les candidats, les élus, les gouvernements et les remèdes possibles, comme la démocratie directe ou délibérative."
- },
- {
-  "id": "swenden2006",
-  "type": "article",
-  "auteurs": [
-   "Swenden, W.",
-   "Jans, M. T."
-  ],
-  "annee": 2006,
-  "titre": "'Will It Stay or Will It Go?' Federalism and the Sustainability of Belgium",
-  "conteneur": "West European Politics",
-  "volume": "29",
-  "numero": "5",
-  "pages": "877-894",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite",
-   "climat-energie"
-  ],
-  "note": "Le fédéralisme belge combine des compétences exclusives et des relations intergouvernementales peu développées. Il comporte des amortisseurs, mais son évolution confédérale est jugée probable."
- },
- {
-  "id": "hooghe2004",
-  "type": "chapitre",
-  "auteurs": [
-   "Hooghe, L."
-  ],
-  "annee": 2004,
-  "titre": "Belgium: Hollowing the Center",
-  "conteneur": "Federalism and Territorial Cleavages",
-  "directeurs": [
-   "Amoretti, U. M.",
-   "Bermeo, N."
-  ],
-  "editeur": "Johns Hopkins University Press",
-  "lieu": "Baltimore",
-  "pages": "55-93",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "Le fédéralisme belge s'est construit en « vidant le centre » : chaque réforme transfère des compétences vers les entités fédérées sans renforcer les mécanismes de coopération."
- },
- {
-  "id": "popelier2015",
-  "type": "livre",
-  "auteurs": [
-   "Popelier, P.",
-   "Lemmens, K."
-  ],
-  "annee": 2015,
-  "titre": "The Constitution of Belgium: A Contextual Analysis",
-  "editeur": "Hart Publishing",
-  "lieu": "Oxford",
-  "acces": "restreint",
-  "discipline": "Droit constitutionnel",
-  "dossiers": [
-   "gouvernabilite",
-   "integrite-publique"
-  ],
-  "note": "La bipolarité linguistique explique un fédéralisme dual, fait de compétences exclusives, d'instruments de consensus et d'obstruction, et d'éléments confédéraux. Les auteurs y voient une « énigme » du fédéralisme comparé."
- },
- {
-  "id": "brans2017",
-  "type": "chapitre",
-  "auteurs": [
-   "Brans, M.",
-   "Aubin, D."
-  ],
-  "annee": 2017,
-  "titre": "Political Control and Bureaucratic Expertise: Policy Analysis by Ministerial Cabinet Members",
-  "conteneur": "Policy Analysis in Belgium",
-  "directeurs": [
-   "Brans, M.",
-   "Aubin, D."
-  ],
-  "editeur": "Policy Press",
-  "lieu": "Bristol",
-  "acces": "restreint",
-  "discipline": "Administration publique",
-  "dossiers": [
-   "integrite-publique"
-  ],
-  "note": "Les cabinets ministériels belges sont l'un des systèmes les plus anciens et les plus développés au monde. Ils restent durablement utiles dans un régime de coalitions fragiles et de particratie, au détriment de l'administration."
- },
- {
-  "id": "squevin2023",
-  "type": "article",
-  "auteurs": [
-   "Squevin, P.",
-   "Aubin, D."
-  ],
-  "annee": 2023,
-  "titre": "Policy Advice Utilization in Belgian Ministerial Cabinets: The Contingent Importance of Internal and External Sources of Advice",
-  "conteneur": "International Review of Administrative Sciences",
-  "doi": "10.1177/00208523221097540",
-  "acces": "restreint",
-  "discipline": "Administration publique",
-  "dossiers": [
-   "integrite-publique"
-  ],
-  "note": "En Belgique, l'essentiel de la formulation des politiques se fait dans les cabinets ministériels plutôt que dans les ministères. L'enquête montre comment les conseillers puisent dans des sources internes et externes."
- },
- {
-  "id": "tsebelis2002",
-  "type": "livre",
-  "auteurs": [
-   "Tsebelis, G."
-  ],
-  "annee": 2002,
-  "titre": "Veto Players: How Political Institutions Work",
-  "editeur": "Princeton University Press",
-  "lieu": "Princeton",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite",
-   "finances-publiques"
-  ],
-  "note": "Plus un système compte d'acteurs dont l'accord est nécessaire (les « acteurs de veto ») et plus leurs positions sont éloignées, plus le changement de politique est difficile. Le statu quo l'emporte alors."
- },
- {
-  "id": "fukuyama2014",
-  "type": "livre",
-  "auteurs": [
-   "Fukuyama, F."
-  ],
-  "annee": 2014,
-  "titre": "Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy",
-  "editeur": "Farrar, Straus and Giroux",
-  "lieu": "New York",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "gouvernabilite"
-  ],
-  "note": "L'auteur forge la notion de « vétocratie » : un système où la multiplication des points de blocage empêche l'action collective et favorise les intérêts organisés."
- },
- {
-  "id": "pressman1973",
-  "type": "livre",
-  "auteurs": [
-   "Pressman, J. L.",
-   "Wildavsky, A."
-  ],
-  "annee": 1973,
-  "titre": "Implementation",
-  "editeur": "University of California Press",
-  "lieu": "Berkeley",
-  "acces": "restreint",
-  "discipline": "Administration publique",
-  "dossiers": [
-   "accueil-asile",
-   "prisons",
-   "climat-energie"
-  ],
-  "note": "Ouvrage fondateur des études de mise en œuvre. Il montre comment une politique votée et financée échoue lorsque le nombre de décisions et d'acteurs nécessaires à son exécution se multiplie."
- },
- {
-  "id": "mungiu2015",
-  "type": "livre",
-  "auteurs": [
-   "Mungiu-Pippidi, A."
-  ],
-  "annee": 2015,
-  "titre": "The Quest for Good Governance: How Societies Develop Control of Corruption",
-  "editeur": "Cambridge University Press",
-  "lieu": "Cambridge",
-  "acces": "restreint",
-  "discipline": "Science politique",
-  "dossiers": [
-   "integrite-publique"
-  ],
-  "note": "Le contrôle de la corruption dépend d'un équilibre entre les ressources dont disposent les élites et les contraintes qu'exercent la société, la presse et les institutions. Les règles formelles ne suffisent pas."
- },
- {
-  "id": "hillebrecht2014",
-  "type": "livre",
-  "auteurs": [
-   "Hillebrecht, C."
-  ],
-  "annee": 2014,
-  "titre": "Domestic Politics and International Human Rights Tribunals: The Problem of Compliance",
-  "editeur": "Cambridge University Press",
-  "lieu": "Cambridge",
-  "acces": "restreint",
-  "discipline": "Relations internationales / droit",
-  "dossiers": [
-   "accueil-asile",
-   "prisons"
-  ],
-  "note": "Le respect des arrêts des cours régionales des droits humains dépend de la politique intérieure : de la volonté de l'exécutif, mais aussi de la capacité des institutions nationales à porter la mise en conformité."
- },
- {
-  "id": "thonet2025",
-  "type": "rapport",
-  "auteurs": [
-   "Thonet, S.",
-   "Paulus, N."
-  ],
-  "annee": 2025,
-  "titre": "Le nouveau cadre budgétaire européen : analyse de la trajectoire belge et des enjeux méthodologiques",
-  "conteneur": "Cahiers de recherche du CERPE",
-  "numero": "125",
-  "editeur": "Université de Namur",
-  "lieu": "Namur",
-  "url": "https://defipp.unamur.be/research-centers/cerpe/cahier-125",
-  "acces": "libre",
-  "discipline": "Économie publique",
-  "dossiers": [
-   "finances-publiques"
-  ],
-  "note": "La répartition des efforts entre entités proposée par le Conseil supérieur des Finances est fragile. Le déficit fédéral pourrait dépasser de plus de 20 milliards d'euros la trajectoire prévue en 2029."
- },
- {
-  "id": "broquet2025",
-  "type": "rapport",
-  "auteurs": [
-   "Broquet, L."
-  ],
-  "annee": 2025,
-  "titre": "Note exploratoire sur la responsabilisation budgétaire de l'entité I, des Régions et des Communautés",
-  "conteneur": "Cahiers du CERPE",
-  "editeur": "Université de Namur",
-  "lieu": "Namur",
-  "url": "https://unamur.be/media/5835",
-  "acces": "libre",
-  "discipline": "Économie publique",
-  "dossiers": [
-   "finances-publiques",
-   "gouvernabilite"
-  ],
-  "note": "L'accord de coopération budgétaire de 2013 entre l'État fédéral et les entités fédérées reste inappliqué, alors que celles-ci assument une part croissante des recettes, du déficit et de la dette."
- },
- {
-  "id": "cantillon2011",
-  "type": "article",
-  "auteurs": [
-   "Cantillon, B."
-  ],
-  "annee": 2011,
-  "titre": "The Paradox of the Social Investment State: Growth, Employment and Poverty in the Lisbon Era",
-  "conteneur": "Journal of European Social Policy",
-  "volume": "21",
-  "numero": "5",
-  "pages": "432-449",
-  "acces": "restreint",
-  "discipline": "Politique sociale",
-  "dossiers": [
-   "pauvrete-logement-numerique",
-   "reformes-arizona"
-  ],
-  "note": "La hausse de l'emploi n'a profité qu'en partie aux ménages sans travail, et la protection des revenus des personnes sans emploi s'est affaiblie. C'est pourquoi la pauvreté stagne malgré la croissance."
- },
- {
-  "id": "cantillon2013",
-  "type": "article",
-  "auteurs": [
-   "Cantillon, B.",
-   "Van Lancker, W."
-  ],
-  "annee": 2013,
-  "titre": "Three Shortcomings of the Social Investment Perspective",
-  "conteneur": "Social Policy and Society",
-  "volume": "12",
-  "numero": "4",
-  "pages": "553-564",
-  "doi": "10.1017/S1474746413000080",
-  "acces": "libre",
-  "discipline": "Politique sociale",
-  "dossiers": [
-   "reformes-arizona",
-   "pauvrete-logement-numerique"
-  ],
-  "note": "L'investissement social (activation, capital humain) ne peut pas remplacer la protection des revenus. Les auteurs mettent en garde contre un transfert de responsabilité du collectif vers l'individu."
- },
- {
-  "id": "dupriez2006",
-  "type": "article",
-  "auteurs": [
-   "Dupriez, V.",
-   "Dumay, X."
-  ],
-  "annee": 2006,
-  "titre": "Inequalities in School Systems: Effect of School Structure or of Society Structure?",
-  "conteneur": "Comparative Education",
-  "volume": "42",
-  "numero": "2",
-  "pages": "243-260",
-  "url": "https://research.dial.uclouvain.be/handle/2078.5/136058",
-  "acces": "libre",
-  "discipline": "Sciences de l'éducation",
-  "dossiers": [
-   "ecole"
-  ],
-  "note": "À niveau d'inégalité sociale comparable, les systèmes scolaires intégrés (tronc commun long) sont plus équitables que les systèmes différenciés. La structure scolaire a donc un effet propre."
- },
- {
-  "id": "dumay2014",
-  "type": "article",
-  "auteurs": [
-   "Dumay, X.",
-   "Dupriez, V."
-  ],
-  "annee": 2014,
-  "titre": "Educational Quasi-Markets, School Effectiveness and Social Inequalities",
-  "conteneur": "Journal of Education Policy",
-  "volume": "29",
-  "numero": "4",
-  "pages": "510-531",
-  "doi": "10.1080/02680939.2013.850536",
-  "acces": "restreint",
-  "discipline": "Sciences de l'éducation",
-  "dossiers": [
-   "ecole"
-  ],
-  "note": "Une analyse des données PISA 2006 ne montre pas que le quasi-marché scolaire rende les systèmes plus efficaces. Il est en revanche associé à davantage d'inégalités sociales."
- },
- {
-  "id": "snacken2012",
-  "type": "livre",
-  "auteurs": [
-   "Snacken, S.",
-   "Dumortier, E."
-  ],
-  "role": "dir.",
-  "annee": 2012,
-  "titre": "Resisting Punitiveness in Europe? Welfare, Human Rights and Democracy",
-  "editeur": "Routledge",
-  "lieu": "Londres",
-  "acces": "restreint",
-  "discipline": "Criminologie",
-  "dossiers": [
-   "prisons"
-  ],
-  "note": "L'ouvrage étudie les facteurs qui permettent de résister à la montée de la punitivité en Europe : les politiques sociales, les droits humains et la place accordée aux victimes et à l'opinion dans les démocraties constitutionnelles."
- },
- {
-  "id": "dehert2012",
-  "type": "chapitre",
-  "auteurs": [
-   "De Hert, P.",
-   "Gutwirth, S.",
-   "Dumortier, E.",
-   "Snacken, S."
-  ],
-  "annee": 2012,
-  "titre": "The Rise of the Penal State: What Can Human Rights Do About It?",
-  "conteneur": "Resisting Punitiveness in Europe?",
-  "directeurs": [
-   "Snacken, S.",
-   "Dumortier, E."
-  ],
-  "editeur": "Routledge",
-  "lieu": "Londres",
-  "pages": "107-132",
-  "acces": "restreint",
-  "discipline": "Criminologie / droit",
-  "dossiers": [
-   "prisons"
-  ],
-  "note": "Les droits humains peuvent protéger contre la pénalisation, mais aussi, paradoxalement, l'alimenter, par exemple au nom des droits des victimes."
- },
- {
-  "id": "tange2021",
-  "type": "rapport",
-  "auteurs": [
-   "Tange, C.",
-   "Burssens, D.",
-   "Maes, E."
-  ],
-  "annee": 2021,
-  "titre": "Un tiers des personnes en prison sont des prévenus. Expliquer le recours à la détention préventive en Belgique : une étude longitudinale",
-  "conteneur": "Justice et Sécurité",
-  "numero": "18",
-  "editeur": "Institut national de criminalistique et de criminologie (INCC)",
-  "lieu": "Bruxelles",
-  "url": "https://nicc.fgov.be/upload/publicaties/jsjv18_fr.pdf",
-  "acces": "libre",
-  "discipline": "Criminologie",
-  "dossiers": [
-   "prisons"
-  ],
-  "note": "Depuis les années 1990, la population carcérale belge a explosé malgré l'augmentation de la capacité. L'étude analyse le poids de la détention préventive dans cette évolution."
- },
- {
-  "id": "paluku2023",
-  "type": "article",
-  "auteurs": [
-   "Paluku Matata, G."
-  ],
-  "annee": 2023,
-  "titre": "Cour eur. D.H., 18 juillet 2023, Camara c. Belgique : l'exécution des décisions de justice relatives à l'accueil fait partie intégrante du procès (art. 6, § 1, CEDH)",
-  "conteneur": "Cahiers de l'EDEM",
-  "editeur": "UCLouvain",
-  "numero": "août 2023",
-  "url": "https://www.uclouvain.be/fr/instituts-recherche/juri/cedie/news/paluku-aout-2023",
-  "acces": "libre",
-  "discipline": "Droit des étrangers",
-  "dossiers": [
-   "accueil-asile"
-  ],
-  "note": "Commentaire de l'arrêt pilote. La Cour qualifie de carence systémique la non-exécution, par la Belgique, des décisions de justice sur l'accueil."
- },
- {
-  "id": "petel2024",
-  "type": "chapitre",
-  "auteurs": [
-   "Petel, M.",
-   "Vander Putten, N."
-  ],
-  "annee": 2024,
-  "titre": "Vers une bataille de chiffres institutionnels dans les procès climatiques ? Analyse critique à l'aune de l'affaire Klimaatzaak",
-  "conteneur": "Confluence des droits",
-  "editeur": "DICE Éditions",
-  "lieu": "Aix-en-Provence",
-  "url": "https://research.dial.uclouvain.be/bitstreams/7af2800a-9f73-4bfc-bcea-c7e1c7973362/download",
-  "acces": "libre",
-  "discipline": "Droit de l'environnement",
-  "dossiers": [
-   "climat-energie"
-  ],
-  "note": "Commentaire de l'arrêt du 30 novembre 2023 sous l'angle des chiffres qu'il mobilise. La cour conclut à une violation des articles 2 et 8 de la CEDH et de l'ancien article 1382 du Code civil par l'autorité fédérale et les Régions flamande et bruxelloise."
- },
- {
-  "id": "lefebve2023",
-  "type": "article",
-  "auteurs": [
-   "Lefebve, V."
-  ],
-  "annee": 2023,
-  "titre": "Témoin impuissant, acteur militant ou aiguilleur politique ? Le rôle du juge en démocratie à la lumière de l'« affaire climat »",
-  "conteneur": "e-legal, Revue de droit et de criminologie de l'ULB",
-  "volume": "7",
-  "url": "https://e-legal.ulb.be/medias/pdfs/212-temoin-impuissant-acteur-militant-ou-aiguilleur-politique-le-role-du-juge-en-democratie-a-la-lumiere-de-l-affaire-climat.pdf",
-  "acces": "libre",
-  "discipline": "Théorie du droit",
-  "dossiers": [
-   "climat-energie"
-  ],
-  "note": "Que fait le juge quand il condamne des gouvernements pour inaction ? L'article interroge la place des contentieux climatiques stratégiques dans la séparation des pouvoirs."
- },
- {
-  "id": "deschutter2023",
-  "type": "rapport",
-  "auteurs": [
-   "De Schutter, A.",
-   "Duquet, N.",
-   "Vanden Auweele, D."
-  ],
-  "annee": 2023,
-  "titre": "The Nexus between Drug Markets and Gun Violence in the European Union",
-  "conteneur": "Background paper commissioned by the EMCDDA",
-  "editeur": "Flemish Peace Institute / EMCDDA",
-  "lieu": "Bruxelles / Lisbonne",
-  "url": "https://vlaamsvredesinstituut.eu/en/report/the-nexus-between-drug-markets-and-gun-violence-in-the-european-union/",
-  "acces": "libre",
-  "discipline": "Criminologie",
-  "dossiers": [
-   "narcotrafic-blanchiment"
-  ],
-  "note": "Les ports d'Anvers et de Rotterdam jouent un rôle central dans la violence liée à la drogue. Le marché de la cocaïne s'est profondément transformé après l'accord de paix colombien de 2016."
- },
- {
-  "id": "vlaanderen2025",
-  "type": "rapport",
-  "auteurs": [
-   "Vlaamse overheid"
-  ],
-  "annee": 2025,
-  "titre": "Grootschalig bloedonderzoek PFAS in de omgeving van de 3M-fabriek in Zwijndrecht 2023-2025",
-  "editeur": "Departement Zorg / Vlaamse overheid",
-  "lieu": "Bruxelles",
-  "url": "https://www.vlaanderen.be/pfas-vervuiling/pfas-bloedonderzoek-5-km-rond-3m",
-  "acces": "libre",
-  "discipline": "Santé environnementale",
-  "dossiers": [
-   "pfas"
-  ],
-  "note": "Biosurveillance de 8 568 riverains vivant dans un rayon de 5 km autour de 3M : 48 % des participants dépassent les valeurs de référence de l'EFSA. Les concentrations de PFOS baissent depuis 2021."
- },
- {
-  "id": "jansen2025",
-  "type": "article",
-  "auteurs": [
-   "Jansen, P.",
-   "Den Hond, E.",
-   "De Brouwere, K.",
-   "Ali, E. A.",
-   "Hassen, H. Y.",
-   "Gabaret, I.",
-   "Van Pottelbergh, G."
-  ],
-  "annee": 2025,
-  "titre": "Integrating Human Biomonitoring Exposure Data into a Primary Care Morbidity Database: A Feasibility Study",
-  "conteneur": "Environmental Health",
-  "volume": "24",
-  "pages": "1",
-  "doi": "10.1186/s12940-024-01152-5",
-  "acces": "libre",
-  "discipline": "Santé environnementale",
-  "dossiers": [
-   "pfas"
-  ],
-  "note": "Plus de 10 000 personnes ont participé aux études de biosurveillance autour de Zwijndrecht. Les auteurs testent le couplage de ces données avec les dossiers de médecine générale, sans pouvoir encore conclure sur les effets sur la santé."
- },
- {
-  "id": "experts2021",
-  "type": "rapport",
-  "auteurs": [
-   "Chambre des représentants de Belgique"
-  ],
-  "annee": 2021,
-  "titre": "Commission spéciale chargée d'examiner l'État indépendant du Congo et le passé colonial de la Belgique au Congo, au Rwanda et au Burundi : rapport des experts",
-  "conteneur": "DOC 55 1462/002",
-  "editeur": "Chambre des représentants",
-  "lieu": "Bruxelles",
-  "url": "https://www.lachambre.be/flwb/pdf/55/1462/55K1462002.pdf",
-  "acces": "libre",
-  "discipline": "Histoire",
-  "dossiers": [
-   "passe-colonial"
-  ],
-  "note": "Rapport préliminaire d'environ 700 pages rédigé par une équipe pluridisciplinaire de dix experts (historiens, juristes, spécialistes de la réconciliation). Il a servi de socle historique aux travaux de la commission."
- },
- {
-  "id": "rosoux2025",
-  "type": "article",
-  "auteurs": [
-   "Rosoux, V."
-  ],
-  "annee": 2025,
-  "titre": "Mémoires et oublis du passé colonial belge. Observations d'une commission parlementaire depuis le banc des « experts »",
-  "conteneur": "Droit, histoire et vérité",
-  "numero": "2025/1",
-  "pages": "79-96",
-  "url": "https://research.dial.uclouvain.be/bitstreams/6d2e9080-7f5c-4ae2-bd1b-798abf304c24/download",
-  "acces": "libre",
-  "discipline": "Science politique / mémoire",
-  "dossiers": [
-   "passe-colonial"
-  ],
-  "note": "Un regard de l'intérieur sur la commission « passé colonial » et sur les raisons de son échec à produire des recommandations."
- },
- {
-  "id": "budagwa2014",
-  "type": "livre",
-  "auteurs": [
-   "Budagwa, A."
-  ],
-  "annee": 2014,
-  "titre": "Noirs-Blancs, Métis. La Belgique et la ségrégation des Métis du Congo belge et du Ruanda-Urundi (1908-1960)",
-  "acces": "restreint",
-  "discipline": "Histoire",
-  "dossiers": [
-   "passe-colonial"
-  ],
-  "note": "Une histoire de la ségrégation ciblée des enfants métis : leur placement sous tutelle de l'État en violation des droits parentaux des mères, et leur institutionnalisation."
- },
- {
-  "id": "carlier2026",
-  "type": "rapport",
-  "auteurs": [
-   "Carlier, G."
-  ],
-  "annee": 2026,
-  "titre": "Finances publiques de la Région de Bruxelles-Capitale : trajectoire et dérapage budgétaire (2010-2024)",
-  "conteneur": "Cahiers du CERPE",
-  "numero": "122",
-  "editeur": "Université de Namur",
-  "lieu": "Namur",
-  "url": "https://clustered-www.unamur.be/sites/default/files/2026-03/Cahier%20122%20-%20Finances%20publiques%20de%20la%20R%C3%A9gion%20de%20Bruxelles-Capitale_trajectoire%20et%20d%C3%A9rapage%20budg%C3%A9taire%20%282010-2024%29.pdf",
-  "acces": "libre",
-  "discipline": "Économie publique",
-  "dossiers": [
-   "finances-bruxelloises"
-  ],
-  "note": "Retrace la trajectoire budgétaire de la Région bruxelloise de 2010 à 2024 et les sources de son dérapage, au moment où un gouvernement de plein exercice est enfin installé en 2026."
- },
- {
-  "id": "aebi2026",
-  "type": "rapport",
-  "auteurs": [
-   "Aebi, M. F.",
-   "Cocco, E."
-  ],
-  "annee": 2026,
-  "titre": "SPACE I – 2025. Council of Europe Annual Penal Statistics: Prison Populations",
-  "editeur": "Conseil de l'Europe / Université de Lausanne",
-  "lieu": "Strasbourg",
-  "url": "https://wp.unil.ch/space/files/2026/05/260518_rapport-space-i-2025.pdf",
-  "acces": "libre",
-  "discipline": "Criminologie",
-  "dossiers": [
-   "prisons"
-  ],
-  "note": "Les statistiques pénitentiaires annuelles du Conseil de l'Europe : 51 administrations pénitentiaires, avec la densité carcérale, la part de détention préventive et le taux d'incarcération, au 31 janvier 2025."
- },
- {
-  "id": "baye2026",
-  "type": "rapport",
-  "auteurs": [
-   "Baye, A.",
-   "Benyekhlef, H.",
-   "Bricteux, S.",
-   "Crepin, F.",
-   "Lafontaine, D.",
-   "Quittre, V."
-  ],
-  "annee": 2026,
-  "titre": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles",
-  "conteneur": "Cahiers des Sciences de l'éducation",
-  "numero": "49",
-  "editeur": "Université de Liège",
-  "lieu": "Liège",
-  "url": "https://orbi.uliege.be/bitstream/2268/349304/1/pisa_2025_-_cahier_sciences_education_49.pdf",
-  "acces": "libre",
-  "discipline": "Sciences de l'éducation",
-  "dossiers": [
-   "ecole"
-  ],
-  "note": "Le rapport national francophone de PISA 2025. Il relève des résultats faibles, mais davantage d'équité qu'avant et une baisse en lecture moins marquée que dans les systèmes comparables."
- },
- {
-  "id": "royen2026",
-  "type": "article",
-  "auteurs": [
-   "Royen, F.",
-   "Vervoort, J. N."
-  ],
-  "annee": 2026,
-  "titre": "Une lueur dans la grande nuit : retour sur la condamnation de l'État belge pour crime contre l'humanité dans l'affaire « Métis·ses »",
-  "conteneur": "Revue belge de droit international",
-  "url": "https://orbi.uliege.be/handle/2268/345242",
-  "acces": "restreint",
-  "discipline": "Droit international",
-  "dossiers": [
-   "passe-colonial"
-  ],
-  "note": "Une analyse juridique de l'arrêt du 2 décembre 2024, qui a qualifié de crime contre l'humanité l'enlèvement et la ségrégation des enfants métis par l'État belge."
- },
- {
-  "id": "baert2015",
-  "type": "article",
-  "auteurs": [
-   "Baert, S.",
-   "Cockx, B.",
-   "Gheyle, N.",
-   "Vandamme, C."
-  ],
-  "annee": 2015,
-  "titre": "Is There Less Discrimination in Occupations Where Recruitment Is Difficult?",
-  "conteneur": "ILR Review",
-  "volume": "68",
-  "numero": "3",
-  "pages": "467-500",
-  "doi": "10.1177/0019793915570873",
-  "acces": "restreint",
-  "discipline": "Économie du travail",
-  "dossiers": [
-   "emploi-origine"
-  ],
-  "note": "Test par correspondance sur le marché du travail des jeunes en Belgique : à profil identique, des candidats jeunes au nom à consonance turque doivent envoyer environ deux fois plus de candidatures pour être invités à un entretien dans les métiers où le recrutement est facile. La discrimination disparaît dans les métiers en pénurie."
- }
+  {
+    "id": "deschouwer2026",
+    "type": "livre",
+    "auteurs": [
+      "Deschouwer, K.",
+      "Caluwaerts, D.",
+      "Meier, P.",
+      "Reuchamps, M.",
+      "Sinardet, D.",
+      "van Haute, E."
+    ],
+    "annee": 2026,
+    "titre": "The Politics of Belgium: Governing a Divided Society",
+    "edition": "3e éd.",
+    "editeur": "Routledge",
+    "lieu": "Londres",
+    "url": "https://www.routledge.com/The-Politics-of-Belgium-Governing-a-Divided-Society/Deschouwer-Caluwaerts-Meier-Reuchamps-Sinardet-vanHaute/p/book/9781032957395",
+    "acces": "libre",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite",
+      "integrite-publique"
+    ],
+    "note": "La synthèse de référence sur le système politique belge, mise à jour après la sixième réforme de l'État. Elle pose la question centrale : une société divisée peut-elle être gouvernée de manière à la fois efficace et légitime ?"
+  },
+  {
+    "id": "deschouwer2012",
+    "type": "livre",
+    "auteurs": [
+      "Deschouwer, K."
+    ],
+    "annee": 2012,
+    "titre": "The Politics of Belgium: Governing a Divided Society",
+    "edition": "2e éd.",
+    "editeur": "Palgrave Macmillan",
+    "lieu": "Basingstoke",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "Écrite après les 541 jours de la crise de 2010-2011, cette édition analyse la Belgique comme le cas le plus abouti de démocratie consociative, et les tensions que ce modèle génère."
+  },
+  {
+    "id": "lijphart1977",
+    "type": "livre",
+    "auteurs": [
+      "Lijphart, A."
+    ],
+    "annee": 1977,
+    "titre": "Democracy in Plural Societies: A Comparative Exploration",
+    "editeur": "Yale University Press",
+    "lieu": "New Haven",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "Texte fondateur de la théorie consociative : grandes coalitions, veto mutuel, proportionnalité et autonomie segmentaire comme moyens de pacifier une société divisée. La Belgique y figure comme cas type."
+  },
+  {
+    "id": "lijphart2012",
+    "type": "livre",
+    "auteurs": [
+      "Lijphart, A."
+    ],
+    "annee": 2012,
+    "titre": "Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries",
+    "edition": "2e éd.",
+    "editeur": "Yale University Press",
+    "lieu": "New Haven",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "Comparaison des démocraties majoritaires et consensuelles. Selon l'auteur, les secondes ne sont pas moins performantes sur le plan économique et le sont davantage sur le plan social. Cette thèse est discutée."
+  },
+  {
+    "id": "dewinter2003",
+    "type": "chapitre",
+    "auteurs": [
+      "De Winter, L.",
+      "Dumont, P."
+    ],
+    "annee": 2003,
+    "titre": "Belgium: Delegation and Accountability under Partitocratic Rule",
+    "conteneur": "Delegation and Accountability in Parliamentary Democracies",
+    "directeurs": [
+      "Strøm, K.",
+      "Müller, W. C.",
+      "Bergman, T."
+    ],
+    "editeur": "Oxford University Press",
+    "lieu": "Oxford",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "integrite-publique",
+      "gouvernabilite"
+    ],
+    "note": "Les partis dominent chaque maillon de la chaîne de délégation (électeurs, députés, ministres, fonctionnaires). Selon les auteurs, la particratie est fonctionnelle pour la stabilité du système, mais elle fragilise sa légitimité et sa gouvernabilité."
+  },
+  {
+    "id": "dewinter2006",
+    "type": "article",
+    "auteurs": [
+      "De Winter, L.",
+      "Dumont, P."
+    ],
+    "annee": 2006,
+    "titre": "Do Belgian Parties Undermine the Democratic Chain of Delegation?",
+    "conteneur": "West European Politics",
+    "volume": "29",
+    "numero": "5",
+    "pages": "957-976",
+    "url": "https://hdl.handle.net/2078.5/68977",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "integrite-publique",
+      "gouvernabilite"
+    ],
+    "note": "Les partis sont les véritables mandants du système : ils réduisent députés, ministres et hauts fonctionnaires au rôle d'agents partisans. L'article relève aussi un déclin progressif de ce modèle depuis les années 1990."
+  },
+  {
+    "id": "dumont2021",
+    "type": "chapitre",
+    "auteurs": [
+      "Dumont, P.",
+      "De Winter, L."
+    ],
+    "annee": 2021,
+    "titre": "Belgium: From Highly Constrained and Complex Bargaining Settings to Paralysis?",
+    "conteneur": "Coalition Governments in Western Europe",
+    "directeurs": [
+      "Bergman, T.",
+      "Bäck, H.",
+      "Hellström, J."
+    ],
+    "editeur": "Oxford University Press",
+    "lieu": "Oxford",
+    "url": "http://hdl.handle.net/1885/310937",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "La fragmentation du système de partis, la scission linguistique et la radicalisation du clivage communautaire rendent la formation des gouvernements fédéraux de plus en plus difficile. La Belgique se retrouve souvent sans gouvernement de plein exercice."
+  },
+  {
+    "id": "dewinter2022",
+    "type": "chapitre",
+    "auteurs": [
+      "De Winter, L.",
+      "Dumont, P."
+    ],
+    "annee": 2022,
+    "titre": "Coalition Formation in Belgium: From Exceptional Complexity to Regime Breakdown?",
+    "conteneur": "Belgian Exceptionalism",
+    "directeurs": [
+      "Caluwaerts, D.",
+      "Reuchamps, M."
+    ],
+    "editeur": "Routledge",
+    "lieu": "Londres",
+    "doi": "10.4324/9781003104643-10",
+    "acces": "libre",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "La Belgique atteint des valeurs record sur la plupart des déterminants de la complexité des coalitions. Les auteurs relient ces difficultés à l'inertie et à l'inefficacité des politiques publiques, et se demandent si le système peut encore gouverner « deux démocraties séparées »."
+  },
+  {
+    "id": "baudewyns2022",
+    "type": "livre",
+    "auteurs": [
+      "Baudewyns, P.",
+      "Brans, M.",
+      "Reuchamps, M.",
+      "Rihoux, B.",
+      "Van Ingelgom, V."
+    ],
+    "role": "dir.",
+    "annee": 2022,
+    "titre": "The Winter of Democracy: Partitocracy in Belgium",
+    "editeur": "Presses universitaires de Louvain",
+    "lieu": "Louvain-la-Neuve",
+    "url": "https://hdl.handle.net/2078.5/243472",
+    "acces": "libre",
+    "discipline": "Science politique",
+    "dossiers": [
+      "integrite-publique",
+      "gouvernabilite"
+    ],
+    "note": "Une douzaine de contributions sur la particratie belge, qui y aurait atteint son plus haut degré d'élaboration. Elles portent sur les candidats, les élus, les gouvernements et les remèdes possibles, comme la démocratie directe ou délibérative."
+  },
+  {
+    "id": "swenden2006",
+    "type": "article",
+    "auteurs": [
+      "Swenden, W.",
+      "Jans, M. T."
+    ],
+    "annee": 2006,
+    "titre": "'Will It Stay or Will It Go?' Federalism and the Sustainability of Belgium",
+    "conteneur": "West European Politics",
+    "volume": "29",
+    "numero": "5",
+    "pages": "877-894",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite",
+      "climat-energie"
+    ],
+    "note": "Le fédéralisme belge combine des compétences exclusives et des relations intergouvernementales peu développées. Il comporte des amortisseurs, mais son évolution confédérale est jugée probable."
+  },
+  {
+    "id": "hooghe2004",
+    "type": "chapitre",
+    "auteurs": [
+      "Hooghe, L."
+    ],
+    "annee": 2004,
+    "titre": "Belgium: Hollowing the Center",
+    "conteneur": "Federalism and Territorial Cleavages",
+    "directeurs": [
+      "Amoretti, U. M.",
+      "Bermeo, N."
+    ],
+    "editeur": "Johns Hopkins University Press",
+    "lieu": "Baltimore",
+    "pages": "55-93",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "Le fédéralisme belge s'est construit en « vidant le centre » : chaque réforme transfère des compétences vers les entités fédérées sans renforcer les mécanismes de coopération."
+  },
+  {
+    "id": "popelier2015",
+    "type": "livre",
+    "auteurs": [
+      "Popelier, P.",
+      "Lemmens, K."
+    ],
+    "annee": 2015,
+    "titre": "The Constitution of Belgium: A Contextual Analysis",
+    "editeur": "Hart Publishing",
+    "lieu": "Oxford",
+    "acces": "restreint",
+    "discipline": "Droit constitutionnel",
+    "dossiers": [
+      "gouvernabilite",
+      "integrite-publique"
+    ],
+    "note": "La bipolarité linguistique explique un fédéralisme dual, fait de compétences exclusives, d'instruments de consensus et d'obstruction, et d'éléments confédéraux. Les auteurs y voient une « énigme » du fédéralisme comparé."
+  },
+  {
+    "id": "brans2017",
+    "type": "chapitre",
+    "auteurs": [
+      "Brans, M.",
+      "Aubin, D."
+    ],
+    "annee": 2017,
+    "titre": "Political Control and Bureaucratic Expertise: Policy Analysis by Ministerial Cabinet Members",
+    "conteneur": "Policy Analysis in Belgium",
+    "directeurs": [
+      "Brans, M.",
+      "Aubin, D."
+    ],
+    "editeur": "Policy Press",
+    "lieu": "Bristol",
+    "acces": "restreint",
+    "discipline": "Administration publique",
+    "dossiers": [
+      "integrite-publique"
+    ],
+    "note": "Les cabinets ministériels belges sont l'un des systèmes les plus anciens et les plus développés au monde. Ils restent durablement utiles dans un régime de coalitions fragiles et de particratie, au détriment de l'administration."
+  },
+  {
+    "id": "squevin2023",
+    "type": "article",
+    "auteurs": [
+      "Squevin, P.",
+      "Aubin, D."
+    ],
+    "annee": 2023,
+    "titre": "Policy Advice Utilization in Belgian Ministerial Cabinets: The Contingent Importance of Internal and External Sources of Advice",
+    "conteneur": "International Review of Administrative Sciences",
+    "doi": "10.1177/00208523221097540",
+    "acces": "restreint",
+    "discipline": "Administration publique",
+    "dossiers": [
+      "integrite-publique"
+    ],
+    "note": "En Belgique, l'essentiel de la formulation des politiques se fait dans les cabinets ministériels plutôt que dans les ministères. L'enquête montre comment les conseillers puisent dans des sources internes et externes."
+  },
+  {
+    "id": "tsebelis2002",
+    "type": "livre",
+    "auteurs": [
+      "Tsebelis, G."
+    ],
+    "annee": 2002,
+    "titre": "Veto Players: How Political Institutions Work",
+    "editeur": "Princeton University Press",
+    "lieu": "Princeton",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite",
+      "finances-publiques"
+    ],
+    "note": "Plus un système compte d'acteurs dont l'accord est nécessaire (les « acteurs de veto ») et plus leurs positions sont éloignées, plus le changement de politique est difficile. Le statu quo l'emporte alors."
+  },
+  {
+    "id": "fukuyama2014",
+    "type": "livre",
+    "auteurs": [
+      "Fukuyama, F."
+    ],
+    "annee": 2014,
+    "titre": "Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy",
+    "editeur": "Farrar, Straus and Giroux",
+    "lieu": "New York",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "gouvernabilite"
+    ],
+    "note": "L'auteur forge la notion de « vétocratie » : un système où la multiplication des points de blocage empêche l'action collective et favorise les intérêts organisés."
+  },
+  {
+    "id": "pressman1973",
+    "type": "livre",
+    "auteurs": [
+      "Pressman, J. L.",
+      "Wildavsky, A."
+    ],
+    "annee": 1973,
+    "titre": "Implementation",
+    "editeur": "University of California Press",
+    "lieu": "Berkeley",
+    "acces": "restreint",
+    "discipline": "Administration publique",
+    "dossiers": [
+      "accueil-asile",
+      "prisons",
+      "climat-energie"
+    ],
+    "note": "Ouvrage fondateur des études de mise en œuvre. Il montre comment une politique votée et financée échoue lorsque le nombre de décisions et d'acteurs nécessaires à son exécution se multiplie."
+  },
+  {
+    "id": "mungiu2015",
+    "type": "livre",
+    "auteurs": [
+      "Mungiu-Pippidi, A."
+    ],
+    "annee": 2015,
+    "titre": "The Quest for Good Governance: How Societies Develop Control of Corruption",
+    "editeur": "Cambridge University Press",
+    "lieu": "Cambridge",
+    "acces": "restreint",
+    "discipline": "Science politique",
+    "dossiers": [
+      "integrite-publique"
+    ],
+    "note": "Le contrôle de la corruption dépend d'un équilibre entre les ressources dont disposent les élites et les contraintes qu'exercent la société, la presse et les institutions. Les règles formelles ne suffisent pas."
+  },
+  {
+    "id": "hillebrecht2014",
+    "type": "livre",
+    "auteurs": [
+      "Hillebrecht, C."
+    ],
+    "annee": 2014,
+    "titre": "Domestic Politics and International Human Rights Tribunals: The Problem of Compliance",
+    "editeur": "Cambridge University Press",
+    "lieu": "Cambridge",
+    "acces": "restreint",
+    "discipline": "Relations internationales / droit",
+    "dossiers": [
+      "accueil-asile",
+      "prisons"
+    ],
+    "note": "Le respect des arrêts des cours régionales des droits humains dépend de la politique intérieure : de la volonté de l'exécutif, mais aussi de la capacité des institutions nationales à porter la mise en conformité."
+  },
+  {
+    "id": "thonet2025",
+    "type": "rapport",
+    "auteurs": [
+      "Thonet, S.",
+      "Paulus, N."
+    ],
+    "annee": 2025,
+    "titre": "Le nouveau cadre budgétaire européen : analyse de la trajectoire belge et des enjeux méthodologiques",
+    "conteneur": "Cahiers de recherche du CERPE",
+    "numero": "125",
+    "editeur": "Université de Namur",
+    "lieu": "Namur",
+    "url": "https://defipp.unamur.be/research-centers/cerpe/cahier-125",
+    "acces": "libre",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "finances-publiques"
+    ],
+    "note": "La répartition des efforts entre entités proposée par le Conseil supérieur des Finances est fragile. Le déficit fédéral pourrait dépasser de plus de 20 milliards d'euros la trajectoire prévue en 2029."
+  },
+  {
+    "id": "broquet2025",
+    "type": "rapport",
+    "auteurs": [
+      "Broquet, L."
+    ],
+    "annee": 2025,
+    "titre": "Note exploratoire sur la responsabilisation budgétaire de l'entité I, des Régions et des Communautés",
+    "conteneur": "Cahiers du CERPE",
+    "editeur": "Université de Namur",
+    "lieu": "Namur",
+    "url": "https://unamur.be/media/5835",
+    "acces": "libre",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "finances-publiques",
+      "gouvernabilite"
+    ],
+    "note": "L'accord de coopération budgétaire de 2013 entre l'État fédéral et les entités fédérées reste inappliqué, alors que celles-ci assument une part croissante des recettes, du déficit et de la dette."
+  },
+  {
+    "id": "cantillon2011",
+    "type": "article",
+    "auteurs": [
+      "Cantillon, B."
+    ],
+    "annee": 2011,
+    "titre": "The Paradox of the Social Investment State: Growth, Employment and Poverty in the Lisbon Era",
+    "conteneur": "Journal of European Social Policy",
+    "volume": "21",
+    "numero": "5",
+    "pages": "432-449",
+    "acces": "restreint",
+    "discipline": "Politique sociale",
+    "dossiers": [
+      "pauvrete-logement-numerique",
+      "reformes-arizona"
+    ],
+    "note": "La hausse de l'emploi n'a profité qu'en partie aux ménages sans travail, et la protection des revenus des personnes sans emploi s'est affaiblie. C'est pourquoi la pauvreté stagne malgré la croissance."
+  },
+  {
+    "id": "cantillon2013",
+    "type": "article",
+    "auteurs": [
+      "Cantillon, B.",
+      "Van Lancker, W."
+    ],
+    "annee": 2013,
+    "titre": "Three Shortcomings of the Social Investment Perspective",
+    "conteneur": "Social Policy and Society",
+    "volume": "12",
+    "numero": "4",
+    "pages": "553-564",
+    "doi": "10.1017/S1474746413000080",
+    "acces": "libre",
+    "discipline": "Politique sociale",
+    "dossiers": [
+      "reformes-arizona",
+      "pauvrete-logement-numerique"
+    ],
+    "note": "L'investissement social (activation, capital humain) ne peut pas remplacer la protection des revenus. Les auteurs mettent en garde contre un transfert de responsabilité du collectif vers l'individu."
+  },
+  {
+    "id": "dupriez2006",
+    "type": "article",
+    "auteurs": [
+      "Dupriez, V.",
+      "Dumay, X."
+    ],
+    "annee": 2006,
+    "titre": "Inequalities in School Systems: Effect of School Structure or of Society Structure?",
+    "conteneur": "Comparative Education",
+    "volume": "42",
+    "numero": "2",
+    "pages": "243-260",
+    "url": "https://research.dial.uclouvain.be/handle/2078.5/136058",
+    "acces": "libre",
+    "discipline": "Sciences de l'éducation",
+    "dossiers": [
+      "ecole"
+    ],
+    "note": "À niveau d'inégalité sociale comparable, les systèmes scolaires intégrés (tronc commun long) sont plus équitables que les systèmes différenciés. La structure scolaire a donc un effet propre."
+  },
+  {
+    "id": "dumay2014",
+    "type": "article",
+    "auteurs": [
+      "Dumay, X.",
+      "Dupriez, V."
+    ],
+    "annee": 2014,
+    "titre": "Educational Quasi-Markets, School Effectiveness and Social Inequalities",
+    "conteneur": "Journal of Education Policy",
+    "volume": "29",
+    "numero": "4",
+    "pages": "510-531",
+    "doi": "10.1080/02680939.2013.850536",
+    "acces": "restreint",
+    "discipline": "Sciences de l'éducation",
+    "dossiers": [
+      "ecole"
+    ],
+    "note": "Une analyse des données PISA 2006 ne montre pas que le quasi-marché scolaire rende les systèmes plus efficaces. Il est en revanche associé à davantage d'inégalités sociales."
+  },
+  {
+    "id": "snacken2012",
+    "type": "livre",
+    "auteurs": [
+      "Snacken, S.",
+      "Dumortier, E."
+    ],
+    "role": "dir.",
+    "annee": 2012,
+    "titre": "Resisting Punitiveness in Europe? Welfare, Human Rights and Democracy",
+    "editeur": "Routledge",
+    "lieu": "Londres",
+    "acces": "restreint",
+    "discipline": "Criminologie",
+    "dossiers": [
+      "prisons"
+    ],
+    "note": "L'ouvrage étudie les facteurs qui permettent de résister à la montée de la punitivité en Europe : les politiques sociales, les droits humains et la place accordée aux victimes et à l'opinion dans les démocraties constitutionnelles."
+  },
+  {
+    "id": "dehert2012",
+    "type": "chapitre",
+    "auteurs": [
+      "De Hert, P.",
+      "Gutwirth, S.",
+      "Dumortier, E.",
+      "Snacken, S."
+    ],
+    "annee": 2012,
+    "titre": "The Rise of the Penal State: What Can Human Rights Do About It?",
+    "conteneur": "Resisting Punitiveness in Europe?",
+    "directeurs": [
+      "Snacken, S.",
+      "Dumortier, E."
+    ],
+    "editeur": "Routledge",
+    "lieu": "Londres",
+    "pages": "107-132",
+    "acces": "restreint",
+    "discipline": "Criminologie / droit",
+    "dossiers": [
+      "prisons"
+    ],
+    "note": "Les droits humains peuvent protéger contre la pénalisation, mais aussi, paradoxalement, l'alimenter, par exemple au nom des droits des victimes."
+  },
+  {
+    "id": "tange2021",
+    "type": "rapport",
+    "auteurs": [
+      "Tange, C.",
+      "Burssens, D.",
+      "Maes, E."
+    ],
+    "annee": 2021,
+    "titre": "Un tiers des personnes en prison sont des prévenus. Expliquer le recours à la détention préventive en Belgique : une étude longitudinale",
+    "conteneur": "Justice et Sécurité",
+    "numero": "18",
+    "editeur": "Institut national de criminalistique et de criminologie (INCC)",
+    "lieu": "Bruxelles",
+    "url": "https://nicc.fgov.be/upload/publicaties/jsjv18_fr.pdf",
+    "acces": "libre",
+    "discipline": "Criminologie",
+    "dossiers": [
+      "prisons"
+    ],
+    "note": "Depuis les années 1990, la population carcérale belge a explosé malgré l'augmentation de la capacité. L'étude analyse le poids de la détention préventive dans cette évolution."
+  },
+  {
+    "id": "paluku2023",
+    "type": "article",
+    "auteurs": [
+      "Paluku Matata, G."
+    ],
+    "annee": 2023,
+    "titre": "Cour eur. D.H., 18 juillet 2023, Camara c. Belgique : l'exécution des décisions de justice relatives à l'accueil fait partie intégrante du procès (art. 6, § 1, CEDH)",
+    "conteneur": "Cahiers de l'EDEM",
+    "editeur": "UCLouvain",
+    "numero": "août 2023",
+    "url": "https://www.uclouvain.be/fr/instituts-recherche/juri/cedie/news/paluku-aout-2023",
+    "acces": "libre",
+    "discipline": "Droit des étrangers",
+    "dossiers": [
+      "accueil-asile"
+    ],
+    "note": "Commentaire de l'arrêt pilote. La Cour qualifie de carence systémique la non-exécution, par la Belgique, des décisions de justice sur l'accueil."
+  },
+  {
+    "id": "petel2024",
+    "type": "chapitre",
+    "auteurs": [
+      "Petel, M.",
+      "Vander Putten, N."
+    ],
+    "annee": 2024,
+    "titre": "Vers une bataille de chiffres institutionnels dans les procès climatiques ? Analyse critique à l'aune de l'affaire Klimaatzaak",
+    "conteneur": "Confluence des droits",
+    "editeur": "DICE Éditions",
+    "lieu": "Aix-en-Provence",
+    "url": "https://research.dial.uclouvain.be/bitstreams/7af2800a-9f73-4bfc-bcea-c7e1c7973362/download",
+    "acces": "libre",
+    "discipline": "Droit de l'environnement",
+    "dossiers": [
+      "climat-energie"
+    ],
+    "note": "Commentaire de l'arrêt du 30 novembre 2023 sous l'angle des chiffres qu'il mobilise. La cour conclut à une violation des articles 2 et 8 de la CEDH et de l'ancien article 1382 du Code civil par l'autorité fédérale et les Régions flamande et bruxelloise."
+  },
+  {
+    "id": "lefebve2023",
+    "type": "article",
+    "auteurs": [
+      "Lefebve, V."
+    ],
+    "annee": 2023,
+    "titre": "Témoin impuissant, acteur militant ou aiguilleur politique ? Le rôle du juge en démocratie à la lumière de l'« affaire climat »",
+    "conteneur": "e-legal, Revue de droit et de criminologie de l'ULB",
+    "volume": "7",
+    "url": "https://e-legal.ulb.be/medias/pdfs/212-temoin-impuissant-acteur-militant-ou-aiguilleur-politique-le-role-du-juge-en-democratie-a-la-lumiere-de-l-affaire-climat.pdf",
+    "acces": "libre",
+    "discipline": "Théorie du droit",
+    "dossiers": [
+      "climat-energie"
+    ],
+    "note": "Que fait le juge quand il condamne des gouvernements pour inaction ? L'article interroge la place des contentieux climatiques stratégiques dans la séparation des pouvoirs."
+  },
+  {
+    "id": "deschutter2023",
+    "type": "rapport",
+    "auteurs": [
+      "De Schutter, A.",
+      "Duquet, N.",
+      "Vanden Auweele, D."
+    ],
+    "annee": 2023,
+    "titre": "The Nexus between Drug Markets and Gun Violence in the European Union",
+    "conteneur": "Background paper commissioned by the EMCDDA",
+    "editeur": "Flemish Peace Institute / EMCDDA",
+    "lieu": "Bruxelles / Lisbonne",
+    "url": "https://vlaamsvredesinstituut.eu/en/report/the-nexus-between-drug-markets-and-gun-violence-in-the-european-union/",
+    "acces": "libre",
+    "discipline": "Criminologie",
+    "dossiers": [
+      "narcotrafic-blanchiment"
+    ],
+    "note": "Les ports d'Anvers et de Rotterdam jouent un rôle central dans la violence liée à la drogue. Le marché de la cocaïne s'est profondément transformé après l'accord de paix colombien de 2016."
+  },
+  {
+    "id": "vlaanderen2025",
+    "type": "rapport",
+    "auteurs": [
+      "Vlaamse overheid"
+    ],
+    "annee": 2025,
+    "titre": "Grootschalig bloedonderzoek PFAS in de omgeving van de 3M-fabriek in Zwijndrecht 2023-2025",
+    "editeur": "Departement Zorg / Vlaamse overheid",
+    "lieu": "Bruxelles",
+    "url": "https://www.vlaanderen.be/pfas-vervuiling/pfas-bloedonderzoek-5-km-rond-3m",
+    "acces": "libre",
+    "discipline": "Santé environnementale",
+    "dossiers": [
+      "pfas"
+    ],
+    "note": "Biosurveillance de 8 568 riverains vivant dans un rayon de 5 km autour de 3M : 48 % des participants dépassent les valeurs de référence de l'EFSA. Les concentrations de PFOS baissent depuis 2021."
+  },
+  {
+    "id": "jansen2025",
+    "type": "article",
+    "auteurs": [
+      "Jansen, P.",
+      "Den Hond, E.",
+      "De Brouwere, K.",
+      "Ali, E. A.",
+      "Hassen, H. Y.",
+      "Gabaret, I.",
+      "Van Pottelbergh, G."
+    ],
+    "annee": 2025,
+    "titre": "Integrating Human Biomonitoring Exposure Data into a Primary Care Morbidity Database: A Feasibility Study",
+    "conteneur": "Environmental Health",
+    "volume": "24",
+    "pages": "1",
+    "doi": "10.1186/s12940-024-01152-5",
+    "acces": "libre",
+    "discipline": "Santé environnementale",
+    "dossiers": [
+      "pfas"
+    ],
+    "note": "Plus de 10 000 personnes ont participé aux études de biosurveillance autour de Zwijndrecht. Les auteurs testent le couplage de ces données avec les dossiers de médecine générale, sans pouvoir encore conclure sur les effets sur la santé."
+  },
+  {
+    "id": "experts2021",
+    "type": "rapport",
+    "auteurs": [
+      "Chambre des représentants de Belgique"
+    ],
+    "annee": 2021,
+    "titre": "Commission spéciale chargée d'examiner l'État indépendant du Congo et le passé colonial de la Belgique au Congo, au Rwanda et au Burundi : rapport des experts",
+    "conteneur": "DOC 55 1462/002",
+    "editeur": "Chambre des représentants",
+    "lieu": "Bruxelles",
+    "url": "https://www.lachambre.be/flwb/pdf/55/1462/55K1462002.pdf",
+    "acces": "libre",
+    "discipline": "Histoire",
+    "dossiers": [
+      "passe-colonial"
+    ],
+    "note": "Rapport préliminaire d'environ 700 pages rédigé par une équipe pluridisciplinaire de dix experts (historiens, juristes, spécialistes de la réconciliation). Il a servi de socle historique aux travaux de la commission."
+  },
+  {
+    "id": "rosoux2025",
+    "type": "article",
+    "auteurs": [
+      "Rosoux, V."
+    ],
+    "annee": 2025,
+    "titre": "Mémoires et oublis du passé colonial belge. Observations d'une commission parlementaire depuis le banc des « experts »",
+    "conteneur": "Droit, histoire et vérité",
+    "numero": "2025/1",
+    "pages": "79-96",
+    "url": "https://research.dial.uclouvain.be/bitstreams/6d2e9080-7f5c-4ae2-bd1b-798abf304c24/download",
+    "acces": "libre",
+    "discipline": "Science politique / mémoire",
+    "dossiers": [
+      "passe-colonial"
+    ],
+    "note": "Un regard de l'intérieur sur la commission « passé colonial » et sur les raisons de son échec à produire des recommandations."
+  },
+  {
+    "id": "budagwa2014",
+    "type": "livre",
+    "auteurs": [
+      "Budagwa, A."
+    ],
+    "annee": 2014,
+    "titre": "Noirs-Blancs, Métis. La Belgique et la ségrégation des Métis du Congo belge et du Ruanda-Urundi (1908-1960)",
+    "acces": "restreint",
+    "discipline": "Histoire",
+    "dossiers": [
+      "passe-colonial"
+    ],
+    "note": "Une histoire de la ségrégation ciblée des enfants métis : leur placement sous tutelle de l'État en violation des droits parentaux des mères, et leur institutionnalisation."
+  },
+  {
+    "id": "carlier2026",
+    "type": "rapport",
+    "auteurs": [
+      "Carlier, G."
+    ],
+    "annee": 2026,
+    "titre": "Finances publiques de la Région de Bruxelles-Capitale : trajectoire et dérapage budgétaire (2010-2024)",
+    "conteneur": "Cahiers du CERPE",
+    "numero": "122",
+    "editeur": "Université de Namur",
+    "lieu": "Namur",
+    "url": "https://clustered-www.unamur.be/sites/default/files/2026-03/Cahier%20122%20-%20Finances%20publiques%20de%20la%20R%C3%A9gion%20de%20Bruxelles-Capitale_trajectoire%20et%20d%C3%A9rapage%20budg%C3%A9taire%20%282010-2024%29.pdf",
+    "acces": "libre",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "finances-bruxelloises"
+    ],
+    "note": "Retrace la trajectoire budgétaire de la Région bruxelloise de 2010 à 2024 et les sources de son dérapage, au moment où un gouvernement de plein exercice est enfin installé en 2026."
+  },
+  {
+    "id": "aebi2026",
+    "type": "rapport",
+    "auteurs": [
+      "Aebi, M. F.",
+      "Cocco, E."
+    ],
+    "annee": 2026,
+    "titre": "SPACE I – 2025. Council of Europe Annual Penal Statistics: Prison Populations",
+    "editeur": "Conseil de l'Europe / Université de Lausanne",
+    "lieu": "Strasbourg",
+    "url": "https://wp.unil.ch/space/files/2026/05/260518_rapport-space-i-2025.pdf",
+    "acces": "libre",
+    "discipline": "Criminologie",
+    "dossiers": [
+      "prisons"
+    ],
+    "note": "Les statistiques pénitentiaires annuelles du Conseil de l'Europe : 51 administrations pénitentiaires, avec la densité carcérale, la part de détention préventive et le taux d'incarcération, au 31 janvier 2025."
+  },
+  {
+    "id": "baye2026",
+    "type": "rapport",
+    "auteurs": [
+      "Baye, A.",
+      "Benyekhlef, H.",
+      "Bricteux, S.",
+      "Crepin, F.",
+      "Lafontaine, D.",
+      "Quittre, V."
+    ],
+    "annee": 2026,
+    "titre": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles",
+    "conteneur": "Cahiers des Sciences de l'éducation",
+    "numero": "49",
+    "editeur": "Université de Liège",
+    "lieu": "Liège",
+    "url": "https://orbi.uliege.be/bitstream/2268/349304/1/pisa_2025_-_cahier_sciences_education_49.pdf",
+    "acces": "libre",
+    "discipline": "Sciences de l'éducation",
+    "dossiers": [
+      "ecole"
+    ],
+    "note": "Le rapport national francophone de PISA 2025. Il relève des résultats faibles, mais davantage d'équité qu'avant et une baisse en lecture moins marquée que dans les systèmes comparables."
+  },
+  {
+    "id": "royen2026",
+    "type": "article",
+    "auteurs": [
+      "Royen, F.",
+      "Vervoort, J. N."
+    ],
+    "annee": 2026,
+    "titre": "Une lueur dans la grande nuit : retour sur la condamnation de l'État belge pour crime contre l'humanité dans l'affaire « Métis·ses »",
+    "conteneur": "Revue belge de droit international",
+    "url": "https://orbi.uliege.be/handle/2268/345242",
+    "acces": "restreint",
+    "discipline": "Droit international",
+    "dossiers": [
+      "passe-colonial"
+    ],
+    "note": "Une analyse juridique de l'arrêt du 2 décembre 2024, qui a qualifié de crime contre l'humanité l'enlèvement et la ségrégation des enfants métis par l'État belge."
+  },
+  {
+    "id": "baert2015",
+    "type": "article",
+    "auteurs": [
+      "Baert, S.",
+      "Cockx, B.",
+      "Gheyle, N.",
+      "Vandamme, C."
+    ],
+    "annee": 2015,
+    "titre": "Is There Less Discrimination in Occupations Where Recruitment Is Difficult?",
+    "conteneur": "ILR Review",
+    "volume": "68",
+    "numero": "3",
+    "pages": "467-500",
+    "doi": "10.1177/0019793915570873",
+    "acces": "restreint",
+    "discipline": "Économie du travail",
+    "dossiers": [
+      "emploi-origine"
+    ],
+    "note": "Test par correspondance sur le marché du travail des jeunes en Belgique : à profil identique, des candidats jeunes au nom à consonance turque doivent envoyer environ deux fois plus de candidatures pour être invités à un entretien dans les métiers où le recrutement est facile. La discrimination disparaît dans les métiers en pénurie."
+  },
+  {
+    "id": "diallo2010",
+    "type": "rapport",
+    "auteurs": [
+      "Diallo, H.",
+      "Karakaya, G.",
+      "Meulders, D.",
+      "Plasman, R."
+    ],
+    "annee": 2010,
+    "titre": "Estimation de la fraude fiscale en Belgique",
+    "conteneur": "DULBEA Working Papers",
+    "numero": "10-06",
+    "editeur": "Université libre de Bruxelles",
+    "lieu": "Bruxelles",
+    "url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/65673/1/wp1006.pdf",
+    "acces": "libre",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "fraude-fiscale"
+    ],
+    "note": "Étude commandée par la FGTB. Elle estime la fraude fiscale entre 16 et 20 milliards d'euros par an au milieu des années 2000, à partir des comptes nationaux, et discute longuement les limites de ce type d'estimation."
+  },
+  {
+    "id": "zucman2013",
+    "type": "livre",
+    "auteurs": [
+      "Zucman, G."
+    ],
+    "annee": 2013,
+    "titre": "La Richesse cachée des nations. Enquête sur les paradis fiscaux",
+    "editeur": "Seuil (La République des idées)",
+    "lieu": "Paris",
+    "acces": "restreint",
+    "discipline": "Économie",
+    "dossiers": [
+      "fraude-fiscale"
+    ],
+    "note": "Estime la part de la richesse financière des ménages détenue dans les centres offshore à partir des anomalies des statistiques internationales, et montre qu'elle échappe largement à l'impôt."
+  },
+  {
+    "id": "alstadsaeter2019",
+    "type": "article",
+    "auteurs": [
+      "Alstadsæter, A.",
+      "Johannesen, N.",
+      "Zucman, G."
+    ],
+    "annee": 2019,
+    "titre": "Tax Evasion and Inequality",
+    "conteneur": "American Economic Review",
+    "volume": "109",
+    "numero": "6",
+    "doi": "10.1257/aer.20172043",
+    "acces": "restreint",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "fraude-fiscale"
+    ],
+    "note": "En croisant des fuites de données (HSBC, Panama Papers) avec les registres fiscaux scandinaves, les auteurs montrent que l'évasion est extrêmement concentrée parmi les plus hauts patrimoines, et que les contrôles aléatoires ne la détectent pas."
+  },
+  {
+    "id": "torslov2023",
+    "type": "article",
+    "auteurs": [
+      "Tørsløv, T.",
+      "Wier, L.",
+      "Zucman, G."
+    ],
+    "annee": 2023,
+    "titre": "The Missing Profits of Nations",
+    "conteneur": "Review of Economic Studies",
+    "volume": "90",
+    "numero": "3",
+    "doi": "10.1093/restud/rdac049",
+    "acces": "libre",
+    "discipline": "Économie publique",
+    "dossiers": [
+      "fraude-fiscale",
+      "fiscalite-aides"
+    ],
+    "note": "Estime à partir des comptes nationaux les bénéfices déplacés par les multinationales vers des juridictions à faible imposition. La Belgique figure parmi les pays européens qui en attiraient en 2015."
+  },
+  {
+    "id": "hallin2004",
+    "type": "livre",
+    "auteurs": [
+      "Hallin, D. C.",
+      "Mancini, P."
+    ],
+    "annee": 2004,
+    "titre": "Comparing Media Systems: Three Models of Media and Politics",
+    "editeur": "Cambridge University Press",
+    "lieu": "Cambridge",
+    "doi": "10.1017/CBO9780511790867",
+    "acces": "restreint",
+    "discipline": "Sciences de la communication",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Typologie de référence des systèmes médiatiques occidentaux. La Belgique y relève du modèle démocratique-corporatiste : presse très lue, autorégulation, service public fort, et héritage d'un parallélisme politique lié aux piliers."
+  },
+  {
+    "id": "valcke2024",
+    "type": "rapport",
+    "auteurs": [
+      "Valcke, P.",
+      "Wauters, E."
+    ],
+    "annee": 2024,
+    "titre": "Monitoring Media Pluralism in the Digital Era: Application of the Media Pluralism Monitor in 2023. Country Report: Belgium",
+    "editeur": "Centre for Media Pluralism and Media Freedom, Institut universitaire européen",
+    "lieu": "Florence",
+    "url": "https://hdl.handle.net/1814/76994",
+    "acces": "libre",
+    "discipline": "Droit des médias",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Rapport national du Media Pluralism Monitor, rédigé par des chercheurs de la KU Leuven. Il évalue séparément les marchés francophone et néerlandophone et souligne les contraintes liées à leur petite taille."
+  },
+  {
+    "id": "afilipoaie2025",
+    "type": "rapport",
+    "auteurs": [
+      "Afilipoaie, A.",
+      "Raats, T."
+    ],
+    "annee": 2025,
+    "titre": "Euromedia Ownership Monitor: Belgium. Country Report 2025",
+    "editeur": "Euromedia Ownership Monitor",
+    "lieu": "Bruxelles",
+    "doi": "10.25598/EurOMo/2025/BE",
+    "url": "https://media-ownership.eu/2025-edition/country-reports/belgium/",
+    "acces": "libre",
+    "discipline": "Économie des médias",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Cartographie de la propriété des médias belges par des chercheurs de la VUB : groupes familiaux dominants, transparence limitée et défis pour le pluralisme."
+  },
+  {
+    "id": "vanenis2011",
+    "type": "article",
+    "auteurs": [
+      "Van Enis, Q."
+    ],
+    "annee": 2011,
+    "titre": "Ingérences préventives et presse audiovisuelle : la Belgique condamnée au nom de la « loi ». Observations sous Cour eur. D.H., RTBF c. Belgique, 29 mars 2011",
+    "conteneur": "Revue de jurisprudence de Liège, Mons et Bruxelles",
+    "pages": "1244",
+    "url": "https://pure.unamur.be/ws/files/54327251/7012.pdf",
+    "acces": "libre",
+    "discipline": "Droit",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Commentaire de l'arrêt qui condamne la Belgique pour l'interdiction préalable d'un reportage de la RTBF, faute d'un cadre légal clair et prévisible pour les mesures préventives."
+  },
+  {
+    "id": "circ2022",
+    "type": "rapport",
+    "auteurs": [
+      "CIRC"
+    ],
+    "annee": 2022,
+    "titre": "Contrer l'impunité de fait des délits de presse confiés au jury d'assises (art. 150 Const.) : quelle(s) piste(s) choisir ?",
+    "conteneur": "Les Cahiers du CIRC",
+    "numero": "5",
+    "editeur": "Université Saint-Louis – Bruxelles",
+    "lieu": "Bruxelles",
+    "url": "https://research.dial.uclouvain.be/bitstreams/28830056-a686-47d1-a86f-ffeefcd23273/download",
+    "acces": "libre",
+    "discipline": "Droit constitutionnel",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Ouvrage collectif du Centre interdisciplinaire de recherches constitutionnelles, préfacé par Françoise Tulkens, avec notamment une note de Sébastien Van Drooghenbroeck. Il compare les pistes de révision de l'article 150."
+  },
+  {
+    "id": "voorhoof2025",
+    "type": "article",
+    "auteurs": [
+      "Voorhoof, D."
+    ],
+    "annee": 2025,
+    "titre": "[BE] Bill for the Transposition of the EU Anti-SLAPP Directive",
+    "conteneur": "IRIS – Observatoire européen de l'audiovisuel",
+    "numero": "2025-3:1/10",
+    "url": "https://merlin.obs.coe.int/article/10262",
+    "acces": "libre",
+    "discipline": "Droit des médias",
+    "dossiers": [
+      "liberte-presse"
+    ],
+    "note": "Présente le texte belge de transposition de la directive anti-SLAPP, inspiré d'une loi modèle d'un groupe de travail de juristes et plus protecteur que la directive."
+  }
 ]

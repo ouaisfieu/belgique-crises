@@ -1,7 +1,7 @@
 ---
 titre: "Une justice sous-dotée, une police sous surveillance"
 axe: etat-de-droit
-ordre: 8
+ordre: 9
 chapeau: "Peu de juges, peu de procureurs, des dossiers encore largement sur papier et un arriéré qui ne se résorbe pas. Du côté de la police, les instances internationales dénoncent le profilage ethnique et la faiblesse du contrôle."
 statut: persistance
 registres: [controle, juridique]

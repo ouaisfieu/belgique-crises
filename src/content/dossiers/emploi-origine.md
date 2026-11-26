@@ -1,7 +1,7 @@
 ---
 titre: "Emploi et origine : le plus grand écart d'Europe"
 axe: social
-ordre: 13
+ordre: 15
 chapeau: "La Belgique affiche le taux d'emploi le plus faible de l'Union européenne pour les personnes nées hors d'Europe. L'écart se réduit lentement. Les tests de discrimination montrent qu'à CV égal, l'origine pèse encore sur l'accès à l'emploi."
 statut: persistance
 registres: [controle, politique]

@@ -1,7 +1,7 @@
 ---
 titre: "Narcotrafic et blanchiment : l'État à la traîne"
 axe: securite
-ordre: 9
+ordre: 11
 chapeau: "Anvers reste une porte d'entrée majeure de la cocaïne en Europe, les fusillades se multiplient à Bruxelles et le GAFI a placé la Belgique sous suivi renforcé. Magistrats et policiers dénoncent une réponse intermittente et sous-financée."
 statut: aggravation
 registres: [controle, politique]

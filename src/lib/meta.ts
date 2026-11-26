@@ -23,7 +23,7 @@ export const REGISTRES = {
   politique: { label: 'Critique politique ou sociale', court: 'Politique', desc: 'Griefs portés par des partis, syndicats, patronat ou ONG, parfois contradictoires entre eux.' },
 } as const;
 
-export const MAJ = '26 novembre 2026';
+export const MAJ = '27 novembre 2026';
 
 export function formatDate(iso: string, precision: string = 'jour') {
   const d = new Date(iso + 'T12:00:00Z');

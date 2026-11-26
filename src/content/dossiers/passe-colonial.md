@@ -1,7 +1,7 @@
 ---
 titre: "Le passé colonial, reconnu par les juges plutôt que par le politique"
 axe: environnement-international
-ordre: 18
+ordre: 20
 chapeau: "La Belgique a été définitivement condamnée pour crime contre l'humanité envers des enfants métis du Congo belge. Mais il n'existe toujours aucun cadre politique de réparation, après l'échec de la commission parlementaire."
 statut: en-suspens
 registres: [juridique, politique]

@@ -1,7 +1,7 @@
 ---
 titre: "Exportations et transit d'armes"
 axe: environnement-international
-ordre: 19
+ordre: 21
 chapeau: "Licences wallonnes vers l'Arabie saoudite et les Émirats, transit vers Israël : la politique belge en matière d'armement fait l'objet de recours répétés devant le Conseil d'État et de critiques constantes des ONG."
 statut: persistance
 registres: [juridique, politique]

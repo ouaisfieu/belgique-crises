@@ -1,7 +1,7 @@
 ---
 titre: "PFAS : une pollution connue, tue, puis étalée dans le temps"
 axe: environnement-international
-ordre: 17
+ordre: 19
 chapeau: "Les autorités flamandes savaient depuis 2017 que des sols étaient contaminés. Une plainte collective qualifie aujourd'hui la Belgique de territoire le plus pollué d'Europe aux PFAS, et 3M ferme son site de Zwijndrecht."
 statut: aggravation
 registres: [juridique, controle, politique]

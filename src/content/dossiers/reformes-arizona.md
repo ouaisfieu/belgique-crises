@@ -1,7 +1,7 @@
 ---
 titre: "Les réformes « Arizona » : deux fronts de critiques"
 axe: social
-ordre: 15
+ordre: 17
 chapeau: "Limitation du chômage dans le temps, réforme des pensions, nouvelles taxes sur le capital : les réformes du gouvernement De Wever sont attaquées à gauche, qui dénonce une précarisation, et à droite, qui juge les coupes publiques trop lentes."
 statut: en-suspens
 registres: [politique, controle]

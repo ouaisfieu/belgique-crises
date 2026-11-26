@@ -3,13 +3,13 @@ layout: ../layouts/Essay.astro
 titre: "Un État riche en crise d'exécution"
 kicker: "Analyse transversale"
 nav: analyse
-chapeau: "Pourquoi un pays qui dépense plus que la moyenne européenne peine-t-il à exécuter ses propres lois et décisions de justice ? Quatre grilles de lecture issues de la recherche, confrontées aux dix-neuf dossiers."
+chapeau: "Pourquoi un pays qui dépense plus que la moyenne européenne peine-t-il à exécuter ses propres lois et décisions de justice ? Quatre grilles de lecture issues de la recherche, confrontées aux vingt et un dossiers."
 lecture: "Lecture : 15 minutes. Chaque section s'ouvre par un résumé en clair ; les références entre parenthèses renvoient à la bibliographie scientifique, les chiffres en exposant aux sources numérotées."
 ---
 
 ## La question
 
-Les dix-neuf dossiers de ce site décrivent des problèmes très différents : des prisons surpeuplées, des demandeurs d'asile à la rue, un déficit public persistant, des PFAS dans le sang de riverains, des recommandations anticorruption restées lettre morte. Pris un à un, chacun a ses causes propres. Mis côte à côte, ils présentent pourtant un air de famille.
+Les vingt et un dossiers de ce site décrivent des problèmes très différents : des prisons surpeuplées, des demandeurs d'asile à la rue, un déficit public persistant, des PFAS dans le sang de riverains, des recommandations anticorruption restées lettre morte. Pris un à un, chacun a ses causes propres. Mis côte à côte, ils présentent pourtant un air de famille.
 
 > **En clair.** Dans presque tous les dossiers, le problème n'est pas l'absence de règle ni de constat. La loi existe, le juge a tranché, l'organe de contrôle a recommandé. C'est le passage à l'acte qui échoue.
 

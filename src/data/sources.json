@@ -1,1619 +1,2053 @@
 [
- {
-  "id": 1,
-  "title": "le soutien aux entreprises privées lucratives en belgique",
-  "url": "https://www.econospheres.be/IMG/pdf/c._van_tichelen_-_aides_aux_entreprises.pdf",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 2,
-  "title": "Face à l'urgence budgétaire, les solutions qui s'imposent sont ... - MR",
-  "url": "https://www.mr.be/actu/nos-positions-3/face-a-l-urgence-budgetaire-les-solutions-qui-s-imposent-sont-la-maitrise-des-depenses-publiques-et-l-acceleration-de-la-croissance-1999",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 3,
-  "title": "La surpopulation carcérale : l'état de droit n'est plus | AVOCATS.BE",
-  "url": "https://www.avocats.be/articles/la-surpopulation-carcerale-letat-de-droit-nest-plus",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 4,
-  "title": "La Belgique échappe pour l'instant aux sanctions budgétaires",
-  "url": "https://fr.businessam.be/la-belgique-echappe-pour-linstant-aux-sanctions-budgetaires-europeennes/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 5,
-  "title": "Communication au Conseil de l'Europe sur la crise de l'accueil - Myria",
-  "url": "https://www.myria.be/fr/publications/communication-au-conseil-de-leurope-sur-la-crise-de-laccueil",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 6,
-  "title": "BELGIQUE - Justice",
-  "url": "https://justice.belgium.be/sites/default/files/downloads/5de%20cyclus%20-%20Addendum%20bij%20het%20tweede%20conformiteitsverslag%20-%20november%202025%20-%20Franse%20versie.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 7,
-  "title": "Cahiers de l'EDEM",
-  "url": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-cedie/Publicate%20PDF/2026-05-02.pdf",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 8,
-  "title": "Affaire Climat. La Belgique condamnée pour inaction climatique",
-  "url": "https://www.cncd.be/affaire-climat-belgique-justice",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 9,
-  "title": "Cour d'appel de Bruxelles (francophone), 2 décembre 2024 - Unia",
-  "url": "https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence/cour-dappel-de-bruxelles-francophone-2-d%C3%A9cembre-2024",
-  "origine": "base",
-  "type": "juridiction"
- },
- {
-  "id": 10,
-  "title": "Projections macroéconomiques pour la Belgique - NBB",
-  "url": "https://www.nbb.be/fr/publications-et-recherche/publications/publications-economiques-et-financieres/projections-macroeconomiques-pour-la-belgique",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 11,
-  "title": "Les impôts sur les salaires 2026 (version abrégée) | OCDE - OECD",
-  "url": "https://www.oecd.org/fr/publications/2026/04/taxing-wages-2026_d1f39986.html",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 12,
-  "title": "Are government subsidies and investment grants to enterprises",
-  "url": "https://www.nbb.be/fr/publications-et-recherche/toutes-les-publications/are-government-subsidies-and-investment-grants-enterprises-higher-belgium",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 13,
-  "title": "Les mesures de la Belgique pour lutter contre le blanchiment ... - FATF",
-  "url": "https://www.fatf-gafi.org/fr/publications/Evaluationsmutuelles/mer-belgium-2025.html",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 14,
-  "title": "Exclusion du chômage: quelles conséquences pour la mutuelle?",
-  "url": "https://www.solidaris-wallonie.be/faq/reforme-de-la-reglementation-du-chomage-au-01-01-2026/",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 15,
-  "title": "Belgique - Budget fédéral 2025 : les nouvelles règles fiscales qui",
-  "url": "https://neoviaq.com/budget-federal-2025/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 16,
-  "title": "Visiblement, seuls les investisseurs ont \"les épaules les plus larges\"",
-  "url": "https://trends.levif.be/opinions/budget-federal-et-epaules-les-plus-larges-pourquoi-cest-toujours-les-investisseurs-qui-paient/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 17,
-  "title": "L' accord budgétaire : aucune perspective pour les gens - FGTB",
-  "url": "https://fgtb.be/presse/l-accord-budgetaire-aucune-perspective-pour-les-gens",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 18,
-  "title": "Crise politique bruxelloise de 2024-2026 - Wikipédia",
-  "url": "https://fr.wikipedia.org/wiki/Crise_politique_bruxelloise_de_2024-2026",
-  "origine": "base",
-  "type": "encyclopedie"
- },
- {
-  "id": 19,
-  "title": "Comment expliquer le creusement du déficit budgétaire, fédéral et",
-  "url": "https://www.nbb.be/fr/publications-et-recherche/toutes-les-publications/whats-behind-increase-federal-and-regional-budget-deficits-belgium",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 20,
-  "title": "Belgium's climate action strategy - European Parliament",
-  "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/767175/EPRS_BRI(2024",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 21,
-  "title": "Nouveau rapport du CEPEJ sur l'évaluation des systèmes judiciaires",
-  "url": "https://justice.belgium.be/fr/nouvelles/communiques_de_presse/nouveau_rapport_du_cepej_sur_levaluation_des_systemes_judiciaires",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 22,
-  "title": "Dépenses publiques : un indicateur trompeur",
-  "url": "https://www.cncd.be/depenses-publiques-un-indicateur-trompeur",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 23,
-  "title": "CPI 2025: Belgium stagnates, it's time to act together",
-  "url": "https://transparencybelgium.be/en/cpi-2025-belgium-stagnates-its-time-to-act-together/",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 24,
-  "title": "2 juillet 2025 - OHCHR UPR Submissions",
-  "url": "https://uprdoc.ohchr.org/uprweb/downloadfile.aspx?filename=16311&file=Annexe1",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 25,
-  "title": "Plan national énergie et climat (PNEC)",
-  "url": "https://climat.be/politique-climatique/belge/nationale/plan-national-energie-et-climat",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 26,
-  "title": "Conjoncture 2025-2026 : ce que disent les chiffres belges",
-  "url": "https://patronats-francophones.org/conjoncture-2025-2026-ce-que-disent-les-chiffres-belges-da35c406-4540-4277-8ed1-08e82bc8f6b3",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 27,
-  "title": "Nouvelle évaluation de l'aide publique en faveur de la recherche et",
-  "url": "https://www.plan.be/fr/publications/nouvelle-evaluation-de-laide-publique-en-faveur-de",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 28,
-  "title": "Inégalités de revenu: indice de Gini (i54) - indicators.be -",
-  "url": "https://indicators.be/fr/i/G10_GIN/In%C3%A9galit%C3%A9s_de_revenu%3A_indice_de_Gini_%28i54%29",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 29,
-  "title": "Risque de pauvreté ou d'exclusion sociale | Statbel",
-  "url": "https://statbel.fgov.be/fr/themes/menages/pauvrete-et-conditions-de-vie/risque-de-pauvrete-ou-dexclusion-sociale",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 30,
-  "title": "Bruxelles accouche d'un gouvernement d'austérité : un milliard d",
-  "url": "https://www.ptb.be/actualites/bruxelles-accouche-dun-gouvernement-dausterite-un-milliard-deconomies",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 31,
-  "title": "La suppression du Sénat ne nécessitera-t-elle vraiment que huit",
-  "url": "https://www.crisp.be/fr/catalogue/2836-la-suppression-du-senat-ne-necessiteratelle-vraiment-que-huit-votes.html",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 32,
-  "title": "Supprimer le Sénat, oui, mais pas pour diviser le pays - PTB",
-  "url": "https://www.ptb.be/actualites/supprimer-le-senat-oui-mais-pas-pour-diviser-le-pays",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 33,
-  "title": "Suppression du Sénat : la majorité fédérale accélère, l'opposition",
-  "url": "https://bx1.be/categories/politique/suppression-du-senat-la-majorite-federale-accelere-lopposition-denonce-une-reforme-menee-sans-auditions/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 34,
-  "title": "Réforme du Sénat : supprimer oui, effacer les germanophones non",
-  "url": "https://www.mr.be/actu/actualites-2/reforme-du-senat-supprimer-oui-effacer-les-germanophones-non-1418",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 35,
-  "title": "Suppression du Sénat : vers un monocaméralisme responsable",
-  "url": "https://www.lesengages.be/actualite/suppression-du-senat-les-engages-assument-une-transition-vers-un-monocameralisme-responsable/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 36,
-  "title": "La surpension des élus, enfin plafonnée - Fediplus",
-  "url": "https://www.fediplus.be/fr/nieuws/de-bijkomend-pensioen-van-parlementsleden-eindelijk-geplafonneerd",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 37,
-  "title": "ACCORD DE COALITION FÉDÉRALE 2025-2029 - Belgium.be",
-  "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 38,
-  "title": "Supprimer les privilèges politiques - PTB",
-  "url": "https://www.ptb.be/programme/supprimer-les-privileges-politiques",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 39,
-  "title": "Corruption Perceptions Index 2025",
-  "url": "https://www.transparency.de/fileadmin/Redaktion/Aktuelles/2026/CPI_2025/Tabelle_-_Kopie.pdf",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 40,
-  "title": "L'Indice de Perception de la Corruption (IPC) de la Belgique est",
-  "url": "https://transparencybelgium.be/en/lindice-de-perception-de-la-corruption-ipc-de-la-belgique-est-publie/",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 41,
-  "title": "GRECO | Service public federal Justice - Belgium.be",
-  "url": "https://justice.belgium.be/fr/themes_et_dossiers/securite_et_criminalite/corruption/sur_le_plan_international/greco",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 42,
-  "title": "5e cycle -- exécutif et police fédérale · Belgique × GRECO",
-  "url": "https://ouaisfieu.github.io/belgique-greco/cinquieme-cycle/index.html",
-  "origine": "base",
-  "type": "compagnon"
- },
- {
-  "id": 43,
-  "title": "Procédure concernant les déficits excessifs | Banque nationale de",
-  "url": "https://www.nbb.be/fr/statistiques/methodologie/methodologie-par-theme/finances-publiques/procedure-concernant-les-deficits-excessifs",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 44,
-  "title": "Les aides publiques aux entreprises privées | Alors, 25 ou 54 milliards",
-  "url": "https://matribune.be/les-aides-publiques-aux-entreprises-privees-alors-25-ou-54-milliards/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 45,
-  "title": "Les €25 milliards d'aides aux entreprises - Sarah Schlitz |",
-  "url": "https://sarahschlitz.be/fr/les-e25-milliards-daides-aux-entreprises/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 46,
-  "title": "Pourquoi la Belgique reste championne de la pression fiscale sur le",
-  "url": "https://blog.oeccbb.be/fr/article/pourquoi-la-belgique-reste-championne-de-la-pression-fiscale-sur-le-travail/27000",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 47,
-  "title": "Rapport annuelle 2026 - Comité d'Étude sur le Vieillissement",
-  "url": "https://www.plan.be/sites/default/files/documents/FOR_VERG2026_13333_FR.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 48,
-  "title": "Comprendre la dette publique belge - BNP Paribas Fortis",
-  "url": "https://www.bnpparibasfortis.be/fr/public/article/comprendre-la-dette-publique-belge",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 49,
-  "title": "Finances publiques belges : les recommandations de l'OCDE | FEB",
-  "url": "https://www.vbo-feb.be/fr/nouvelles/finances-publiques-les-recommandations-de-locde/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 50,
-  "title": "Le nouveau cadre budgétaire européen : analyse de la trajectoire",
-  "url": "https://www.unamur.be/fr/media/6969",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 51,
-  "title": "Un flux de 25 milliards par an de subsides publics aux entreprises",
-  "url": "https://fgtb.be/presse/25-milliards-par-de-subsides-publics-aux-entreprises-un",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 52,
-  "title": "Les impôts sur les salaires 2026 (version abrégée) | OCDE - OECD",
-  "url": "https://www.oecd.org/fr/publications/2026/04/taxing-wages-2026_d1f39986/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 53,
-  "title": "La Belgique conserve une pression fiscale importante sur les salaires",
-  "url": "https://www.ucm.be/actualites/locde-le-confirme-la-belgique-toujours-championne-mondiale-de-la-pression-fiscale-sur-les-salaires",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 54,
-  "title": "CAMARA c. Belgique - HUDOC-EXEC",
-  "url": "https://hudoc.exec.coe.int/eng?i=004-64376",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 55,
-  "title": "Prisons belges : la surpopulation hors la loi --- Failles",
-  "url": "https://ouaisfieu.github.io/failles/dossiers/prisons-hors-la-loi.html",
-  "origine": "base",
-  "type": "compagnon"
- },
- {
-  "id": 56,
-  "title": "Conseil Pénitentiaire Avis 4 - Surpopulation carcérale - Justice",
-  "url": "https://justice.belgium.be/sites/default/files/Adviezen%20penitentiaire%20beleidsraad/Conseil%20p%C3%A9nitentiaire%20-%20Avis%204%20-%20version%20finale%20(5",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 57,
-  "title": "Surpopulation carcérale : des moyens renforcés pour accompagner",
-  "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/surpopulation-carcerale-des-moyens-renforces-pour-accompagner-la-hausse-de-la-surveillance-electronique.html",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 58,
-  "title": "Les astreintes liées à la surpopulation carcérale - Claire Hugon",
-  "url": "https://clairehugon.be/2026/02/25/les-astreintes-liees-a-la-surpopulation-carcerale/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 59,
-  "title": "Synthèse · Belgique × GRECO",
-  "url": "https://ouaisfieu.github.io/belgique-greco/",
-  "origine": "base",
-  "type": "compagnon"
- },
- {
-  "id": 60,
-  "title": "Arrêt n° 174/2025 du 11 décembre 2025 - Cour constitutionnelle",
-  "url": "https://fr.const-court.be/174/2025.pdf",
-  "origine": "base",
-  "type": "juridiction"
- },
- {
-  "id": 61,
-  "title": "6. Bruxelles, 2 décembre 2024, R.G. n° 2022/AR/262",
-  "url": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-cedie/Publicate%20PDF/2025-0102-06.pdf",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 62,
-  "title": "Métis case: Court of Cassation confirms Belgium's accountability for",
-  "url": "https://www.amnesty.org.au/metis-case-court-of-cassation-confirms-belgiums-accountability-for-colonial-era-crimes-against-humanity/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 63,
-  "title": "Le Conseil d'État suspend une décision limitant les conditions",
-  "url": "https://emnbelgium.be/fr/nouvelles/le-conseil-detat-suspend-une-decision-limitant-les-conditions-materielles-daccueil-des",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 64,
-  "title": "Communication au Conseil de l'Europe sur la surpopulation carcérale",
-  "url": "https://institutfederaldroitshumains.be/fr/communication-au-conseil-de-leurope-sur-la-surpopulation-carcerale",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 65,
-  "title": "Réponse du Gouvernement de la Belgique au rapport du Comité",
-  "url": "https://rm.coe.int/reponse-du-gouvernement-de-la-belgique-au-rapport-du-comite-europeen-p/48802d9545",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 66,
-  "title": "Question et réponse écrite n° : 1028 - Législature : 56",
-  "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=fr&cfm=qrvaXml.cfm?legislat%3D56&dossierID=56-b049-1446-1028-2025202609763.xml",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 67,
-  "title": "Question et réponse écrite n° : 1061 - Législature : 56",
-  "url": "https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&language=fr&cfm=qrvaXml.cfm?legislat%3D56&dossierID=56-b051-1446-1061-2025202610029.xml",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 68,
-  "title": "MPenbref: En clair: La numérisation de la Justice | Ministère public",
-  "url": "https://www.om-mp.be/fr/article/mpenbref-clair-numerisation-justice",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 69,
-  "title": "Numérisation de la justice : les leçons du cas belge | ORBi",
-  "url": "https://orbi.uliege.be/bitstream/2268/343175/1/Nume%CC%81risation%20de%20la%20justice%20_%20les%20lec%CC%A7ons%20du%20cas%20belge.pdf",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 70,
-  "title": "CERD/C/BEL/CO/20-22 - Myria",
-  "url": "https://www.myria.be/files/CERD_C_BEL_FR.pdf",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 71,
-  "title": "L'évaluation des droits fondamentaux de la Belgique devant les",
-  "url": "https://www.myria.be/fr/international/levaluation-des-droits-fondamentaux-de-la-belgique-devant-les-nations-unies",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 72,
-  "title": "Rapport parallèle l'INDH et - Myria",
-  "url": "https://www.myria.be/files/CERD_-_FR_-_rapport_parall%C3%A8le_Unia_Myria_2021.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 73,
-  "title": "#FixMyPolice. Klachten tegen racisme door politie: zet het... | Unia",
-  "url": "https://www.unia.be/fr/equality-data-hub/fixmypolice-klachten-tegen-racisme-door-politie-zet-het-slachtoffer-centraal",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 74,
-  "title": "'ON NE SAIT JAMAIS, AVEC DES GENS COMME VOUS'",
-  "url": "https://www.amnesty.be/IMG/pdf/amn_rapport_profilage_ethnique__web_ok.pdf",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 75,
-  "title": "Bruxelles: 40 policiers en renfort après des fusillades - RTS",
-  "url": "https://www.rts.ch/info/monde/2026/article/bruxelles-40-policiers-en-renfort-apres-des-fusillades-29339921.html",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 76,
-  "title": "Trafic de cocaïne via le port d'Anvers : chiffres annuels de la Police",
-  "url": "https://www.police.be/5998/fr/actualites/trafic-de-cocaine-via-le-port-danvers-chiffres-annuels-de-la-police-federale-et-de-la-0",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 77,
-  "title": "Notre Mouvement défend un Plan National Narcotrafic : « Il faut",
-  "url": "https://www.lesengages.be/actualite/notre-mouvement-defend-un-plan-national-narcotrafic-il-faut-transformer-lurgence-en-strategie-permanente/",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 78,
-  "title": "\"On n'en fait pas assez dans le port d'Anvers, la cocaïne n'arrive pas",
-  "url": "https://bx1.be/categories/politique/on-nen-fait-pas-assez-dans-le-port-danvers-la-cocaine-narrive-pas-par-parachute-dans-nos-quartiers/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 79,
-  "title": "Cybersécurité : 43,1 millions d'euros mobilisés pour renforcer la",
-  "url": "https://matz.belgium.be/fr/actualites/cybersecurite-431-millions-deuros-mobilises-pour-renforcer-la-securite-des-services",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 80,
-  "title": "Politique publique de cybersécurité | Cour des comptes",
-  "url": "https://www.ccrek.be/fr/publication/politique-publique-de-cybersecurite",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 81,
-  "title": "Que faire des milliards supplémentaires pour la défense ?",
-  "url": "https://blog.forumforthefuture.be/fr/article/que-faire-des-milliards-supplementaires-pour-la-defense/27558",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 82,
-  "title": "La Belgique, avant-dernier membre de l'Otan en termes de budget",
-  "url": "https://trends.levif.be/a-la-une/politique-economique/federal/la-belgique-avant-dernier-membre-de-lotan-en-termes-de-budget-accorde-a-la-defense/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 83,
-  "title": "Dépenses militaires 2025 : la Belgique enregistre la plus forte",
-  "url": "https://www.cnapd.be/brdepenses-militaires-2025-la-belgique-enregistre-la-plus-forte-hausse-au-sein-de-lue-dans-un-monde-toujours-plus-militarise/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 84,
-  "title": "Vision stratégique de défense 2025 - Defensie",
-  "url": "https://www.mil.be/media/lmbb1azb/vision-strategique-2025-integral.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 85,
-  "title": "Dépenses de défense et engagement des 5 % | OTAN Sujet - NATO",
-  "url": "https://www.nato.int/fr/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment",
-  "origine": "base",
-  "type": "international"
- },
- {
-  "id": 86,
-  "title": "Procès pour blanchiment massif à Bruxelles: 23 personnes et sept",
-  "url": "https://bx1.be/categories/news/proces-pour-blanchiment-massif-a-bruxelles-23-personnes-et-sept-societes-poursuivies/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 87,
-  "title": "Plus de 1,9 million de Belges courent un risque de pauvreté ou d",
-  "url": "https://statbel.fgov.be/fr/nouvelles/plus-de-19-million-de-belges-courent-un-risque-de-pauvrete-ou-dexclusion-sociale",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 88,
-  "title": "Crise du logement : définition, causes et solutions - L'Ilot",
-  "url": "https://ilot.be/crise-du-logement/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 89,
-  "title": "Les statistiques 2025 du logement social bruxellois sont disponibles",
-  "url": "https://slrb-bghm.brussels/fr/actualites/les-statistiques-2025-du-logement-social-bruxellois-sont-disponibles",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 90,
-  "title": "ménages sur liste d'attente pour un logement social à Bruxelles",
-  "url": "https://ibsa.brussels/le-saviez-vous/55-572-menages-sur-liste-d-attente-pour-un-logement-social-a-bruxelles",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 91,
-  "title": "Question écrite du 24/09/2025 - Le Parlement de Wallonie",
-  "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=137901",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 92,
-  "title": "PISA 2025: les deux visages de l'école belge en sciences et",
-  "url": "https://trends.levif.be/a-la-une/politique-economique/pisa-2025-les-eleves-belges-resistent-dans-les-matieres-technologiques/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 93,
-  "title": "Notre analyse des données PISA 2022 le prouve : davantage de",
-  "url": "https://www.skolo.org/2024/03/19/notre-analyse-des-donnees-pisa-2022-le-prouve-davantage-de-marche-scolaire-cest-aussi-davantage-de-segregation-et-dinegalite/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 94,
-  "title": "Quand le marché scolaire produit ségrégation et inégalité",
-  "url": "https://inegalites.be/Quand-le-marche-scolaire-produit",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 95,
-  "title": "PISA 2022 : les résultats des élèves de la Fédération Wallonie",
-  "url": "https://www.uliege.be/cms/c_19196136/en/pisa-2022-les-resultats-des-eleves-de-la-federation-wallonie-bruxelles",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 96,
-  "title": "Égalité des chances ou enseignement séparé pour les riches et les",
-  "url": "https://www.mo.be/fr/analyse/egalite-chances-enseignement-separe-riches-pauvres",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 97,
-  "title": "Baromètre de l'inclusion numérique 2026 de la Fondation Roi",
-  "url": "https://osonslenumerique.wallonie.be/actualite/barometre-de-l-inclusion-numerique-2026-de-la-fondation-roi-baudouin-les-inegalites-persistent-malgre-une-societe-toujours-plus-connectee",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 98,
-  "title": "Baromètre de l'inclusion numérique 2026 : l'accès progresse, les",
-  "url": "https://caban.be/barometre-de-linclusion-numerique-2026-lacces-progresse-les-inegalites-se-deplacent/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 99,
-  "title": "Le mauvais état de santé aggrave la fracture numérique | En Marche",
-  "url": "https://www.mc.be/en-marche/sante/sante-publique/le-mauvais-etat-de-sante-aggrave-la-fracture-numerique",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 100,
-  "title": "Fondation Roi Baudouin - Baromètre de l'Inclusion Numérique 2026",
-  "url": "https://ph.belgium.be/fr/actualites-fr/fondation-roi-baudouin-barometre-de-linclusion-numerique-2026-les-personnes-en-situation-de-handicap-restent-vulnerables-a-lexclusion-numerique",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 101,
-  "title": "Rapport annuel 2025 - Unia",
-  "url": "https://www.unia.be/fr/connaissances-recommandations/rapport-annuel-2025",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 102,
-  "title": "Qu'apporte l'accord de gouvernement 2025-2029 ? | Securex",
-  "url": "https://www.securex.be/fr/lex4you/employeur/actualites/qu-apporte-l-accord-de-gouvernement",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 103,
-  "title": "Emploi et chômage - Statbel",
-  "url": "https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 104,
-  "title": "Nouvel accord budgétaire : « Après le vol des pensions, voilà ... - PTB",
-  "url": "https://www.ptb.be/actualites/nouvel-accord-budgetaire-apres-le-vol-des-pensions-voila-le-vol-de-lindex-et-des-accises",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 105,
-  "title": "Réforme de l'assurance chômage - ONEM",
-  "url": "https://www.onem.be/reforme-de-la-reglementation-du-chomage",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 106,
-  "title": "Vieillissement en Belgique à l'horizon 2070 : les dépenses sociales",
-  "url": "https://www.plan.be/fr/publications/vieillissement-en-belgique-lhorizon-2070-les",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 107,
-  "title": "Comité d'étude sur le vieillissement, Rapport annuel 2025",
-  "url": "https://www.plan.be/fr/publications/comite-detude-sur-le-vieillissement-rapport-annuel",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 108,
-  "title": "Réforme des pensions 2025--2029 | Service fédéral des Pensions",
-  "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 109,
-  "title": "Accord de gouvernement Arizona - sninet.be",
-  "url": "https://www.sninet.be/fr/accord-de-gouvernement-arizona",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 110,
-  "title": "Accord du gouvernement fédéral : les mesures prévues par l'Arizona",
-  "url": "https://www.ucm.be/actualites/accord-du-gouvernement-federal-les-mesures-prevues-par-larizona-impactant-les-employeurs",
-  "origine": "base",
-  "type": "acteur"
- },
- {
-  "id": 111,
-  "title": "L'affaire climat en Belgique : la Cour d'appel de Bruxelles innove sur",
-  "url": "https://www.chemins-publics.org/articles/laffaire-climat-en-belgique-la-cour-dappel-de-bruxelles-innove-sur-le-role-du-juge-dans-le-contentieux-climatique",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 112,
-  "title": "Les pouvoirs publics belges responsables au civil pour une (...)",
-  "url": "https://www.justice-en-ligne.be/Les-pouvoirs-publics-belges",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 113,
-  "title": "Exploitation à long terme (LTO) de Doel 4 et Tihange 3 jusqu'en 2035",
-  "url": "https://afcn.fgov.be/fr/dossiers/centrales-nucleaires-en-belgique/exploitation-long-terme-lto-de-doel-4-et-tihange-3-jusquen",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 114,
-  "title": "Human rights complaint filed against Belgium over PFAS - ClientEarth",
-  "url": "https://www.clientearth.org/latest/press-office/human-rights-complaint-filed-against-belgium-over-pfas/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 115,
-  "title": "Groen en Vooruit vragen PFAS-verbod na EU-rapport, 3M sluit ... - Vilt",
-  "url": "https://vilt.be/nl/nieuws/groen-en-vooruit-vragen-pfas-verbod-na-eu-rapport-3m-sluit-site-in-zwijndrecht",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 116,
-  "title": "Deux ans après le scandale des PFAS, où en sommes-nous",
-  "url": "https://www.greenpeace.org/belgium/fr/actualites-blog/53248/deux-ans-apres-le-scandale-des-pfas-ou-en-sommes-nous/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 117,
-  "title": "PFAS : l'impunité des industries sera-t-elle aussi éternelle que la",
-  "url": "https://www.canopea.be/pfas-limpunite-des-industries-sera-t-elle-aussi-eternelle-que-la-pollution-quelles-emettent/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 118,
-  "title": "Cour de cassation : une \"magnifique victoire\", souligne l'avocate des",
-  "url": "https://bx1.be/categories/news/cour-de-cassation-une-magnifique-victoire-souligne-lavocate-des-cinq-femmes-metisses/",
-  "origine": "base",
-  "type": "presse"
- },
- {
-  "id": 119,
-  "title": "Passé colonial belge : un rapport qui dérange",
-  "url": "https://histoirecoloniale.net/passe-colonial-belge-un-rapport-qui-derange/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 120,
-  "title": "COMMISSION SPÉCIALE CHARGÉE D'EXAMINER L'ÉTAT",
-  "url": "https://www.lachambre.be/FLWB/PDF/55/1462/55K1462006.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 121,
-  "title": "Rapport annuel 2025 - SPW Economie - Wallonie",
-  "url": "https://economie.wallonie.be/files/economie/DLA-1/Documents/2025-rapport-annuel-armes.pdf",
-  "origine": "base",
-  "type": "institution"
- },
- {
-  "id": 122,
-  "title": "De l'obligation de suspendre les exportations d'armes vers Israël",
-  "url": "https://www.grip.org/wp-content/uploads/2025/09/NA-2025-09-11-SL-Exportations_armes_Israel_Europe-corr.pdf",
-  "origine": "base",
-  "type": "recherche"
- },
- {
-  "id": 123,
-  "title": "Pour un contrôle des ventes d'armes - Amnesty International Belgique",
-  "url": "https://www.amnesty.be/campagne/pour-controle-ventes-armes/",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 124,
-  "title": "Armes - Justice-en-ligne",
-  "url": "https://www.justice-en-ligne.be/+-Armes-+",
-  "origine": "base",
-  "type": "societe-civile"
- },
- {
-  "id": 125,
-  "title": "Rendez-vous dans dix ans avec 18 000 détenus ? – La Libre (15/06/2026)",
-  "url": "https://www.lalibre.be/belgique/judiciaire/2026/06/15/rendez-vous-dans-dix-ans-avec-18-000-detenus-la-belgique-doit-reduire-durablement-le-nombre-de-personnes-incarcerees-RSN54MPTDBBCPK4LXRSGVBUHEE/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 126,
-  "title": "Surpopulation carcérale (fil d'actualité) – RTBF",
-  "url": "https://www.rtbf.be/mot-cle/surpopulation-carcerale",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 127,
-  "title": "Les prisons belges jugées à risque de traitements inhumains et dégradants (rapport CPT) – DH (08/09/2026)",
-  "url": "https://www.dhnet.be/actu/belgique/2026/09/08/gifles-coups-de-poing-ou-de-pied-donnes-par-le-personnel-penitentiaire-les-prisons-belges-jugees-a-risque-de-traitements-inhumains-et-degradants-M6FFJAG3LZBXHIXXZITFT55JJQ",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 128,
-  "title": "Mesures supplémentaires visant à réduire la surpopulation carcérale – Conseil des ministres (22/05/2026)",
-  "url": "https://news.belgium.be/fr/node/43982/pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 129,
-  "title": "Le gouvernement veut créer 1 300 places supplémentaires en prison – La Libre (02/08/2026)",
-  "url": "https://www.lalibre.be/belgique/judiciaire/2026/08/02/le-gouvernement-veut-creer-1300-places-supplementaires-en-prison-pour-lutter-contre-la-surpopulation-carcerale-GO7G6EWXV5F6LGVUDLNFZGBPVE/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 130,
-  "title": "La Belgique condamnée par la CEDH pour avoir laissé à la rue des demandeurs d'asile – L'Avenir (09/04/2026)",
-  "url": "https://www.lavenir.net/actu/belgique/2026/04/09/la-belgique-condamnee-par-la-cedh-pour-avoir-laisse-a-la-rue-des-demandeurs-dasile-GEIR7ONNDFCADCNOBTB5MY3JJI/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 131,
-  "title": "La Cour constitutionnelle annule la suspension de l'aide financière aux demandeurs d'asile – VRT NWS (22/05/2026)",
-  "url": "https://www.vrt.be/vrtnws/fr/2026/05/22/la-cour-constitutionnelle-annule-la-suspension-de-l-aide-financi/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 132,
-  "title": "Réseau d'accueil pour demandeurs d'asile en Belgique au 01.07.2026 – Fedasil",
-  "url": "https://www.fedasil.be/sites/default/files/content/download/files/reseau%20accueil%20Fedasil%2020260701.pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 133,
-  "title": "Crise de l'accueil : Myria et l'IFDH alertent sur un recul des droits – news.belgium.be (19/09/2025)",
-  "url": "https://news.belgium.be/fr/node/41253/pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 134,
-  "title": "Première étape vers la suppression du Sénat : la commission approuve la révision de l'article 195 – VRT NWS (31/03/2026)",
-  "url": "https://www.vrt.be/vrtnws/fr/2026/03/31/premiere-etape-vers-la-suppression-du-senat-la-commission-appr/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 135,
-  "title": "Le Sénat approuve la première étape de sa disparition après une séance à rebondissements – Paris Match (04/04/2026)",
-  "url": "https://www.parismatch.be/actualites/politique/2026/04/04/le-senat-approuve-la-premiere-etape-de-sa-disparition-apres-une-seance-a-rebondissements-KDJ3QNF7YJFMZB6UIOE3GFWP4Y/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 136,
-  "title": "La Chambre a approuvé la révision de l'article 195 de la Constitution – VRT NWS (03/07/2026)",
-  "url": "https://www.vrt.be/vrtnws/fr/2026/07/03/la-chambre-a-approuve-la-revision-de-l-article-195-de-la-constit/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 137,
-  "title": "Projet de révision de l'article 195 de la Constitution, Doc 56 1480 – Chambre des représentants",
-  "url": "https://www.lachambre.be/FLWB/Pdf/56/1480/56K1480002.pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 138,
-  "title": "Budget fédéral : le gouvernement doit trouver 7,7 milliards d'euros d'ici 2029 (Comité de monitoring) – Paris Match (07/07/2026)",
-  "url": "https://www.parismatch.be/actualites/economie/2026/07/07/budget-federal-le-gouvernement-doit-trouver-77-milliards-deuros-dici-2029-5D2EDFZ6F5C6FIEDXOPBNRECFM/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 139,
-  "title": "Budget fédéral : Bart De Wever confirme les douzièmes provisoires – VRT NWS (05/11/2026)",
-  "url": "https://www.vrt.be/vrtnws/fr/2026/11/05/budget-federal-bart-de-wever-confirme-les-douziemes-provisoire/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 140,
-  "title": "Crise gouvernementale – Bart De Wever reprend les négociations budgétaires – DH/Belga (06/11/2026)",
-  "url": "https://www.dhnet.be/dernieres-depeches/2026/11/06/crise-gouvernementale-bart-de-wever-reprend-les-negociations-budgetaires-IMC5KACHDFF35BZVMPUAEEYYHQ/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 141,
-  "title": "Le Roi accorde une semaine supplémentaire à Bart De Wever pour trouver un accord sur le budget – VRT NWS (16/11/2026)",
-  "url": "https://www.vrt.be/vrtnws/fr/2026/11/16/le-roi-accorde-une-semaine-supplementaire-a-bart-de-wever-pour-t",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 142,
-  "title": "Les négociations budgétaires au point mort, De Wever plaide pour un accord d'ici au 31/12 – Reuters via Boursorama (23/11/2026)",
-  "url": "https://www.boursorama.com/impots/actualites/les-negociations-budgetaires-au-point-mort-de-wever-plaide-pour-un-accord-d-ici-au-31-12-601f459350e025e6163539fad7dce469",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 143,
-  "title": "Bart De Wever revoit à la baisse son objectif budgétaire – Business AM (oct. 2026)",
-  "url": "https://fr.businessam.be/?p=289014",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 144,
-  "title": "Belgique : deux nouvelles évaluations du GRECO – Conseil de l'Europe (06/01/2026)",
-  "url": "https://www.coe.int/fr/web/greco/-/belgium-two-new-assessments-from-anti-corruption-group-greco",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 145,
-  "title": "Belgium warned over corruption in police and politics – The Brussels Times",
-  "url": "https://www.brusselstimes.com/1907489/belgium-urged-to-do-more-to-eradicate-corrupt-officials",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 146,
-  "title": "Une manifestation à Bruxelles le 22 novembre pour la paix et contre la militarisation – BX1",
-  "url": "https://bx1.be/?p=840466",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 147,
-  "title": "Des milliers de personnes manifestent à Bruxelles contre la guerre et pour le bien-être – La Libre (14/06/2026)",
-  "url": "https://www.lalibre.be/belgique/societe/2026/06/14/des-milliers-de-personnes-manifestent-a-bruxelles-contre-la-guerre-et-pour-le-bien-etre-photos-5SEK372WAFHU3BZGE46ZDZ3XIU/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 148,
-  "title": "Une nouvelle manifestation nationale en front commun syndical annoncée le 23 novembre – Paris Match (21/10/2026)",
-  "url": "https://www.parismatch.be/actualites/2026/10/21/une-nouvelle-manifestation-nationale-en-front-commun-syndical-annoncee-ce-vendredi-a-bruxelles-S2G2CNWEUFFS5F4CAPQ6VA7UTY/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 149,
-  "title": "Bruxelles : entre 40 000 et 75 000 personnes dans la rue contre le gouvernement – Euronews (12/05/2026)",
-  "url": "https://fr.euronews.com/my-europe/2026/05/12/manifestation-anti-gouvernementale-en-belgique-au-moins-40-000-participants-a-bruxelles",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 150,
-  "title": "3M gaat site in Zwijndrecht sluiten, impact op meer dan 200 mensen – Made in Antwerpen (nov. 2026)",
-  "url": "https://www.made-in.be/antwerpen/3m-gaat-site-in-zwijndrecht-sluiten-impact-op-meer-dan-200-mensen/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 151,
-  "title": "« Un échec cuisant » : le roi Philippe va-t-il accepter la démission de Bart De Wever ? – Paris Match (06/11/2026)",
-  "url": "https://www.parismatch.be/actualites/politique/2026/11/06/un-echec-cuisant-le-roi-philippe-va-t-il-accepter-la-demission-de-bart-de-wever-M2ZWB6NGMJHRHKBXDPZCMIM4LU/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 152,
-  "title": "Le gouvernement fédéral a conclu un accord sur le budget 2026 – Paris Match (24/11/2025)",
-  "url": "https://www.parismatch.be/actualites/politique/2025/11/24/le-gouvernement-federal-a-conclu-un-accord-sur-le-budget-VKN3HPD7TFE5XNB2P7AFSFFC4E/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 153,
-  "title": "Surpopulation carcérale – nouveau record de plus de 13 100 détenus – DH/Belga (24/06/2025)",
-  "url": "https://www.dhnet.be/dernieres-depeches/2025/06/24/surpopulation-carcerale-nouveau-record-de-plus-de-13100-detenus-dont-320-dorment-sur-un-matelas-a-terre-PJICCHNZNNCIRJL5AIUSHI77GM/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 154,
-  "title": "Plan d'action de la Belgique – affaire Vasilescu c. Belgique (27/03/2026) – Comité des ministres du Conseil de l'Europe",
-  "url": "https://rm.coe.int/09125948802b1f76",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 155,
-  "title": "Addendum au deuxième rapport de conformité (5e cycle) – GRECO, nov. 2025",
-  "url": "https://rm.coe.int/grecorc5-2025-22-final-fra-add-au-2e-rapport-de-conformite-belgique-pu/488029e010",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 156,
-  "title": "Criteria and restrictions to access reception conditions – Belgium – AIDA / Asylum in Europe (2026)",
-  "url": "https://asylumineurope.org/reports/country/belgium/reception-conditions/access-and-forms-reception-conditions/criteria-and-restrictions-access-reception-conditions/",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 157,
-  "title": "Rapport annuel 2025 – Fedasil",
-  "url": "https://fedasil.be/en/node",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 158,
-  "title": "Rapport d'un consortium d'organisations humanitaires sur la politique d'accueil – BX1",
-  "url": "https://bx1.be/?p=810084",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 159,
-  "title": "Modification à la loi sur l'accueil des demandeurs d'asile – Conseil des ministres (18/07/2026)",
-  "url": "https://news.belgium.be/fr/node/44400/pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 160,
-  "title": "Bart De Wever réagit à l'accord budgétaire – RTBF (24/11/2025)",
-  "url": "https://www.rtbf.be/article/bart-de-wever-reagit-a-l-accord-budgetaire-je-n-ai-meme-pas-pense-aux-trois-jours-de-greve-11636632",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 161,
-  "title": "À Bruxelles ce 14 juin, ils étaient des milliers à dire non à la militarisation – Pressenza (06/2026)",
-  "url": "https://www.pressenza.com/fr/2026/06/a-bruxelles-ce-14-juin-ils-etaient-des-milliers-a-dire-non-a-la-militarisation-et-oui-a-la-paix/",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 162,
-  "title": "Flanders reaches agreement with 3M over pollution clean-up – The Brussels Times (2022)",
-  "url": "https://www.brusselstimes.com/belgium/250529/flanders-reaches-agreement-with-3m-over-pollution-clean-up/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 163,
-  "title": "Belgium rejects 3M appeal and tightens regulations on hazardous chemicals – The Brussels Times",
-  "url": "https://www.brusselstimes.com/belgium/209902/belgium-rejects-3m-appeal-further-tightens-standards-regarding-hazardous-pfas",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 164,
-  "title": "Recommandation du Conseil approuvant le plan budgétaire et structurel à moyen terme de la Belgique – Conseil de l'UE (2025)",
-  "url": "https://data.consilium.europa.eu/doc/document/ST-10166-2025-INIT/fr/pdf",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 165,
-  "title": "Rizzo, L., La non-exécution des décisions judiciaires : crise de l'État de droit ? Analyse à partir du contentieux des étrangers – mémoire, ULiège (2026)",
-  "url": "https://matheo.uliege.be/bitstream/2268.2/26440/1/TFE_RIZZO_Lucas.pdf",
-  "origine": "complement",
-  "type": "recherche"
- },
- {
-  "id": 166,
-  "title": "Fedasil devrait recevoir l'aide de la Défense pour faire face à la crise de l'accueil – BX1 (2022)",
-  "url": "https://bx1.be/?p=599035",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 167,
-  "title": "10 208 détenus dans les prisons belges, un record (entretien avec E. Maes, INCC) – RTBF",
-  "url": "https://www.rtbf.be/article/10-208-detenus-dans-les-prisons-belges-un-record-5244523",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 168,
-  "title": "« Alors que la criminalité diminue, le recours à la prison ne cesse d'augmenter » (rapport du CCSP) – La Libre (19/09/2023)",
-  "url": "https://www.lalibre.be/belgique/judiciaire/2023/09/19/alors-que-la-criminalite-diminue-le-recours-a-la-prison-ne-cesse-daugmenter-DOC4JAWTVBGFTM74A3TKVRDLWE/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 169,
-  "title": "The frontline of Belgium's fight against drug smugglers (entretien avec L. Paoli, KU Leuven)",
-  "url": "https://hirunews.lk/english/463661/the-frontline-of-belgiums-fight-against-drug-smugglers",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 170,
-  "title": "Study confirms Antwerp and Rotterdam hotspots in vicious cycle of European drugs and firearms violence – Flemish Peace Institute (2023)",
-  "url": "https://vlaamsvredesinstituut.eu/en/pressrelease/study-confirms-antwerp-and-rotterdam-hotspots-in-vicious-cycle-of-european-drugs-and-firearms-violence",
-  "origine": "complement",
-  "type": "recherche"
- },
- {
-  "id": 171,
-  "title": "La cour d'appel de Bruxelles enjoint l'État belge à réduire ses émissions de 55 % en 2030 – VRT NWS (30/11/2023)",
-  "url": "https://www.vrt.be/vrtnws/fr/2023/11/30/la-cour-d_appel-de-bruxelles-enjoint-letat-belge-a-reduire-ses-e/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 172,
-  "title": "Les enfants de Save (fonds d'entretiens de S. Heynssens) – CegeSoma",
-  "url": "https://www.cegesoma.be/en/node/675",
-  "origine": "complement",
-  "type": "recherche"
- },
- {
-  "id": 173,
-  "title": "Study finds half of residents living near 3M site have high levels of PFAS in blood – Belga News Agency (2025)",
-  "url": "https://www.belganewsagency.eu/study-finds-half-of-residents-living-near-3m-site-have-high-levels-of-pfas-in-blood",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 174,
-  "title": "La Belgique affichait l'année dernière le plus gros déficit budgétaire de la zone euro (Eurostat) – DH (22/04/2026)",
-  "url": "https://www.dhnet.be/actu/economie/2026/04/22/la-belgique-affichait-lannee-derniere-le-plus-gros-deficit-budgetaire-de-la-zone-euro-ZARSIRABUZE5RCIB5BGT2FX4ME/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 175,
-  "title": "Poids de la dette publique dans l'Union européenne, 2010-2025 (données Eurostat) – INSEE",
-  "url": "https://www.insee.fr/fr/statistiques/2830286",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 176,
-  "title": "Situation des pays de l'UE au regard des critères de convergence, 2025 (données Eurostat/BCE) – INSEE",
-  "url": "https://www.insee.fr/fr/statistiques/2381400",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 177,
-  "title": "Corruption Perceptions Index 2025 – tableau de classement – Transparency International",
-  "url": "https://transparency.am/assets/documents/1770275534-28485-172.pdf",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 178,
-  "title": "High prison overcrowding and growing proportion of elderly people and women in European prisons (SPACE I 2025) – Agence Europe",
-  "url": "https://agenceurope.eu/en/bulletin/article/13870/26/high-prison-overcrowding-and-growing-proportion-of-elderly-people-and-women-in-european-prisons",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 179,
-  "title": "Serious overcrowding and increasing proportions of older and women detainees in European prisons (SPACE I 2025) – Conseil de l'Europe",
-  "url": "https://www.coe.int/web/portal/-/serious-overcrowding-and-increasing-proportions-of-older-and-women-detainees-in-european-prisons",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 180,
-  "title": "Systèmes judiciaires européens : le rapport 2024 du Conseil de l'Europe (CEPEJ) – Vie publique",
-  "url": "https://www.vie-publique.fr/en-bref/295836-systemes-judiciaires-europeens-le-rapport-2024-du-conseil-de-leurope",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 181,
-  "title": "Efficacité de la justice au Luxembourg (données CEPEJ 2024) – Paperjam",
-  "url": "https://paperjam.lu/article/efficacite-justice-luxembourg-",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 182,
-  "title": "Taxing Wages 2026 – résumé et principaux résultats – OCDE",
-  "url": "https://www.oecd.org/en/publications/2026/04/taxing-wages-2026_d1f39986.html",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 183,
-  "title": "Pays-Bas : record du délai de formation d'un gouvernement après 226 jours – RTBF (2021)",
-  "url": "https://www.rtbf.be/article/pays-bas-record-du-delai-de-formation-d-un-gouvernement-apres-226-jours-de-negociations-10869598",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 184,
-  "title": "Här tog det 541 dagar att bilda regering (comparaison des formations) – SVT",
-  "url": "https://www.svt.se/nyheter/utrikes/har-tog-det-541-dagar-att-bilda-regering",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 185,
-  "title": "New year, no new Belgian government: how did we get here – The Brussels Times",
-  "url": "https://brusselstimes.com/1370622/new-year-no-new-belgian-government-how-did-we-get-here",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 186,
-  "title": "Moody's dégrade la note financière de la Belgique (Aa3 → A1) – L'Avenir (17/04/2026)",
-  "url": "https://www.lavenir.net/actu/belgique/2026/04/17/lagence-de-notation-financiere-moodys-degrade-la-note-financiere-de-la-belgique-des-efforts-supplementaires-sont-necessaires-OKYCHG4D6ZDPVKZUYPVG2L6L7A/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 187,
-  "title": "Standard & Poor's dégrade à son tour la note de la dette belge (AA → AA-) – La Libre (24/04/2026)",
-  "url": "https://www.lalibre.be/economie/conjoncture/2026/04/24/une-nouvelle-piqure-de-rappel-pour-le-gouvernement-de-wever-lagence-americaine-standard-poors-degrade-a-son-tour-la-note-de-la-dette-belge-35XH4UPDVFG6VOJRYFDZYERPYM/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 188,
-  "title": "Moody's downgrades Belgium's financial rating – The Brussels Times (2026)",
-  "url": "https://www.brusselstimes.com/2084505/moodys-downgrades-belgiums-financial-rating",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 189,
-  "title": "Moody's dégrade la note de la Wallonie et des Communautés française et flamande – L'Avenir (22/04/2026)",
-  "url": "https://www.lavenir.net/actu/belgique/politique/2026/04/22/apres-celle-de-la-belgique-lagence-de-notation-financiere-moodys-degrade-la-note-de-la-wallonie-et-des-communautes-francaise-et-flamande-R5EDQCDHFNH6TOOBX2TJR5RTNI/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 190,
-  "title": "Notation financière de la Région de Bruxelles-Capitale – be.brussels",
-  "url": "https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 191,
-  "title": "S&P abaisse la note de Bruxelles de A+ à A – BX1 (2025)",
-  "url": "https://bx1.be/?p=760318",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 192,
-  "title": "La menace d'un défaut de paiement plane sur Bruxelles : « Il y a un risque de shutdown » – DH (10/11/2025)",
-  "url": "https://www.dhnet.be/regions/bruxelles/2025/11/10/la-menace-dun-defaut-de-paiement-plane-sur-bruxelles-il-y-a-un-risque-de-shutdown-QDGHZXB5KJDYTCI7MY6X6WQGWY/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 193,
-  "title": "Invalidité de longue durée : plus de 576 000 Belges indemnisés en 2025 (statistiques INAMI) – Le Spécialiste",
-  "url": "https://www.lespecialiste.be/fr/actualites/invalidite-de-longue-duree-plus-de-576-000-belges-indemnises-en-2025-les-troubles-mentaux-restent-la-premiere-cause.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 194,
-  "title": "Il y a 105 000 malades de longue durée de plus qu'il y a cinq ans – Paris Match (08/05/2026)",
-  "url": "https://www.parismatch.be/actualites/sante/2026/05/08/age-de-la-pension-en-belgique-il-y-a-105-000-maladies-longue-duree-de-plus-quil-y-a-cinq-ans-un-record-IE5UY4ESTFAFDL424JZSKCPJQI/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 195,
-  "title": "Pas de chiffres centralisés sur les fonctionnaires malades de longue durée – Le Spécialiste (2026)",
-  "url": "https://www.lespecialiste.be/fr/actualites/overheid-houdt-geen-cijfers-bij-over-langdurig-zieke-ambtenaren.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 196,
-  "title": "Incapacité de travail : près de 100 000 malades de longue durée exercent déjà une activité (étude Solidaris) – Le Spécialiste",
-  "url": "https://www.lespecialiste.be/fr/actualites/incapacite-de-travail-pres-de-100-000-malades-de-longue-duree-exercent-deja-une-activite.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 197,
-  "title": "Bouchez s'en prend aux mutualités (contrôle thématique INAMI, données du Conseil supérieur de l'emploi) – Le Spécialiste",
-  "url": "https://www.lespecialiste.be/fr/actualites/bouchez-s-rsquo-en-prend-aux-mutualites-laquo-quand-cette-mascarade-prendra-t-elle-fin-raquo.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 198,
-  "title": "Vandenbroucke et Jeholet espèrent remettre au travail jusqu'à 12 000 malades de longue durée par an en Wallonie – DH (11/06/2026)",
-  "url": "https://www.dhnet.be/actu/belgique/2026/06/11/vandenbroucke-et-jeholet-esperent-remettre-au-travail-jusqua-12-000-malades-de-longue-duree-chaque-annee-en-wallonie-45QW44B42VHJPDHGAEHAXORDSY/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 199,
-  "title": "Incapacités de travail en 2025 : invalidités pour dépression ou burnout – INAMI",
-  "url": "https://www.inami.fgov.be/fr/statistiques/statistiques-indemnites/statistiques-sur-les-incapacites-de-travail-decoulant-d-un-burnout-ou-d-une-depression/incapacites-de-travail-en-2025-combien-d-invalidites-en-raison-d-une-depression-ou-d-un-burnout-quel-cout-pour-l-assurance-indemnites",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 200,
-  "title": "La Belgique affiche le taux d'emploi le plus bas de l'UE pour les migrants non européens (Fondation Rockwool) – Business AM",
-  "url": "https://fr.businessam.be/?p=267437",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 201,
-  "title": "La Belgique affiche le taux d'emploi des ressortissants hors UE le plus bas de l'Union européenne – Business AM",
-  "url": "https://fr.businessam.be/?p=294993",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 202,
-  "title": "En route vers les objectifs de l'UE pour 2030 ? Le marché du travail belge en 230 indicateurs – SPF Emploi",
-  "url": "https://emploi.belgique.be/fr/actualites/en-route-vers-les-objectifs-de-lue-pour-2030-le-marche-du-travail-belge-en-230",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 203,
-  "title": "La position des femmes d'origine externe à l'UE sur le marché du travail belge – IEFH (2025)",
-  "url": "https://igvm-iefh.belgium.be/sites/default/files/media/documents/IEFH_La%20position%20des%20femmes%20d%E2%80%99origine%20externe%20%C3%A0%20l%E2%80%99UE%20sur%20le%20march%C3%A9%20du%20travail%20belge_2025_FR.pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 204,
-  "title": "Communiqué IEFH : taux d'emploi des femmes d'origine externe à l'UE – news.belgium.be (04/11/2025)",
-  "url": "https://news.belgium.be/fr/node/41663/pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 205,
-  "title": "ZOOM Immigration et emploi – Fondation Roi Baudouin",
-  "url": "https://media.kbs-frb.be/fr/media/11396/ZOOM%20Immigration%20et%20emploi",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 206,
-  "title": "Rapport par pays 2026 – Belgique (Semestre européen) – Conseil de l'UE / Commission",
-  "url": "https://data.consilium.europa.eu/doc/document/ST-10116-2026-ADD-1/fr/pdf",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 207,
-  "title": "Belgium lags way behind on non-EU immigrant employment – The Brussels Times",
-  "url": "https://www.brusselstimes.com/2244085/belgium-lags-way-behind-on-non-eu-immigrant-employment",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 208,
-  "title": "Politique de non-accueil – état des lieux janvier-juin 2025 – Caritas International",
-  "url": "https://www.caritasinternational.be/wp-content/uploads/2025/09/Dashboard_2025Janv-Juin_FR.pdf",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 209,
-  "title": "Crise de l'accueil : Anneleen Van Bossuyt défie la justice, Frédéric Van Leeuw alerte sur l'État de droit – BX1",
-  "url": "https://bx1.be/categories/news/crise-de-laccueil-en-belgique-aneleen-van-bossuyt-defie-la-justice-frederic-van-leeuw-alerte-sur-letat-de-droit/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 210,
-  "title": "Commission Assessment of the Final Updated National Energy and Climate Plan of Belgium – Commission européenne (26/01/2026)",
-  "url": "https://commission.europa.eu/publications/commission-assessment-final-updated-national-energy-and-climate-plan-belgium_en",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 211,
-  "title": "Belgium's updated climate plan still weak on renewables, efficiency, EU says – Carbon Pulse (27/01/2026)",
-  "url": "https://carbon-pulse.com/477648/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 212,
-  "title": "Plan énergie-climat : Bruxelles salue les progrès belges mais réclame plus d'ambition sur les renouvelables – Team France Export",
-  "url": "https://www.teamfrance-export.fr/infos-sectorielles/40279/40279-plan-energie-climat-bruxelles-salue-les-progres-belges-mais-reclame-plus-dambition-sur-les-renouvelables",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 213,
-  "title": "No. 266/2026 ClientEarth v. Belgium – Comité européen des droits sociaux",
-  "url": "https://www.coe.int/web/european-social-charter/-/no.-266/2026-clientearth-v.-belgium",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 214,
-  "title": "Human rights complaint filed against Belgium over PFAS – ClientEarth (communiqué)",
-  "url": "https://www.clientearth.org/latest/press-office/press-releases/human-rights-complaint-filed-against-belgium-over-pfas/",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 215,
-  "title": "Résultats de la plénière du GAFI, 22-24 octobre 2025",
-  "url": "https://www.fatf-gafi.org/fr/publications/Gafiengeneral/outcomes-FATF-plenary-october-2025.html",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 216,
-  "title": "Plan d'action national dans le cadre du suivi renforcé du GAFI – Conseil des ministres",
-  "url": "https://news.belgium.be/fr/node/44586/pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 217,
-  "title": "Affaire des cinq femmes métisses : la Cour de cassation confirme la condamnation de l'État belge – Amnesty International (EUR 14/1040/2026, 22/05/2026)",
-  "url": "https://www.amnesty.org/fr/documents/eur14/1040/2026/fr/",
-  "origine": "complement",
-  "type": "societe-civile"
- },
- {
-  "id": 218,
-  "title": "PISA 2025 : national report for Scotland (scores en lecture par pays) – Gouvernement écossais",
-  "url": "https://www.gov.scot/publications/pisa-2025-national-report-scotland/pages/7/",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 219,
-  "title": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles (synthèse) – aSPe, ULiège (08/09/2026)",
-  "url": "https://orbi.uliege.be/bitstream/2268/349304/2/pisa2025_synthese_et_slides_08092026.pdf",
-  "origine": "complement",
-  "type": "recherche"
- },
- {
-  "id": 220,
-  "title": "La chute se poursuit en maths et en lecture, révèle la nouvelle étude Pisa – DH (08/09/2026)",
-  "url": "https://www.dhnet.be/actu/belgique/2026/09/08/la-degringolade-se-poursuit-en-maths-et-en-lecture-revele-la-nouvelle-etude-pisa-je-veux-casser-la-spirale-negative-des-resultats-E5W42NST4VGKFJI6BU256P4DSI",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 221,
-  "title": "Résultats du PISA 2025 (volume I, version abrégée) – OCDE",
-  "url": "https://www.oecd.org/fr/publications/resultats-du-pisa-2025-volume-i-version-abregee_72cbf7bd-fr",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 222,
-  "title": "Euro area government deficit at 2.9% and EU at 3.1% of GDP (2025, première notification) – Eurostat (22/04/2026)",
-  "url": "https://www.ksh.hu/en/first-releases/krm/eurostat_press_release_2026_04_22.pdf",
-  "origine": "complement",
-  "type": "international"
- },
- {
-  "id": 223,
-  "title": "Belgique : Fitch dégrade la note à A+ – Hespress/AFP (15/06/2025)",
-  "url": "https://fr.hespress.com/428817-belgique-lagence-de-notation-fitch-degrade-la-note-a-a.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 224,
-  "title": "S&P maintient la note de la Région bruxelloise à A et salue des progrès – BX1 (mars 2026)",
-  "url": "https://bx1.be/?p=833182",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 225,
-  "title": "Les finances de la Région bruxelloise ont du plomb dans l'aile : sa note se dégrade (AA- → A+) – BX1 (2024)",
-  "url": "https://bx1.be/categories/news/les-finances-de-la-region-bruxelloise-ont-du-plomb-dans-laile-sa-note-se-degrade/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 226,
-  "title": "Monitoring des sorties du chômage après la réforme – chiffres clés (mars 2026) – ONEM",
-  "url": "https://www.onem.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/91c0ceb859f0b0a98bc971b7d1b5050d0bf6c6ed/monitoringfr202603-kerncijfers.pdf",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 227,
-  "title": "L'ONEM publie le troisième monitoring des sorties du chômage après la réforme – ONEM (2026)",
-  "url": "https://www.onem.be/index.php/page/lonem-publie-le-troisieme-monitoring-des-sorties-du-chomage-apres-la-reforme",
-  "origine": "complement",
-  "type": "institution"
- },
- {
-  "id": 228,
-  "title": "Depuis la réforme, davantage de chômeurs basculent vers l'assurance maladie (données INAMI) – La Libre (25/07/2026)",
-  "url": "https://www.lalibre.be/economie/emploi/2026/07/25/depuis-la-reforme-davantage-de-chomeurs-basculent-vers-lassurance-maladie-DYRGWAXRU5GOLM3QVGCZYGHXNM/",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 229,
-  "title": "Previous unemployment benefits recipients are switching to sickness insurance en masse – The Brussels Times (2026)",
-  "url": "https://www.brusselstimes.com/2245138/previous-unemployment-benefits-recipients-are-switching-to-sickness-insurance-en-masse",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 230,
-  "title": "Nombre record de maladies de longue durée, dû au relèvement de l'âge de la pension – Le Spécialiste (2026)",
-  "url": "https://www.lespecialiste.be/fr/actualites/nombre-record-de-maladies-de-longue-duree-du-au-relevement-de-l-age-de-la-pension.html",
-  "origine": "complement",
-  "type": "presse"
- },
- {
-  "id": 231,
-  "title": "Bulletin de connaissances n° 3 : prédiction de l'entrée en invalidité – INAMI (15/01/2026)",
-  "url": "https://www.inami.fgov.be/SiteCollectionDocuments/20260115_KC_bulletin%233_prediction_WI_VF.pdf",
-  "origine": "complement",
-  "type": "institution"
- }
+  {
+    "id": 1,
+    "title": "le soutien aux entreprises privées lucratives en belgique",
+    "url": "https://www.econospheres.be/IMG/pdf/c._van_tichelen_-_aides_aux_entreprises.pdf",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 2,
+    "title": "Face à l'urgence budgétaire, les solutions qui s'imposent sont ... - MR",
+    "url": "https://www.mr.be/actu/nos-positions-3/face-a-l-urgence-budgetaire-les-solutions-qui-s-imposent-sont-la-maitrise-des-depenses-publiques-et-l-acceleration-de-la-croissance-1999",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 3,
+    "title": "La surpopulation carcérale : l'état de droit n'est plus | AVOCATS.BE",
+    "url": "https://www.avocats.be/articles/la-surpopulation-carcerale-letat-de-droit-nest-plus",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 4,
+    "title": "La Belgique échappe pour l'instant aux sanctions budgétaires",
+    "url": "https://fr.businessam.be/la-belgique-echappe-pour-linstant-aux-sanctions-budgetaires-europeennes/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 5,
+    "title": "Communication au Conseil de l'Europe sur la crise de l'accueil - Myria",
+    "url": "https://www.myria.be/fr/publications/communication-au-conseil-de-leurope-sur-la-crise-de-laccueil",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 6,
+    "title": "BELGIQUE - Justice",
+    "url": "https://justice.belgium.be/sites/default/files/downloads/5de%20cyclus%20-%20Addendum%20bij%20het%20tweede%20conformiteitsverslag%20-%20november%202025%20-%20Franse%20versie.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 7,
+    "title": "Cahiers de l'EDEM",
+    "url": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-cedie/Publicate%20PDF/2026-05-02.pdf",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 8,
+    "title": "Affaire Climat. La Belgique condamnée pour inaction climatique",
+    "url": "https://www.cncd.be/affaire-climat-belgique-justice",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 9,
+    "title": "Cour d'appel de Bruxelles (francophone), 2 décembre 2024 - Unia",
+    "url": "https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence/cour-dappel-de-bruxelles-francophone-2-d%C3%A9cembre-2024",
+    "origine": "base",
+    "type": "juridiction"
+  },
+  {
+    "id": 10,
+    "title": "Projections macroéconomiques pour la Belgique - NBB",
+    "url": "https://www.nbb.be/fr/publications-et-recherche/publications/publications-economiques-et-financieres/projections-macroeconomiques-pour-la-belgique",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 11,
+    "title": "Les impôts sur les salaires 2026 (version abrégée) | OCDE - OECD",
+    "url": "https://www.oecd.org/fr/publications/2026/04/taxing-wages-2026_d1f39986.html",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 12,
+    "title": "Are government subsidies and investment grants to enterprises",
+    "url": "https://www.nbb.be/fr/publications-et-recherche/toutes-les-publications/are-government-subsidies-and-investment-grants-enterprises-higher-belgium",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 13,
+    "title": "Les mesures de la Belgique pour lutter contre le blanchiment ... - FATF",
+    "url": "https://www.fatf-gafi.org/fr/publications/Evaluationsmutuelles/mer-belgium-2025.html",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 14,
+    "title": "Exclusion du chômage: quelles conséquences pour la mutuelle?",
+    "url": "https://www.solidaris-wallonie.be/faq/reforme-de-la-reglementation-du-chomage-au-01-01-2026/",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 15,
+    "title": "Belgique - Budget fédéral 2025 : les nouvelles règles fiscales qui",
+    "url": "https://neoviaq.com/budget-federal-2025/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 16,
+    "title": "Visiblement, seuls les investisseurs ont \"les épaules les plus larges\"",
+    "url": "https://trends.levif.be/opinions/budget-federal-et-epaules-les-plus-larges-pourquoi-cest-toujours-les-investisseurs-qui-paient/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 17,
+    "title": "L' accord budgétaire : aucune perspective pour les gens - FGTB",
+    "url": "https://fgtb.be/presse/l-accord-budgetaire-aucune-perspective-pour-les-gens",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 18,
+    "title": "Crise politique bruxelloise de 2024-2026 - Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_politique_bruxelloise_de_2024-2026",
+    "origine": "base",
+    "type": "encyclopedie"
+  },
+  {
+    "id": 19,
+    "title": "Comment expliquer le creusement du déficit budgétaire, fédéral et",
+    "url": "https://www.nbb.be/fr/publications-et-recherche/toutes-les-publications/whats-behind-increase-federal-and-regional-budget-deficits-belgium",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 20,
+    "title": "Belgium's climate action strategy - European Parliament",
+    "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2024/767175/EPRS_BRI(2024",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 21,
+    "title": "Nouveau rapport du CEPEJ sur l'évaluation des systèmes judiciaires",
+    "url": "https://justice.belgium.be/fr/nouvelles/communiques_de_presse/nouveau_rapport_du_cepej_sur_levaluation_des_systemes_judiciaires",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 22,
+    "title": "Dépenses publiques : un indicateur trompeur",
+    "url": "https://www.cncd.be/depenses-publiques-un-indicateur-trompeur",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 23,
+    "title": "CPI 2025: Belgium stagnates, it's time to act together",
+    "url": "https://transparencybelgium.be/en/cpi-2025-belgium-stagnates-its-time-to-act-together/",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 24,
+    "title": "2 juillet 2025 - OHCHR UPR Submissions",
+    "url": "https://uprdoc.ohchr.org/uprweb/downloadfile.aspx?filename=16311&file=Annexe1",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 25,
+    "title": "Plan national énergie et climat (PNEC)",
+    "url": "https://climat.be/politique-climatique/belge/nationale/plan-national-energie-et-climat",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 26,
+    "title": "Conjoncture 2025-2026 : ce que disent les chiffres belges",
+    "url": "https://patronats-francophones.org/conjoncture-2025-2026-ce-que-disent-les-chiffres-belges-da35c406-4540-4277-8ed1-08e82bc8f6b3",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 27,
+    "title": "Nouvelle évaluation de l'aide publique en faveur de la recherche et",
+    "url": "https://www.plan.be/fr/publications/nouvelle-evaluation-de-laide-publique-en-faveur-de",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 28,
+    "title": "Inégalités de revenu: indice de Gini (i54) - indicators.be -",
+    "url": "https://indicators.be/fr/i/G10_GIN/In%C3%A9galit%C3%A9s_de_revenu%3A_indice_de_Gini_%28i54%29",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 29,
+    "title": "Risque de pauvreté ou d'exclusion sociale | Statbel",
+    "url": "https://statbel.fgov.be/fr/themes/menages/pauvrete-et-conditions-de-vie/risque-de-pauvrete-ou-dexclusion-sociale",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 30,
+    "title": "Bruxelles accouche d'un gouvernement d'austérité : un milliard d",
+    "url": "https://www.ptb.be/actualites/bruxelles-accouche-dun-gouvernement-dausterite-un-milliard-deconomies",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 31,
+    "title": "La suppression du Sénat ne nécessitera-t-elle vraiment que huit",
+    "url": "https://www.crisp.be/fr/catalogue/2836-la-suppression-du-senat-ne-necessiteratelle-vraiment-que-huit-votes.html",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 32,
+    "title": "Supprimer le Sénat, oui, mais pas pour diviser le pays - PTB",
+    "url": "https://www.ptb.be/actualites/supprimer-le-senat-oui-mais-pas-pour-diviser-le-pays",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 33,
+    "title": "Suppression du Sénat : la majorité fédérale accélère, l'opposition",
+    "url": "https://bx1.be/categories/politique/suppression-du-senat-la-majorite-federale-accelere-lopposition-denonce-une-reforme-menee-sans-auditions/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 34,
+    "title": "Réforme du Sénat : supprimer oui, effacer les germanophones non",
+    "url": "https://www.mr.be/actu/actualites-2/reforme-du-senat-supprimer-oui-effacer-les-germanophones-non-1418",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 35,
+    "title": "Suppression du Sénat : vers un monocaméralisme responsable",
+    "url": "https://www.lesengages.be/actualite/suppression-du-senat-les-engages-assument-une-transition-vers-un-monocameralisme-responsable/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 36,
+    "title": "La surpension des élus, enfin plafonnée - Fediplus",
+    "url": "https://www.fediplus.be/fr/nieuws/de-bijkomend-pensioen-van-parlementsleden-eindelijk-geplafonneerd",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 37,
+    "title": "ACCORD DE COALITION FÉDÉRALE 2025-2029 - Belgium.be",
+    "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 38,
+    "title": "Supprimer les privilèges politiques - PTB",
+    "url": "https://www.ptb.be/programme/supprimer-les-privileges-politiques",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 39,
+    "title": "Corruption Perceptions Index 2025",
+    "url": "https://www.transparency.de/fileadmin/Redaktion/Aktuelles/2026/CPI_2025/Tabelle_-_Kopie.pdf",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 40,
+    "title": "L'Indice de Perception de la Corruption (IPC) de la Belgique est",
+    "url": "https://transparencybelgium.be/en/lindice-de-perception-de-la-corruption-ipc-de-la-belgique-est-publie/",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 41,
+    "title": "GRECO | Service public federal Justice - Belgium.be",
+    "url": "https://justice.belgium.be/fr/themes_et_dossiers/securite_et_criminalite/corruption/sur_le_plan_international/greco",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 42,
+    "title": "5e cycle -- exécutif et police fédérale · Belgique × GRECO",
+    "url": "https://ouaisfieu.github.io/belgique-greco/cinquieme-cycle/index.html",
+    "origine": "base",
+    "type": "compagnon"
+  },
+  {
+    "id": 43,
+    "title": "Procédure concernant les déficits excessifs | Banque nationale de",
+    "url": "https://www.nbb.be/fr/statistiques/methodologie/methodologie-par-theme/finances-publiques/procedure-concernant-les-deficits-excessifs",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 44,
+    "title": "Les aides publiques aux entreprises privées | Alors, 25 ou 54 milliards",
+    "url": "https://matribune.be/les-aides-publiques-aux-entreprises-privees-alors-25-ou-54-milliards/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 45,
+    "title": "Les €25 milliards d'aides aux entreprises - Sarah Schlitz |",
+    "url": "https://sarahschlitz.be/fr/les-e25-milliards-daides-aux-entreprises/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 46,
+    "title": "Pourquoi la Belgique reste championne de la pression fiscale sur le",
+    "url": "https://blog.oeccbb.be/fr/article/pourquoi-la-belgique-reste-championne-de-la-pression-fiscale-sur-le-travail/27000",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 47,
+    "title": "Rapport annuelle 2026 - Comité d'Étude sur le Vieillissement",
+    "url": "https://www.plan.be/sites/default/files/documents/FOR_VERG2026_13333_FR.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 48,
+    "title": "Comprendre la dette publique belge - BNP Paribas Fortis",
+    "url": "https://www.bnpparibasfortis.be/fr/public/article/comprendre-la-dette-publique-belge",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 49,
+    "title": "Finances publiques belges : les recommandations de l'OCDE | FEB",
+    "url": "https://www.vbo-feb.be/fr/nouvelles/finances-publiques-les-recommandations-de-locde/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 50,
+    "title": "Le nouveau cadre budgétaire européen : analyse de la trajectoire",
+    "url": "https://www.unamur.be/fr/media/6969",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 51,
+    "title": "Un flux de 25 milliards par an de subsides publics aux entreprises",
+    "url": "https://fgtb.be/presse/25-milliards-par-de-subsides-publics-aux-entreprises-un",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 52,
+    "title": "Les impôts sur les salaires 2026 (version abrégée) | OCDE - OECD",
+    "url": "https://www.oecd.org/fr/publications/2026/04/taxing-wages-2026_d1f39986/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 53,
+    "title": "La Belgique conserve une pression fiscale importante sur les salaires",
+    "url": "https://www.ucm.be/actualites/locde-le-confirme-la-belgique-toujours-championne-mondiale-de-la-pression-fiscale-sur-les-salaires",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 54,
+    "title": "CAMARA c. Belgique - HUDOC-EXEC",
+    "url": "https://hudoc.exec.coe.int/eng?i=004-64376",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 55,
+    "title": "Prisons belges : la surpopulation hors la loi --- Failles",
+    "url": "https://ouaisfieu.github.io/failles/dossiers/prisons-hors-la-loi.html",
+    "origine": "base",
+    "type": "compagnon"
+  },
+  {
+    "id": 56,
+    "title": "Conseil Pénitentiaire Avis 4 - Surpopulation carcérale - Justice",
+    "url": "https://justice.belgium.be/sites/default/files/Adviezen%20penitentiaire%20beleidsraad/Conseil%20p%C3%A9nitentiaire%20-%20Avis%204%20-%20version%20finale%20(5",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 57,
+    "title": "Surpopulation carcérale : des moyens renforcés pour accompagner",
+    "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/surpopulation-carcerale-des-moyens-renforces-pour-accompagner-la-hausse-de-la-surveillance-electronique.html",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 58,
+    "title": "Les astreintes liées à la surpopulation carcérale - Claire Hugon",
+    "url": "https://clairehugon.be/2026/02/25/les-astreintes-liees-a-la-surpopulation-carcerale/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 59,
+    "title": "Synthèse · Belgique × GRECO",
+    "url": "https://ouaisfieu.github.io/belgique-greco/",
+    "origine": "base",
+    "type": "compagnon"
+  },
+  {
+    "id": 60,
+    "title": "Arrêt n° 174/2025 du 11 décembre 2025 - Cour constitutionnelle",
+    "url": "https://fr.const-court.be/174/2025.pdf",
+    "origine": "base",
+    "type": "juridiction"
+  },
+  {
+    "id": 61,
+    "title": "6. Bruxelles, 2 décembre 2024, R.G. n° 2022/AR/262",
+    "url": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-cedie/Publicate%20PDF/2025-0102-06.pdf",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 62,
+    "title": "Métis case: Court of Cassation confirms Belgium's accountability for",
+    "url": "https://www.amnesty.org.au/metis-case-court-of-cassation-confirms-belgiums-accountability-for-colonial-era-crimes-against-humanity/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 63,
+    "title": "Le Conseil d'État suspend une décision limitant les conditions",
+    "url": "https://emnbelgium.be/fr/nouvelles/le-conseil-detat-suspend-une-decision-limitant-les-conditions-materielles-daccueil-des",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 64,
+    "title": "Communication au Conseil de l'Europe sur la surpopulation carcérale",
+    "url": "https://institutfederaldroitshumains.be/fr/communication-au-conseil-de-leurope-sur-la-surpopulation-carcerale",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 65,
+    "title": "Réponse du Gouvernement de la Belgique au rapport du Comité",
+    "url": "https://rm.coe.int/reponse-du-gouvernement-de-la-belgique-au-rapport-du-comite-europeen-p/48802d9545",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 66,
+    "title": "Question et réponse écrite n° : 1028 - Législature : 56",
+    "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=fr&cfm=qrvaXml.cfm?legislat%3D56&dossierID=56-b049-1446-1028-2025202609763.xml",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 67,
+    "title": "Question et réponse écrite n° : 1061 - Législature : 56",
+    "url": "https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&language=fr&cfm=qrvaXml.cfm?legislat%3D56&dossierID=56-b051-1446-1061-2025202610029.xml",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 68,
+    "title": "MPenbref: En clair: La numérisation de la Justice | Ministère public",
+    "url": "https://www.om-mp.be/fr/article/mpenbref-clair-numerisation-justice",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 69,
+    "title": "Numérisation de la justice : les leçons du cas belge | ORBi",
+    "url": "https://orbi.uliege.be/bitstream/2268/343175/1/Nume%CC%81risation%20de%20la%20justice%20_%20les%20lec%CC%A7ons%20du%20cas%20belge.pdf",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 70,
+    "title": "CERD/C/BEL/CO/20-22 - Myria",
+    "url": "https://www.myria.be/files/CERD_C_BEL_FR.pdf",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 71,
+    "title": "L'évaluation des droits fondamentaux de la Belgique devant les",
+    "url": "https://www.myria.be/fr/international/levaluation-des-droits-fondamentaux-de-la-belgique-devant-les-nations-unies",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 72,
+    "title": "Rapport parallèle l'INDH et - Myria",
+    "url": "https://www.myria.be/files/CERD_-_FR_-_rapport_parall%C3%A8le_Unia_Myria_2021.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 73,
+    "title": "#FixMyPolice. Klachten tegen racisme door politie: zet het... | Unia",
+    "url": "https://www.unia.be/fr/equality-data-hub/fixmypolice-klachten-tegen-racisme-door-politie-zet-het-slachtoffer-centraal",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 74,
+    "title": "'ON NE SAIT JAMAIS, AVEC DES GENS COMME VOUS'",
+    "url": "https://www.amnesty.be/IMG/pdf/amn_rapport_profilage_ethnique__web_ok.pdf",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 75,
+    "title": "Bruxelles: 40 policiers en renfort après des fusillades - RTS",
+    "url": "https://www.rts.ch/info/monde/2026/article/bruxelles-40-policiers-en-renfort-apres-des-fusillades-29339921.html",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 76,
+    "title": "Trafic de cocaïne via le port d'Anvers : chiffres annuels de la Police",
+    "url": "https://www.police.be/5998/fr/actualites/trafic-de-cocaine-via-le-port-danvers-chiffres-annuels-de-la-police-federale-et-de-la-0",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 77,
+    "title": "Notre Mouvement défend un Plan National Narcotrafic : « Il faut",
+    "url": "https://www.lesengages.be/actualite/notre-mouvement-defend-un-plan-national-narcotrafic-il-faut-transformer-lurgence-en-strategie-permanente/",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 78,
+    "title": "\"On n'en fait pas assez dans le port d'Anvers, la cocaïne n'arrive pas",
+    "url": "https://bx1.be/categories/politique/on-nen-fait-pas-assez-dans-le-port-danvers-la-cocaine-narrive-pas-par-parachute-dans-nos-quartiers/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 79,
+    "title": "Cybersécurité : 43,1 millions d'euros mobilisés pour renforcer la",
+    "url": "https://matz.belgium.be/fr/actualites/cybersecurite-431-millions-deuros-mobilises-pour-renforcer-la-securite-des-services",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 80,
+    "title": "Politique publique de cybersécurité | Cour des comptes",
+    "url": "https://www.ccrek.be/fr/publication/politique-publique-de-cybersecurite",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 81,
+    "title": "Que faire des milliards supplémentaires pour la défense ?",
+    "url": "https://blog.forumforthefuture.be/fr/article/que-faire-des-milliards-supplementaires-pour-la-defense/27558",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 82,
+    "title": "La Belgique, avant-dernier membre de l'Otan en termes de budget",
+    "url": "https://trends.levif.be/a-la-une/politique-economique/federal/la-belgique-avant-dernier-membre-de-lotan-en-termes-de-budget-accorde-a-la-defense/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 83,
+    "title": "Dépenses militaires 2025 : la Belgique enregistre la plus forte",
+    "url": "https://www.cnapd.be/brdepenses-militaires-2025-la-belgique-enregistre-la-plus-forte-hausse-au-sein-de-lue-dans-un-monde-toujours-plus-militarise/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 84,
+    "title": "Vision stratégique de défense 2025 - Defensie",
+    "url": "https://www.mil.be/media/lmbb1azb/vision-strategique-2025-integral.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 85,
+    "title": "Dépenses de défense et engagement des 5 % | OTAN Sujet - NATO",
+    "url": "https://www.nato.int/fr/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment",
+    "origine": "base",
+    "type": "international"
+  },
+  {
+    "id": 86,
+    "title": "Procès pour blanchiment massif à Bruxelles: 23 personnes et sept",
+    "url": "https://bx1.be/categories/news/proces-pour-blanchiment-massif-a-bruxelles-23-personnes-et-sept-societes-poursuivies/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 87,
+    "title": "Plus de 1,9 million de Belges courent un risque de pauvreté ou d",
+    "url": "https://statbel.fgov.be/fr/nouvelles/plus-de-19-million-de-belges-courent-un-risque-de-pauvrete-ou-dexclusion-sociale",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 88,
+    "title": "Crise du logement : définition, causes et solutions - L'Ilot",
+    "url": "https://ilot.be/crise-du-logement/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 89,
+    "title": "Les statistiques 2025 du logement social bruxellois sont disponibles",
+    "url": "https://slrb-bghm.brussels/fr/actualites/les-statistiques-2025-du-logement-social-bruxellois-sont-disponibles",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 90,
+    "title": "ménages sur liste d'attente pour un logement social à Bruxelles",
+    "url": "https://ibsa.brussels/le-saviez-vous/55-572-menages-sur-liste-d-attente-pour-un-logement-social-a-bruxelles",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 91,
+    "title": "Question écrite du 24/09/2025 - Le Parlement de Wallonie",
+    "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=137901",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 92,
+    "title": "PISA 2025: les deux visages de l'école belge en sciences et",
+    "url": "https://trends.levif.be/a-la-une/politique-economique/pisa-2025-les-eleves-belges-resistent-dans-les-matieres-technologiques/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 93,
+    "title": "Notre analyse des données PISA 2022 le prouve : davantage de",
+    "url": "https://www.skolo.org/2024/03/19/notre-analyse-des-donnees-pisa-2022-le-prouve-davantage-de-marche-scolaire-cest-aussi-davantage-de-segregation-et-dinegalite/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 94,
+    "title": "Quand le marché scolaire produit ségrégation et inégalité",
+    "url": "https://inegalites.be/Quand-le-marche-scolaire-produit",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 95,
+    "title": "PISA 2022 : les résultats des élèves de la Fédération Wallonie",
+    "url": "https://www.uliege.be/cms/c_19196136/en/pisa-2022-les-resultats-des-eleves-de-la-federation-wallonie-bruxelles",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 96,
+    "title": "Égalité des chances ou enseignement séparé pour les riches et les",
+    "url": "https://www.mo.be/fr/analyse/egalite-chances-enseignement-separe-riches-pauvres",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 97,
+    "title": "Baromètre de l'inclusion numérique 2026 de la Fondation Roi",
+    "url": "https://osonslenumerique.wallonie.be/actualite/barometre-de-l-inclusion-numerique-2026-de-la-fondation-roi-baudouin-les-inegalites-persistent-malgre-une-societe-toujours-plus-connectee",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 98,
+    "title": "Baromètre de l'inclusion numérique 2026 : l'accès progresse, les",
+    "url": "https://caban.be/barometre-de-linclusion-numerique-2026-lacces-progresse-les-inegalites-se-deplacent/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 99,
+    "title": "Le mauvais état de santé aggrave la fracture numérique | En Marche",
+    "url": "https://www.mc.be/en-marche/sante/sante-publique/le-mauvais-etat-de-sante-aggrave-la-fracture-numerique",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 100,
+    "title": "Fondation Roi Baudouin - Baromètre de l'Inclusion Numérique 2026",
+    "url": "https://ph.belgium.be/fr/actualites-fr/fondation-roi-baudouin-barometre-de-linclusion-numerique-2026-les-personnes-en-situation-de-handicap-restent-vulnerables-a-lexclusion-numerique",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 101,
+    "title": "Rapport annuel 2025 - Unia",
+    "url": "https://www.unia.be/fr/connaissances-recommandations/rapport-annuel-2025",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 102,
+    "title": "Qu'apporte l'accord de gouvernement 2025-2029 ? | Securex",
+    "url": "https://www.securex.be/fr/lex4you/employeur/actualites/qu-apporte-l-accord-de-gouvernement",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 103,
+    "title": "Emploi et chômage - Statbel",
+    "url": "https://statbel.fgov.be/fr/themes/emploi-formation/marche-du-travail/emploi-et-chomage",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 104,
+    "title": "Nouvel accord budgétaire : « Après le vol des pensions, voilà ... - PTB",
+    "url": "https://www.ptb.be/actualites/nouvel-accord-budgetaire-apres-le-vol-des-pensions-voila-le-vol-de-lindex-et-des-accises",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 105,
+    "title": "Réforme de l'assurance chômage - ONEM",
+    "url": "https://www.onem.be/reforme-de-la-reglementation-du-chomage",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 106,
+    "title": "Vieillissement en Belgique à l'horizon 2070 : les dépenses sociales",
+    "url": "https://www.plan.be/fr/publications/vieillissement-en-belgique-lhorizon-2070-les",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 107,
+    "title": "Comité d'étude sur le vieillissement, Rapport annuel 2025",
+    "url": "https://www.plan.be/fr/publications/comite-detude-sur-le-vieillissement-rapport-annuel",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 108,
+    "title": "Réforme des pensions 2025--2029 | Service fédéral des Pensions",
+    "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 109,
+    "title": "Accord de gouvernement Arizona - sninet.be",
+    "url": "https://www.sninet.be/fr/accord-de-gouvernement-arizona",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 110,
+    "title": "Accord du gouvernement fédéral : les mesures prévues par l'Arizona",
+    "url": "https://www.ucm.be/actualites/accord-du-gouvernement-federal-les-mesures-prevues-par-larizona-impactant-les-employeurs",
+    "origine": "base",
+    "type": "acteur"
+  },
+  {
+    "id": 111,
+    "title": "L'affaire climat en Belgique : la Cour d'appel de Bruxelles innove sur",
+    "url": "https://www.chemins-publics.org/articles/laffaire-climat-en-belgique-la-cour-dappel-de-bruxelles-innove-sur-le-role-du-juge-dans-le-contentieux-climatique",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 112,
+    "title": "Les pouvoirs publics belges responsables au civil pour une (...)",
+    "url": "https://www.justice-en-ligne.be/Les-pouvoirs-publics-belges",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 113,
+    "title": "Exploitation à long terme (LTO) de Doel 4 et Tihange 3 jusqu'en 2035",
+    "url": "https://afcn.fgov.be/fr/dossiers/centrales-nucleaires-en-belgique/exploitation-long-terme-lto-de-doel-4-et-tihange-3-jusquen",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 114,
+    "title": "Human rights complaint filed against Belgium over PFAS - ClientEarth",
+    "url": "https://www.clientearth.org/latest/press-office/human-rights-complaint-filed-against-belgium-over-pfas/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 115,
+    "title": "Groen en Vooruit vragen PFAS-verbod na EU-rapport, 3M sluit ... - Vilt",
+    "url": "https://vilt.be/nl/nieuws/groen-en-vooruit-vragen-pfas-verbod-na-eu-rapport-3m-sluit-site-in-zwijndrecht",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 116,
+    "title": "Deux ans après le scandale des PFAS, où en sommes-nous",
+    "url": "https://www.greenpeace.org/belgium/fr/actualites-blog/53248/deux-ans-apres-le-scandale-des-pfas-ou-en-sommes-nous/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 117,
+    "title": "PFAS : l'impunité des industries sera-t-elle aussi éternelle que la",
+    "url": "https://www.canopea.be/pfas-limpunite-des-industries-sera-t-elle-aussi-eternelle-que-la-pollution-quelles-emettent/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 118,
+    "title": "Cour de cassation : une \"magnifique victoire\", souligne l'avocate des",
+    "url": "https://bx1.be/categories/news/cour-de-cassation-une-magnifique-victoire-souligne-lavocate-des-cinq-femmes-metisses/",
+    "origine": "base",
+    "type": "presse"
+  },
+  {
+    "id": 119,
+    "title": "Passé colonial belge : un rapport qui dérange",
+    "url": "https://histoirecoloniale.net/passe-colonial-belge-un-rapport-qui-derange/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 120,
+    "title": "COMMISSION SPÉCIALE CHARGÉE D'EXAMINER L'ÉTAT",
+    "url": "https://www.lachambre.be/FLWB/PDF/55/1462/55K1462006.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 121,
+    "title": "Rapport annuel 2025 - SPW Economie - Wallonie",
+    "url": "https://economie.wallonie.be/files/economie/DLA-1/Documents/2025-rapport-annuel-armes.pdf",
+    "origine": "base",
+    "type": "institution"
+  },
+  {
+    "id": 122,
+    "title": "De l'obligation de suspendre les exportations d'armes vers Israël",
+    "url": "https://www.grip.org/wp-content/uploads/2025/09/NA-2025-09-11-SL-Exportations_armes_Israel_Europe-corr.pdf",
+    "origine": "base",
+    "type": "recherche"
+  },
+  {
+    "id": 123,
+    "title": "Pour un contrôle des ventes d'armes - Amnesty International Belgique",
+    "url": "https://www.amnesty.be/campagne/pour-controle-ventes-armes/",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 124,
+    "title": "Armes - Justice-en-ligne",
+    "url": "https://www.justice-en-ligne.be/+-Armes-+",
+    "origine": "base",
+    "type": "societe-civile"
+  },
+  {
+    "id": 125,
+    "title": "Rendez-vous dans dix ans avec 18 000 détenus ? – La Libre (15/06/2026)",
+    "url": "https://www.lalibre.be/belgique/judiciaire/2026/06/15/rendez-vous-dans-dix-ans-avec-18-000-detenus-la-belgique-doit-reduire-durablement-le-nombre-de-personnes-incarcerees-RSN54MPTDBBCPK4LXRSGVBUHEE/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 126,
+    "title": "Surpopulation carcérale (fil d'actualité) – RTBF",
+    "url": "https://www.rtbf.be/mot-cle/surpopulation-carcerale",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 127,
+    "title": "Les prisons belges jugées à risque de traitements inhumains et dégradants (rapport CPT) – DH (08/09/2026)",
+    "url": "https://www.dhnet.be/actu/belgique/2026/09/08/gifles-coups-de-poing-ou-de-pied-donnes-par-le-personnel-penitentiaire-les-prisons-belges-jugees-a-risque-de-traitements-inhumains-et-degradants-M6FFJAG3LZBXHIXXZITFT55JJQ",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 128,
+    "title": "Mesures supplémentaires visant à réduire la surpopulation carcérale – Conseil des ministres (22/05/2026)",
+    "url": "https://news.belgium.be/fr/node/43982/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 129,
+    "title": "Le gouvernement veut créer 1 300 places supplémentaires en prison – La Libre (02/08/2026)",
+    "url": "https://www.lalibre.be/belgique/judiciaire/2026/08/02/le-gouvernement-veut-creer-1300-places-supplementaires-en-prison-pour-lutter-contre-la-surpopulation-carcerale-GO7G6EWXV5F6LGVUDLNFZGBPVE/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 130,
+    "title": "La Belgique condamnée par la CEDH pour avoir laissé à la rue des demandeurs d'asile – L'Avenir (09/04/2026)",
+    "url": "https://www.lavenir.net/actu/belgique/2026/04/09/la-belgique-condamnee-par-la-cedh-pour-avoir-laisse-a-la-rue-des-demandeurs-dasile-GEIR7ONNDFCADCNOBTB5MY3JJI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 131,
+    "title": "La Cour constitutionnelle annule la suspension de l'aide financière aux demandeurs d'asile – VRT NWS (22/05/2026)",
+    "url": "https://www.vrt.be/vrtnws/fr/2026/05/22/la-cour-constitutionnelle-annule-la-suspension-de-l-aide-financi/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 132,
+    "title": "Réseau d'accueil pour demandeurs d'asile en Belgique au 01.07.2026 – Fedasil",
+    "url": "https://www.fedasil.be/sites/default/files/content/download/files/reseau%20accueil%20Fedasil%2020260701.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 133,
+    "title": "Crise de l'accueil : Myria et l'IFDH alertent sur un recul des droits – news.belgium.be (19/09/2025)",
+    "url": "https://news.belgium.be/fr/node/41253/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 134,
+    "title": "Première étape vers la suppression du Sénat : la commission approuve la révision de l'article 195 – VRT NWS (31/03/2026)",
+    "url": "https://www.vrt.be/vrtnws/fr/2026/03/31/premiere-etape-vers-la-suppression-du-senat-la-commission-appr/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 135,
+    "title": "Le Sénat approuve la première étape de sa disparition après une séance à rebondissements – Paris Match (04/04/2026)",
+    "url": "https://www.parismatch.be/actualites/politique/2026/04/04/le-senat-approuve-la-premiere-etape-de-sa-disparition-apres-une-seance-a-rebondissements-KDJ3QNF7YJFMZB6UIOE3GFWP4Y/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 136,
+    "title": "La Chambre a approuvé la révision de l'article 195 de la Constitution – VRT NWS (03/07/2026)",
+    "url": "https://www.vrt.be/vrtnws/fr/2026/07/03/la-chambre-a-approuve-la-revision-de-l-article-195-de-la-constit/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 137,
+    "title": "Projet de révision de l'article 195 de la Constitution, Doc 56 1480 – Chambre des représentants",
+    "url": "https://www.lachambre.be/FLWB/Pdf/56/1480/56K1480002.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 138,
+    "title": "Budget fédéral : le gouvernement doit trouver 7,7 milliards d'euros d'ici 2029 (Comité de monitoring) – Paris Match (07/07/2026)",
+    "url": "https://www.parismatch.be/actualites/economie/2026/07/07/budget-federal-le-gouvernement-doit-trouver-77-milliards-deuros-dici-2029-5D2EDFZ6F5C6FIEDXOPBNRECFM/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 139,
+    "title": "Budget fédéral : Bart De Wever confirme les douzièmes provisoires – VRT NWS (05/11/2026)",
+    "url": "https://www.vrt.be/vrtnws/fr/2026/11/05/budget-federal-bart-de-wever-confirme-les-douziemes-provisoire/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 140,
+    "title": "Crise gouvernementale – Bart De Wever reprend les négociations budgétaires – DH/Belga (06/11/2026)",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/11/06/crise-gouvernementale-bart-de-wever-reprend-les-negociations-budgetaires-IMC5KACHDFF35BZVMPUAEEYYHQ/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 141,
+    "title": "Le Roi accorde une semaine supplémentaire à Bart De Wever pour trouver un accord sur le budget – VRT NWS (16/11/2026)",
+    "url": "https://www.vrt.be/vrtnws/fr/2026/11/16/le-roi-accorde-une-semaine-supplementaire-a-bart-de-wever-pour-t",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 142,
+    "title": "Les négociations budgétaires au point mort, De Wever plaide pour un accord d'ici au 31/12 – Reuters via Boursorama (23/11/2026)",
+    "url": "https://www.boursorama.com/impots/actualites/les-negociations-budgetaires-au-point-mort-de-wever-plaide-pour-un-accord-d-ici-au-31-12-601f459350e025e6163539fad7dce469",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 143,
+    "title": "Bart De Wever revoit à la baisse son objectif budgétaire – Business AM (oct. 2026)",
+    "url": "https://fr.businessam.be/?p=289014",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 144,
+    "title": "Belgique : deux nouvelles évaluations du GRECO – Conseil de l'Europe (06/01/2026)",
+    "url": "https://www.coe.int/fr/web/greco/-/belgium-two-new-assessments-from-anti-corruption-group-greco",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 145,
+    "title": "Belgium warned over corruption in police and politics – The Brussels Times",
+    "url": "https://www.brusselstimes.com/1907489/belgium-urged-to-do-more-to-eradicate-corrupt-officials",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 146,
+    "title": "Une manifestation à Bruxelles le 22 novembre pour la paix et contre la militarisation – BX1",
+    "url": "https://bx1.be/?p=840466",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 147,
+    "title": "Des milliers de personnes manifestent à Bruxelles contre la guerre et pour le bien-être – La Libre (14/06/2026)",
+    "url": "https://www.lalibre.be/belgique/societe/2026/06/14/des-milliers-de-personnes-manifestent-a-bruxelles-contre-la-guerre-et-pour-le-bien-etre-photos-5SEK372WAFHU3BZGE46ZDZ3XIU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 148,
+    "title": "Une nouvelle manifestation nationale en front commun syndical annoncée le 23 novembre – Paris Match (21/10/2026)",
+    "url": "https://www.parismatch.be/actualites/2026/10/21/une-nouvelle-manifestation-nationale-en-front-commun-syndical-annoncee-ce-vendredi-a-bruxelles-S2G2CNWEUFFS5F4CAPQ6VA7UTY/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 149,
+    "title": "Bruxelles : entre 40 000 et 75 000 personnes dans la rue contre le gouvernement – Euronews (12/05/2026)",
+    "url": "https://fr.euronews.com/my-europe/2026/05/12/manifestation-anti-gouvernementale-en-belgique-au-moins-40-000-participants-a-bruxelles",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 150,
+    "title": "3M gaat site in Zwijndrecht sluiten, impact op meer dan 200 mensen – Made in Antwerpen (nov. 2026)",
+    "url": "https://www.made-in.be/antwerpen/3m-gaat-site-in-zwijndrecht-sluiten-impact-op-meer-dan-200-mensen/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 151,
+    "title": "« Un échec cuisant » : le roi Philippe va-t-il accepter la démission de Bart De Wever ? – Paris Match (06/11/2026)",
+    "url": "https://www.parismatch.be/actualites/politique/2026/11/06/un-echec-cuisant-le-roi-philippe-va-t-il-accepter-la-demission-de-bart-de-wever-M2ZWB6NGMJHRHKBXDPZCMIM4LU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 152,
+    "title": "Le gouvernement fédéral a conclu un accord sur le budget 2026 – Paris Match (24/11/2025)",
+    "url": "https://www.parismatch.be/actualites/politique/2025/11/24/le-gouvernement-federal-a-conclu-un-accord-sur-le-budget-VKN3HPD7TFE5XNB2P7AFSFFC4E/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 153,
+    "title": "Surpopulation carcérale – nouveau record de plus de 13 100 détenus – DH/Belga (24/06/2025)",
+    "url": "https://www.dhnet.be/dernieres-depeches/2025/06/24/surpopulation-carcerale-nouveau-record-de-plus-de-13100-detenus-dont-320-dorment-sur-un-matelas-a-terre-PJICCHNZNNCIRJL5AIUSHI77GM/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 154,
+    "title": "Plan d'action de la Belgique – affaire Vasilescu c. Belgique (27/03/2026) – Comité des ministres du Conseil de l'Europe",
+    "url": "https://rm.coe.int/09125948802b1f76",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 155,
+    "title": "Addendum au deuxième rapport de conformité (5e cycle) – GRECO, nov. 2025",
+    "url": "https://rm.coe.int/grecorc5-2025-22-final-fra-add-au-2e-rapport-de-conformite-belgique-pu/488029e010",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 156,
+    "title": "Criteria and restrictions to access reception conditions – Belgium – AIDA / Asylum in Europe (2026)",
+    "url": "https://asylumineurope.org/reports/country/belgium/reception-conditions/access-and-forms-reception-conditions/criteria-and-restrictions-access-reception-conditions/",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 157,
+    "title": "Rapport annuel 2025 – Fedasil",
+    "url": "https://fedasil.be/en/node",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 158,
+    "title": "Rapport d'un consortium d'organisations humanitaires sur la politique d'accueil – BX1",
+    "url": "https://bx1.be/?p=810084",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 159,
+    "title": "Modification à la loi sur l'accueil des demandeurs d'asile – Conseil des ministres (18/07/2026)",
+    "url": "https://news.belgium.be/fr/node/44400/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 160,
+    "title": "Bart De Wever réagit à l'accord budgétaire – RTBF (24/11/2025)",
+    "url": "https://www.rtbf.be/article/bart-de-wever-reagit-a-l-accord-budgetaire-je-n-ai-meme-pas-pense-aux-trois-jours-de-greve-11636632",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 161,
+    "title": "À Bruxelles ce 14 juin, ils étaient des milliers à dire non à la militarisation – Pressenza (06/2026)",
+    "url": "https://www.pressenza.com/fr/2026/06/a-bruxelles-ce-14-juin-ils-etaient-des-milliers-a-dire-non-a-la-militarisation-et-oui-a-la-paix/",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 162,
+    "title": "Flanders reaches agreement with 3M over pollution clean-up – The Brussels Times (2022)",
+    "url": "https://www.brusselstimes.com/belgium/250529/flanders-reaches-agreement-with-3m-over-pollution-clean-up/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 163,
+    "title": "Belgium rejects 3M appeal and tightens regulations on hazardous chemicals – The Brussels Times",
+    "url": "https://www.brusselstimes.com/belgium/209902/belgium-rejects-3m-appeal-further-tightens-standards-regarding-hazardous-pfas",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 164,
+    "title": "Recommandation du Conseil approuvant le plan budgétaire et structurel à moyen terme de la Belgique – Conseil de l'UE (2025)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-10166-2025-INIT/fr/pdf",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 165,
+    "title": "Rizzo, L., La non-exécution des décisions judiciaires : crise de l'État de droit ? Analyse à partir du contentieux des étrangers – mémoire, ULiège (2026)",
+    "url": "https://matheo.uliege.be/bitstream/2268.2/26440/1/TFE_RIZZO_Lucas.pdf",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 166,
+    "title": "Fedasil devrait recevoir l'aide de la Défense pour faire face à la crise de l'accueil – BX1 (2022)",
+    "url": "https://bx1.be/?p=599035",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 167,
+    "title": "10 208 détenus dans les prisons belges, un record (entretien avec E. Maes, INCC) – RTBF",
+    "url": "https://www.rtbf.be/article/10-208-detenus-dans-les-prisons-belges-un-record-5244523",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 168,
+    "title": "« Alors que la criminalité diminue, le recours à la prison ne cesse d'augmenter » (rapport du CCSP) – La Libre (19/09/2023)",
+    "url": "https://www.lalibre.be/belgique/judiciaire/2023/09/19/alors-que-la-criminalite-diminue-le-recours-a-la-prison-ne-cesse-daugmenter-DOC4JAWTVBGFTM74A3TKVRDLWE/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 169,
+    "title": "The frontline of Belgium's fight against drug smugglers (entretien avec L. Paoli, KU Leuven)",
+    "url": "https://hirunews.lk/english/463661/the-frontline-of-belgiums-fight-against-drug-smugglers",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 170,
+    "title": "Study confirms Antwerp and Rotterdam hotspots in vicious cycle of European drugs and firearms violence – Flemish Peace Institute (2023)",
+    "url": "https://vlaamsvredesinstituut.eu/en/pressrelease/study-confirms-antwerp-and-rotterdam-hotspots-in-vicious-cycle-of-european-drugs-and-firearms-violence",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 171,
+    "title": "La cour d'appel de Bruxelles enjoint l'État belge à réduire ses émissions de 55 % en 2030 – VRT NWS (30/11/2023)",
+    "url": "https://www.vrt.be/vrtnws/fr/2023/11/30/la-cour-d_appel-de-bruxelles-enjoint-letat-belge-a-reduire-ses-e/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 172,
+    "title": "Les enfants de Save (fonds d'entretiens de S. Heynssens) – CegeSoma",
+    "url": "https://www.cegesoma.be/en/node/675",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 173,
+    "title": "Study finds half of residents living near 3M site have high levels of PFAS in blood – Belga News Agency (2025)",
+    "url": "https://www.belganewsagency.eu/study-finds-half-of-residents-living-near-3m-site-have-high-levels-of-pfas-in-blood",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 174,
+    "title": "La Belgique affichait l'année dernière le plus gros déficit budgétaire de la zone euro (Eurostat) – DH (22/04/2026)",
+    "url": "https://www.dhnet.be/actu/economie/2026/04/22/la-belgique-affichait-lannee-derniere-le-plus-gros-deficit-budgetaire-de-la-zone-euro-ZARSIRABUZE5RCIB5BGT2FX4ME/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 175,
+    "title": "Poids de la dette publique dans l'Union européenne, 2010-2025 (données Eurostat) – INSEE",
+    "url": "https://www.insee.fr/fr/statistiques/2830286",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 176,
+    "title": "Situation des pays de l'UE au regard des critères de convergence, 2025 (données Eurostat/BCE) – INSEE",
+    "url": "https://www.insee.fr/fr/statistiques/2381400",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 177,
+    "title": "Corruption Perceptions Index 2025 – tableau de classement – Transparency International",
+    "url": "https://transparency.am/assets/documents/1770275534-28485-172.pdf",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 178,
+    "title": "High prison overcrowding and growing proportion of elderly people and women in European prisons (SPACE I 2025) – Agence Europe",
+    "url": "https://agenceurope.eu/en/bulletin/article/13870/26/high-prison-overcrowding-and-growing-proportion-of-elderly-people-and-women-in-european-prisons",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 179,
+    "title": "Serious overcrowding and increasing proportions of older and women detainees in European prisons (SPACE I 2025) – Conseil de l'Europe",
+    "url": "https://www.coe.int/web/portal/-/serious-overcrowding-and-increasing-proportions-of-older-and-women-detainees-in-european-prisons",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 180,
+    "title": "Systèmes judiciaires européens : le rapport 2024 du Conseil de l'Europe (CEPEJ) – Vie publique",
+    "url": "https://www.vie-publique.fr/en-bref/295836-systemes-judiciaires-europeens-le-rapport-2024-du-conseil-de-leurope",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 181,
+    "title": "Efficacité de la justice au Luxembourg (données CEPEJ 2024) – Paperjam",
+    "url": "https://paperjam.lu/article/efficacite-justice-luxembourg-",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 182,
+    "title": "Taxing Wages 2026 – résumé et principaux résultats – OCDE",
+    "url": "https://www.oecd.org/en/publications/2026/04/taxing-wages-2026_d1f39986.html",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 183,
+    "title": "Pays-Bas : record du délai de formation d'un gouvernement après 226 jours – RTBF (2021)",
+    "url": "https://www.rtbf.be/article/pays-bas-record-du-delai-de-formation-d-un-gouvernement-apres-226-jours-de-negociations-10869598",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 184,
+    "title": "Här tog det 541 dagar att bilda regering (comparaison des formations) – SVT",
+    "url": "https://www.svt.se/nyheter/utrikes/har-tog-det-541-dagar-att-bilda-regering",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 185,
+    "title": "New year, no new Belgian government: how did we get here – The Brussels Times",
+    "url": "https://brusselstimes.com/1370622/new-year-no-new-belgian-government-how-did-we-get-here",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 186,
+    "title": "Moody's dégrade la note financière de la Belgique (Aa3 → A1) – L'Avenir (17/04/2026)",
+    "url": "https://www.lavenir.net/actu/belgique/2026/04/17/lagence-de-notation-financiere-moodys-degrade-la-note-financiere-de-la-belgique-des-efforts-supplementaires-sont-necessaires-OKYCHG4D6ZDPVKZUYPVG2L6L7A/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 187,
+    "title": "Standard & Poor's dégrade à son tour la note de la dette belge (AA → AA-) – La Libre (24/04/2026)",
+    "url": "https://www.lalibre.be/economie/conjoncture/2026/04/24/une-nouvelle-piqure-de-rappel-pour-le-gouvernement-de-wever-lagence-americaine-standard-poors-degrade-a-son-tour-la-note-de-la-dette-belge-35XH4UPDVFG6VOJRYFDZYERPYM/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 188,
+    "title": "Moody's downgrades Belgium's financial rating – The Brussels Times (2026)",
+    "url": "https://www.brusselstimes.com/2084505/moodys-downgrades-belgiums-financial-rating",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 189,
+    "title": "Moody's dégrade la note de la Wallonie et des Communautés française et flamande – L'Avenir (22/04/2026)",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/04/22/apres-celle-de-la-belgique-lagence-de-notation-financiere-moodys-degrade-la-note-de-la-wallonie-et-des-communautes-francaise-et-flamande-R5EDQCDHFNH6TOOBX2TJR5RTNI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 190,
+    "title": "Notation financière de la Région de Bruxelles-Capitale – be.brussels",
+    "url": "https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 191,
+    "title": "S&P abaisse la note de Bruxelles de A+ à A – BX1 (2025)",
+    "url": "https://bx1.be/?p=760318",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 192,
+    "title": "La menace d'un défaut de paiement plane sur Bruxelles : « Il y a un risque de shutdown » – DH (10/11/2025)",
+    "url": "https://www.dhnet.be/regions/bruxelles/2025/11/10/la-menace-dun-defaut-de-paiement-plane-sur-bruxelles-il-y-a-un-risque-de-shutdown-QDGHZXB5KJDYTCI7MY6X6WQGWY/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 193,
+    "title": "Invalidité de longue durée : plus de 576 000 Belges indemnisés en 2025 (statistiques INAMI) – Le Spécialiste",
+    "url": "https://www.lespecialiste.be/fr/actualites/invalidite-de-longue-duree-plus-de-576-000-belges-indemnises-en-2025-les-troubles-mentaux-restent-la-premiere-cause.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 194,
+    "title": "Il y a 105 000 malades de longue durée de plus qu'il y a cinq ans – Paris Match (08/05/2026)",
+    "url": "https://www.parismatch.be/actualites/sante/2026/05/08/age-de-la-pension-en-belgique-il-y-a-105-000-maladies-longue-duree-de-plus-quil-y-a-cinq-ans-un-record-IE5UY4ESTFAFDL424JZSKCPJQI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 195,
+    "title": "Pas de chiffres centralisés sur les fonctionnaires malades de longue durée – Le Spécialiste (2026)",
+    "url": "https://www.lespecialiste.be/fr/actualites/overheid-houdt-geen-cijfers-bij-over-langdurig-zieke-ambtenaren.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 196,
+    "title": "Incapacité de travail : près de 100 000 malades de longue durée exercent déjà une activité (étude Solidaris) – Le Spécialiste",
+    "url": "https://www.lespecialiste.be/fr/actualites/incapacite-de-travail-pres-de-100-000-malades-de-longue-duree-exercent-deja-une-activite.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 197,
+    "title": "Bouchez s'en prend aux mutualités (contrôle thématique INAMI, données du Conseil supérieur de l'emploi) – Le Spécialiste",
+    "url": "https://www.lespecialiste.be/fr/actualites/bouchez-s-rsquo-en-prend-aux-mutualites-laquo-quand-cette-mascarade-prendra-t-elle-fin-raquo.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 198,
+    "title": "Vandenbroucke et Jeholet espèrent remettre au travail jusqu'à 12 000 malades de longue durée par an en Wallonie – DH (11/06/2026)",
+    "url": "https://www.dhnet.be/actu/belgique/2026/06/11/vandenbroucke-et-jeholet-esperent-remettre-au-travail-jusqua-12-000-malades-de-longue-duree-chaque-annee-en-wallonie-45QW44B42VHJPDHGAEHAXORDSY/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 199,
+    "title": "Incapacités de travail en 2025 : invalidités pour dépression ou burnout – INAMI",
+    "url": "https://www.inami.fgov.be/fr/statistiques/statistiques-indemnites/statistiques-sur-les-incapacites-de-travail-decoulant-d-un-burnout-ou-d-une-depression/incapacites-de-travail-en-2025-combien-d-invalidites-en-raison-d-une-depression-ou-d-un-burnout-quel-cout-pour-l-assurance-indemnites",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 200,
+    "title": "La Belgique affiche le taux d'emploi le plus bas de l'UE pour les migrants non européens (Fondation Rockwool) – Business AM",
+    "url": "https://fr.businessam.be/?p=267437",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 201,
+    "title": "La Belgique affiche le taux d'emploi des ressortissants hors UE le plus bas de l'Union européenne – Business AM",
+    "url": "https://fr.businessam.be/?p=294993",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 202,
+    "title": "En route vers les objectifs de l'UE pour 2030 ? Le marché du travail belge en 230 indicateurs – SPF Emploi",
+    "url": "https://emploi.belgique.be/fr/actualites/en-route-vers-les-objectifs-de-lue-pour-2030-le-marche-du-travail-belge-en-230",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 203,
+    "title": "La position des femmes d'origine externe à l'UE sur le marché du travail belge – IEFH (2025)",
+    "url": "https://igvm-iefh.belgium.be/sites/default/files/media/documents/IEFH_La%20position%20des%20femmes%20d%E2%80%99origine%20externe%20%C3%A0%20l%E2%80%99UE%20sur%20le%20march%C3%A9%20du%20travail%20belge_2025_FR.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 204,
+    "title": "Communiqué IEFH : taux d'emploi des femmes d'origine externe à l'UE – news.belgium.be (04/11/2025)",
+    "url": "https://news.belgium.be/fr/node/41663/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 205,
+    "title": "ZOOM Immigration et emploi – Fondation Roi Baudouin",
+    "url": "https://media.kbs-frb.be/fr/media/11396/ZOOM%20Immigration%20et%20emploi",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 206,
+    "title": "Rapport par pays 2026 – Belgique (Semestre européen) – Conseil de l'UE / Commission",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-10116-2026-ADD-1/fr/pdf",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 207,
+    "title": "Belgium lags way behind on non-EU immigrant employment – The Brussels Times",
+    "url": "https://www.brusselstimes.com/2244085/belgium-lags-way-behind-on-non-eu-immigrant-employment",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 208,
+    "title": "Politique de non-accueil – état des lieux janvier-juin 2025 – Caritas International",
+    "url": "https://www.caritasinternational.be/wp-content/uploads/2025/09/Dashboard_2025Janv-Juin_FR.pdf",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 209,
+    "title": "Crise de l'accueil : Anneleen Van Bossuyt défie la justice, Frédéric Van Leeuw alerte sur l'État de droit – BX1",
+    "url": "https://bx1.be/categories/news/crise-de-laccueil-en-belgique-aneleen-van-bossuyt-defie-la-justice-frederic-van-leeuw-alerte-sur-letat-de-droit/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 210,
+    "title": "Commission Assessment of the Final Updated National Energy and Climate Plan of Belgium – Commission européenne (26/01/2026)",
+    "url": "https://commission.europa.eu/publications/commission-assessment-final-updated-national-energy-and-climate-plan-belgium_en",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 211,
+    "title": "Belgium's updated climate plan still weak on renewables, efficiency, EU says – Carbon Pulse (27/01/2026)",
+    "url": "https://carbon-pulse.com/477648/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 212,
+    "title": "Plan énergie-climat : Bruxelles salue les progrès belges mais réclame plus d'ambition sur les renouvelables – Team France Export",
+    "url": "https://www.teamfrance-export.fr/infos-sectorielles/40279/40279-plan-energie-climat-bruxelles-salue-les-progres-belges-mais-reclame-plus-dambition-sur-les-renouvelables",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 213,
+    "title": "No. 266/2026 ClientEarth v. Belgium – Comité européen des droits sociaux",
+    "url": "https://www.coe.int/web/european-social-charter/-/no.-266/2026-clientearth-v.-belgium",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 214,
+    "title": "Human rights complaint filed against Belgium over PFAS – ClientEarth (communiqué)",
+    "url": "https://www.clientearth.org/latest/press-office/press-releases/human-rights-complaint-filed-against-belgium-over-pfas/",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 215,
+    "title": "Résultats de la plénière du GAFI, 22-24 octobre 2025",
+    "url": "https://www.fatf-gafi.org/fr/publications/Gafiengeneral/outcomes-FATF-plenary-october-2025.html",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 216,
+    "title": "Plan d'action national dans le cadre du suivi renforcé du GAFI – Conseil des ministres",
+    "url": "https://news.belgium.be/fr/node/44586/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 217,
+    "title": "Affaire des cinq femmes métisses : la Cour de cassation confirme la condamnation de l'État belge – Amnesty International (EUR 14/1040/2026, 22/05/2026)",
+    "url": "https://www.amnesty.org/fr/documents/eur14/1040/2026/fr/",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 218,
+    "title": "PISA 2025 : national report for Scotland (scores en lecture par pays) – Gouvernement écossais",
+    "url": "https://www.gov.scot/publications/pisa-2025-national-report-scotland/pages/7/",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 219,
+    "title": "Résultats de PISA 2025 en Fédération Wallonie-Bruxelles (synthèse) – aSPe, ULiège (08/09/2026)",
+    "url": "https://orbi.uliege.be/bitstream/2268/349304/2/pisa2025_synthese_et_slides_08092026.pdf",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 220,
+    "title": "La chute se poursuit en maths et en lecture, révèle la nouvelle étude Pisa – DH (08/09/2026)",
+    "url": "https://www.dhnet.be/actu/belgique/2026/09/08/la-degringolade-se-poursuit-en-maths-et-en-lecture-revele-la-nouvelle-etude-pisa-je-veux-casser-la-spirale-negative-des-resultats-E5W42NST4VGKFJI6BU256P4DSI",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 221,
+    "title": "Résultats du PISA 2025 (volume I, version abrégée) – OCDE",
+    "url": "https://www.oecd.org/fr/publications/resultats-du-pisa-2025-volume-i-version-abregee_72cbf7bd-fr",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 222,
+    "title": "Euro area government deficit at 2.9% and EU at 3.1% of GDP (2025, première notification) – Eurostat (22/04/2026)",
+    "url": "https://www.ksh.hu/en/first-releases/krm/eurostat_press_release_2026_04_22.pdf",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 223,
+    "title": "Belgique : Fitch dégrade la note à A+ – Hespress/AFP (15/06/2025)",
+    "url": "https://fr.hespress.com/428817-belgique-lagence-de-notation-fitch-degrade-la-note-a-a.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 224,
+    "title": "S&P maintient la note de la Région bruxelloise à A et salue des progrès – BX1 (mars 2026)",
+    "url": "https://bx1.be/?p=833182",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 225,
+    "title": "Les finances de la Région bruxelloise ont du plomb dans l'aile : sa note se dégrade (AA- → A+) – BX1 (2024)",
+    "url": "https://bx1.be/categories/news/les-finances-de-la-region-bruxelloise-ont-du-plomb-dans-laile-sa-note-se-degrade/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 226,
+    "title": "Monitoring des sorties du chômage après la réforme – chiffres clés (mars 2026) – ONEM",
+    "url": "https://www.onem.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/91c0ceb859f0b0a98bc971b7d1b5050d0bf6c6ed/monitoringfr202603-kerncijfers.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 227,
+    "title": "L'ONEM publie le troisième monitoring des sorties du chômage après la réforme – ONEM (2026)",
+    "url": "https://www.onem.be/index.php/page/lonem-publie-le-troisieme-monitoring-des-sorties-du-chomage-apres-la-reforme",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 228,
+    "title": "Depuis la réforme, davantage de chômeurs basculent vers l'assurance maladie (données INAMI) – La Libre (25/07/2026)",
+    "url": "https://www.lalibre.be/economie/emploi/2026/07/25/depuis-la-reforme-davantage-de-chomeurs-basculent-vers-lassurance-maladie-DYRGWAXRU5GOLM3QVGCZYGHXNM/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 229,
+    "title": "Previous unemployment benefits recipients are switching to sickness insurance en masse – The Brussels Times (2026)",
+    "url": "https://www.brusselstimes.com/2245138/previous-unemployment-benefits-recipients-are-switching-to-sickness-insurance-en-masse",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 230,
+    "title": "Nombre record de maladies de longue durée, dû au relèvement de l'âge de la pension – Le Spécialiste (2026)",
+    "url": "https://www.lespecialiste.be/fr/actualites/nombre-record-de-maladies-de-longue-duree-du-au-relevement-de-l-age-de-la-pension.html",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 231,
+    "title": "Bulletin de connaissances n° 3 : prédiction de l'entrée en invalidité – INAMI (15/01/2026)",
+    "url": "https://www.inami.fgov.be/SiteCollectionDocuments/20260115_KC_bulletin%233_prediction_WI_VF.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 232,
+    "title": "Rapport annuel 2025 du SPF Finances : recettes en hausse et lutte contre la fraude renforcée – SPF Finances (24/06/2026)",
+    "url": "https://news.belgium.be/fr/node/44412/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 233,
+    "title": "Mind the Gap Report – Belgium, SWD(2025) 421 – Commission européenne (11/12/2025)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-16801-2025-ADD-2/en/pdf",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 234,
+    "title": "Proposition de résolution visant à renforcer la lutte contre la fraude fiscale, DOC 56 0968/001 – Chambre (Schlitz, Almaci et consorts, 17/06/2025)",
+    "url": "https://www.lachambre.be/doc/flwb/pdf/56/0968/56K0968001.pdf",
+    "origine": "complement",
+    "type": "acteur"
+  },
+  {
+    "id": 235,
+    "title": "Budget fédéral 2026 : ce que la Cour des comptes remet en question dans la copie de l'Arizona – OECCBB (02/2026)",
+    "url": "https://blog.oeccbb.be/fr/article/budget-federal-2026-ce-que-la-cour-des-comptes-remet-en-question-dans-la-copie-de-larizona/30217",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 236,
+    "title": "Rentrées insuffisantes, complexité, faiblesses… La « taxe Caïman » encore trop inefficace (rapport de la Cour des comptes) – La Libre (04/05/2023)",
+    "url": "https://www.lalibre.be/economie/conjoncture/2023/05/04/rentrees-insuffisantes-complexite-faiblesses-la-taxe-caiman-encore-trop-inefficace-DNQIPWIWWZHEXOQ4DVH2DNFBWU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 237,
+    "title": "Taxe Caïman : suivi 2025 des recommandations de la Cour des comptes – Forum for the Future (2025)",
+    "url": "https://blog.forumforthefuture.be/fr/article/taxe-caiman-suivi-2025-des-recommandations/29739",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 238,
+    "title": "L'obligation de déclaration des paiements vers les paradis fiscaux facilement contournable, selon la Cour des comptes – RTBF (06/2022)",
+    "url": "https://www.rtbf.be/article/l-obligation-de-declaration-de-paiement-vers-les-paradis-fiscaux-facilement-contournables-selon-la-cour-des-comptes-11020417",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 239,
+    "title": "Évaluation des recommandations de la commission spéciale « Fraude fiscale internationale/Panama Papers », DOC 55 2928/001 – Chambre",
+    "url": "https://www.lachambre.be/FLWB/PDF/55/2928/55K2928001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 240,
+    "title": "11.11.11 et Oxfam déplorent un timide rapport de la commission Panama Papers – L'Avenir (25/10/2017)",
+    "url": "https://www.lavenir.net/actu/belgique/2017/10/25/111111-et-oxfam-deplorent-un-timide-rapport-de-la-commission-panama-papers-37AYZK3PSVFANB6EBTZ5RZCNNI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 241,
+    "title": "Five years on: Panama Papers brought in €30 million to Belgium's tax coffers – The Brussels Times (2021)",
+    "url": "https://www.brusselstimes.com/economics/163264/five-years-on-panama-papers-brought-in-e30-million-to-belgiums-tax-coffers/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 242,
+    "title": "Échange de vues avec le Collège des procureurs généraux sur le suivi des dossiers judiciaires en matière de fraude fiscale et de blanchiment, DOC 53 3481/001 – Chambre",
+    "url": "https://www.dekamer.be/FLWB/Pdf/53/3481/53K3481001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 243,
+    "title": "Bruxelles : nouvelle prescription dans une affaire de fraude fiscale – RTBF",
+    "url": "https://www.rtbf.be/article/bruxelles-nouvelle-prescription-dans-une-affaire-de-fraude-fiscale-8071279",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 244,
+    "title": "Sous-financement du pouvoir judiciaire : la cour d'appel de Bruxelles dit craindre « l'effondrement » – La Libre (11/06/2025)",
+    "url": "https://www.lalibre.be/dernieres-depeches/2025/06/11/sous-financement-du-pouvoir-judiciaire-la-cour-dappel-de-bruxelles-dit-craindre-leffondrement-TWJBANFREVFZ5IGSWOI52BIJ3Q/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 245,
+    "title": "Budget fédéral : un parquet national financier censé rapporter 175 millions d'euros en 2029 – RTBF (24/11/2025)",
+    "url": "https://www.rtbf.be/article/budget-federal-le-kern-etait-toujours-en-cours-lundi-vers-5h30-11636589",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 246,
+    "title": "Proposition de loi portant création d'un parquet financier au sein du parquet fédéral, DOC 56 1536/001 – Chambre (2026)",
+    "url": "https://www.lachambre.be/FLWB/PDF/56/1536/56K1536001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 247,
+    "title": "Rapport 2026 sur l'état de droit – Chapitre consacré à la Belgique, SWD(2026) 901 – Commission européenne (07/2026)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-11674-2026-ADD-2/fr/pdf",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 248,
+    "title": "Création d'un Comité ministériel et d'un Collège de coordination pour la lutte contre la criminalité économique et financière organisée – Conseil des ministres (18/07/2026)",
+    "url": "https://news.belgium.be/fr/node/44838/pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 249,
+    "title": "Dès le 1er novembre 2026, la Belgique instaure un nouveau cadre fédéral contre la fraude et le blanchiment – Business AM (19/10/2026)",
+    "url": "https://fr.businessam.be/?p=290245",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 250,
+    "title": "Le nouvel outil anti-fraude du fisc ne passe pas : « une ingérence particulièrement grave dans les droits et libertés » (avis de l'APD) – Paris Match Belgique (28/05/2025)",
+    "url": "https://www.parismatch.be/actualites/economie/2025/05/28/le-nouvel-outil-anti-faude-du-fisc-ne-passe-pas-une-ingerence-particulierement-grave-dans-les-droits-et-libertes-ETJDYFCCFNCFJIMGEUOCVLEGBI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 251,
+    "title": "Souriez, vous êtes ciblés : le datamining des données du Point de contact central – Forum for the Future (2026)",
+    "url": "https://blog.forumforthefuture.be/fr/article/souriez-vous-etes-cibles-/29713",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 252,
+    "title": "Le datamining, le datamatching et le profilage : les contrôles massifs en perspective – Forum for the Future (2026)",
+    "url": "https://blog.forumforthefuture.be/fr/article/le-datamining-le-datamatching-et-le-profilage-les-controles-massifs-en-perspective/30248",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 253,
+    "title": "Vingt milliards de fraude selon la FGTB (étude du DULBEA-ULB) – L'Avenir (18/05/2010)",
+    "url": "https://www.lavenir.net/actu/societe/2010/05/18/vingt-milliards-de-fraude-selon-la-fgtb-PKEGDWLQ6VAGFPVI4H4H7MKNMQ/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 254,
+    "title": "La lutte contre la fraude, une arme nécessaire pour l'équilibre budgétaire – CSC",
+    "url": "https://www.lacsc.be/actualite/actualite-newsletter-csc/la-lutte-contre-la-fraude--une-arme-necessaire-pour-l-equilibre--budgetaire",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 255,
+    "title": "Les contrôleurs du fisc toujours moins nombreux : « un manque de volonté politique » – L'Avenir (14/04/2023)",
+    "url": "https://www.lavenir.net/actu/belgique/2023/04/14/les-controleurs-du-fisc-toujours-moins-nombreux-6SQAEL5DANF5ZE7AWIPV3RPGFU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 256,
+    "title": "Le nombre de contrôleurs fiscaux en baisse dans tous les services – La Libre (26/10/2019)",
+    "url": "https://www.lalibre.be/economie/mes-finances/2019/10/26/le-nombre-de-controleurs-fiscaux-en-baisse-dans-tous-les-services-CH5LSC2UH5BOFOGLX6PPOLBQBM/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 257,
+    "title": "Création d'un parquet national financier : est-ce le début de la fin pour les fraudeurs ? – RTBF (2025)",
+    "url": "https://www.rtbf.be/article/creation-d-un-parquet-national-financier-est-ce-le-debut-de-la-fin-pour-les-fraudeurs-11657790",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 258,
+    "title": "Voici ce que coûte l'évasion fiscale chaque année à la Belgique (étude Murphy pour le groupe S&D) – La Libre (23/01/2019)",
+    "url": "https://www.lalibre.be/economie/placements/2019/01/23/voici-ce-que-coute-levasion-fiscale-chaque-annee-a-la-belgique-infographie-RCPHD3YKSVDOXJGDBKSQVUH2CQ/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 259,
+    "title": "Belgique – Classement mondial de la liberté de la presse 2026 – Reporters sans frontières",
+    "url": "https://rsf.org/fr/pays/belgique",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 260,
+    "title": "Classement 2026, région Europe – Asie centrale – Reporters sans frontières (30/04/2026)",
+    "url": "https://rsf.org/fr/region/europe-asie-centrale",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 261,
+    "title": "IPM–Rossel Merger in Belgium: unprecedented near-monopoly of French-language press jeopardises media pluralism – RSF (03/07/2026)",
+    "url": "https://rsf.org/en/ipm-rossel-merger-belgium-unprecedented-near-monopoly-french-language-press-jeopardises-media",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 262,
+    "title": "Media Pluralism Monitor 2026 – Belgium – Centre for Media Pluralism and Media Freedom, Institut universitaire européen",
+    "url": "https://cmpf.eui.eu/country/belgium/",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 263,
+    "title": "La FEJ alerte le Conseil de l'Europe pour ingérence après les propos de Jacqueline Galant – BX1 (04/02/2026)",
+    "url": "https://bx1.be/categories/news/la-fej-alerte-le-conseil-de-leurope-pour-ingerence-apres-les-propos-de-jacqueline-galant/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 264,
+    "title": "Communiqué commun de l'AJP et de la SDJ de la RTBF après les propos relayés par Georges-Louis Bouchez (23/02/2026)",
+    "url": "https://www.ajp.be/wp-content/uploads/2026/02/260223-AJP-SDJ-RTBF.pdf",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 265,
+    "title": "L'Association des journalistes professionnels réagit aux propos de Jacqueline Galant : « une ingérence inacceptable » – La Libre (30/01/2026)",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/01/30/lassociation-des-journalistes-professionels-reagit-aux-propos-de-jacqueline-galant-une-ingerence-inacceptable-SRA3IETSVZHR7E2PDSNW3YIQUU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 266,
+    "title": "La RTBF refuse toute forme d'ingérence – communiqué de la RTBF et de la SDJ (30/01/2026)",
+    "url": "https://ds.static.rtbf.be/article/attachment/11670634/2/b/6/12f24723c804ddd4751cd4c6837b33ba.pdf",
+    "origine": "complement",
+    "type": "acteur"
+  },
+  {
+    "id": 267,
+    "title": "La FEJ alerte le Conseil de l'Europe après les menaces de Georges-Louis Bouchez contre un journaliste de la RTBF – La Libre (11/08/2025)",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2025/08/11/la-federation-europeenne-des-journalistes-alerte-le-conseil-de-leurope-apres-les-menaces-de-bouchez-contre-un-journaliste-IKZDCO5DQNABZKNA6ZXXSLQPVE/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 268,
+    "title": "Georges-Louis Bouchez en rajoute une couche et évoque la suppression de la RTBF – Paris Match Belgique (27/02/2026)",
+    "url": "https://www.parismatch.be/culture/medias/2026/02/27/georges-louis-en-rajoute-une-couche-et-evoque-la-suppression-de-la-rtbf-FCUAOFGCBZGQDGARAZMAVAJLNU/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 269,
+    "title": "L'AGJPB dénonce les attaques continues de G.-L. Bouchez contre les journalistes – AGJPB/AVBB (14/10/2025)",
+    "url": "https://www.ajp.be/wp-content/uploads/2025/10/CP-AGJPB-AVBB-GLBouchez-attaques-25-10.pdf",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 270,
+    "title": "Budget 2027 de la Fédération Wallonie-Bruxelles : un effort complémentaire d'au moins 20 millions pour la RTBF – BX1 (2026)",
+    "url": "https://bx1.be/?p=835441",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 271,
+    "title": "Avenant au contrat de gestion de la RTBF : non-indexation de la dotation et recentrage sur les missions – La DH (11/07/2025)",
+    "url": "https://www.dhnet.be/medias/2025/07/11/radio-tele-revision-des-droits-de-diffusion-des-programmes-sport-jacqueline-galant-annonce-des-changements-a-la-rtbf-Y5VTSRHWQVHI3FT5APVIB7XIKI/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 272,
+    "title": "Projet de loi transposant la directive (UE) 2024/1069 sur les poursuites stratégiques altérant le débat public, DOC 56 1464/001 – Chambre (09/04/2026)",
+    "url": "https://www.lachambre.be/FLWB/PDF/56/1464/56K1464001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 273,
+    "title": "Une loi belge contre les poursuites-bâillons (loi du 30 mai 2026) – droitbelge.be (22/06/2026)",
+    "url": "https://droitbelge.be/news_detail.asp?id=1188",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 274,
+    "title": "SLAPP Directive implemented in Belgium – Conflict of Laws (2026)",
+    "url": "https://conflictoflaws.net/2026/slapp-directive-implemented-in-belgium/",
+    "origine": "complement",
+    "type": "recherche"
+  },
+  {
+    "id": 275,
+    "title": "Council of Europe alerted over journalist arrested in Brussels – The Brussels Times (04/2025)",
+    "url": "https://brusselstimes.com/1539463/council-of-europe-alerted-over-journalist-arrested-in-brussels",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 276,
+    "title": "Journaliste arrêté à cause de « matériel susceptible de causer des dommages » : « la police essaye de justifier ce qui n'est pas justifiable » – BX1 (2025)",
+    "url": "https://bx1.be/?p=757173",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 277,
+    "title": "Journalist opgepakt in Brussel ondanks perskaart (arrestation de Thomas Haulotte) – VRT NWS (13/04/2025, en néerlandais)",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/04/13/journalist-arrestatie-brussel-perskaart/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 278,
+    "title": "10 plaintes pour des violences policières lors de la manifestation en soutien de la flottille pour Gaza – VRT NWS (07/10/2025)",
+    "url": "https://www.vrt.be/vrtnws/fr/2025/10/07/10-plaintes-pour-des-violences-policieres-lors-de-la-manifestati/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 279,
+    "title": "La LDH saisit la justice en raison de l'usage répété de nasses lors de manifestations – La Libre (17/06/2026)",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/06/17/la-ldh-saisit-la-justice-en-raison-de-lusage-repete-de-nasses-lors-de-manifestations-UIG5L3OPTBC77DUAZ4RK7LVRIA/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 280,
+    "title": "Proposition de révision de l'article 150 de la Constitution, DOC 56 0063/001 – Chambre",
+    "url": "https://www.dekamer.be/FLWB/Pdf/56/0063/56K0063001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 281,
+    "title": "Cour de cassation, arrêt P.25.0265.F du 4 juin 2025 (règlement de juges, délit de presse)",
+    "url": "https://cass.be/pdf/arresten-arrets/P.25.0265.F.pdf",
+    "origine": "complement",
+    "type": "juridiction"
+  },
+  {
+    "id": 282,
+    "title": "Hurbain c. Belgique [GC], n° 57292/16 – Cour européenne des droits de l'homme (04/07/2023)",
+    "url": "https://www.echr.coe.int/fr/w/grand-chamber-judgment-concerning-belgium",
+    "origine": "complement",
+    "type": "juridiction"
+  },
+  {
+    "id": 283,
+    "title": "La CEDH condamne la Belgique pour avoir sanctionné la RTBF – L'Avenir (13/12/2022)",
+    "url": "https://www.lavenir.net/culture/2022/12/13/la-cedh-condamne-la-belgique-pour-avoir-sanctionne-la-rtbf-VEZHOGPWB5ET5GBPSOAKAK2BPQ/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 284,
+    "title": "Belgium – Global Right to Information Rating (Access Info Europe et Centre for Law and Democracy)",
+    "url": "https://www.rti-rating.org/country-data/Belgium/",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 285,
+    "title": "La RTBF va devoir réaliser de nouvelles économies – BX1 (2026)",
+    "url": "https://bx1.be/categories/news/la-rtbf-va-devoir-realiser-de-nouvelles-economies/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 286,
+    "title": "Le délit de presse aux assises – Journalistes n° 240, Association des journalistes professionnels (04/10/2021)",
+    "url": "https://www.ajp.be/wp-content/uploads/2022/02/240Dossier.pdf",
+    "origine": "complement",
+    "type": "societe-civile"
+  },
+  {
+    "id": 287,
+    "title": "La Belgique, un paradis fiscal ? Le fiasco du procès KB-Lux – RTBF",
+    "url": "https://www.rtbf.be/article/la-belgique-un-paradis-fiscal-5324693",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 288,
+    "title": "Les Belges champions de l'argent dissimulé à l'étranger (étude pour la Commission européenne) – La Libre (14/10/2019)",
+    "url": "https://www.lalibre.be/economie/conjoncture/comptes-offshore-les-belges-champions-de-l-argent-dissimule-a-l-etranger-5da4bdad9978e218e3366414",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 289,
+    "title": "« Gestapistes » : l'AJP et la SDJ de la RTBF se tournent vers le Conseil de l'Europe – BX1 (02/2026)",
+    "url": "https://bx1.be/?p=800194",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 290,
+    "title": "Conflit entre Georges-Louis Bouchez et la RTBF – VRT NWS (11/08/2025, en néerlandais)",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/08/11/bouchez-rtbf-mr-conflict/",
+    "origine": "complement",
+    "type": "presse"
+  },
+  {
+    "id": 291,
+    "title": "VAT gap in the EU – écart de conformité 2023 par État membre – Commission européenne (2025)",
+    "url": "https://taxation-customs.ec.europa.eu/taxation/vat/fight-against-vat-fraud/vat-gap_en",
+    "origine": "complement",
+    "type": "international"
+  },
+  {
+    "id": 292,
+    "title": "Rapport sur le rapport annuel 2010 du SPF Finances (environ 27 000 agents), DOC 53 2214/001 – Chambre",
+    "url": "https://www.lachambre.be/FLWB/pdf/53/2214/53K2214001.pdf",
+    "origine": "complement",
+    "type": "institution"
+  },
+  {
+    "id": 293,
+    "title": "Rapport annuel 2024 du SPF Finances (21 133 agents) – SPF Finances (2025)",
+    "url": "https://news.belgium.be/fr/node/40918/pdf",
+    "origine": "complement",
+    "type": "institution"
+  }
 ]

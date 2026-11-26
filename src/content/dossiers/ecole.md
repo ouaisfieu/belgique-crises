@@ -1,7 +1,7 @@
 ---
 titre: "L'école, machine à trier"
 axe: social
-ordre: 14
+ordre: 16
 chapeau: "Les résultats PISA reculent, et les deux grands systèmes scolaires belges figurent parmi les plus ségrégatifs d'Europe. Le quasi-marché scolaire explique une large part de ces inégalités."
 statut: persistance
 registres: [controle, politique]

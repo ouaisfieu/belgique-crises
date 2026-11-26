@@ -1,7 +1,7 @@
 ---
 titre: "Plus d'un demi-million de malades de longue durée"
 axe: social
-ordre: 12
+ordre: 14
 chapeau: "576 643 personnes en incapacité de travail depuis plus d'un an, un record. La hausse s'explique en partie par le recul de l'âge de la pension, mais les troubles mentaux progressent, et la limitation du chômage pousse une partie des chômeurs vers l'assurance maladie."
 statut: aggravation
 registres: [controle, politique]

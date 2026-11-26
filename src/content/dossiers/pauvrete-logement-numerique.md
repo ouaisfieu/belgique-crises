@@ -1,7 +1,7 @@
 ---
 titre: "Pauvreté, logement et fracture numérique"
 axe: social
-ordre: 11
+ordre: 13
 chapeau: "La pauvreté recule au niveau national, mais les écarts entre régions restent béants. Les listes d'attente pour un logement social s'allongent, et la numérisation des services publics laisse de côté près de quatre Belges sur dix."
 statut: persistance
 registres: [controle, politique]

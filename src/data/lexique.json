@@ -1,48 +1,332 @@
 [
-  { "id": "affaires-courantes", "terme": "Affaires courantes", "domaine": "Institutions", "def": "Régime d'un gouvernement démissionnaire ou issu d'élections, en attendant le suivant. Il ne peut gérer que l'ordinaire, l'urgent et ce qui était déjà engagé : pas de nouvelle politique, pas de grande réforme." },
-  { "id": "douziemes-provisoires", "terme": "Douzièmes provisoires", "domaine": "Finances", "def": "Quand aucun budget n'est voté au 1er janvier, le Parlement autorise l'État à dépenser chaque mois au plus un douzième des crédits de l'année précédente. Ce régime de survie empêche toute nouvelle politique." },
-  { "id": "particratie", "terme": "Particratie", "domaine": "Institutions", "def": "Régime où les partis concentrent un pouvoir jugé excessif : ils choisissent les candidats, négocient les coalitions, encadrent les ministres et pèsent sur les nominations. La Belgique en est souvent présentée comme l'exemple le plus abouti." },
-  { "id": "consociativisme", "terme": "Démocratie consociative", "domaine": "Institutions", "def": "Modèle théorisé par Arend Lijphart pour gouverner une société divisée : grandes coalitions, droit de veto des minorités, répartition proportionnelle des postes et large autonomie de chaque groupe. Ce modèle apaise les conflits, mais ralentit les décisions." },
-  { "id": "acteurs-de-veto", "terme": "Acteurs de veto", "domaine": "Institutions", "def": "Concept de George Tsebelis : les acteurs dont l'accord est indispensable pour changer une politique, comme les partis d'une coalition, les chambres ou les gouvernements fédérés. Plus ils sont nombreux et éloignés, plus le statu quo l'emporte." },
-  { "id": "vetocratie", "terme": "Vétocratie", "domaine": "Institutions", "def": "Terme de Francis Fukuyama : un système où tant d'acteurs peuvent bloquer que plus personne ne peut agir. Les intérêts organisés y défendent facilement le statu quo." },
-  { "id": "federalisme-centrifuge", "terme": "Fédéralisme centrifuge", "domaine": "Institutions", "def": "Fédéralisme construit en transférant des compétences du centre vers les entités fédérées, et non en réunissant des États préexistants. Chaque réforme éloigne un peu plus les parties du centre." },
-  { "id": "entites-federees", "terme": "Entités fédérées", "domaine": "Institutions", "def": "Les Régions (flamande, wallonne, bruxelloise) et les Communautés (flamande, française, germanophone). Elles ont leur propre parlement, leur propre gouvernement et leur propre budget." },
-  { "id": "competences-exclusives", "terme": "Compétences exclusives", "domaine": "Institutions", "def": "En Belgique, chaque matière relève en principe d'un seul niveau de pouvoir, sans hiérarchie entre les normes fédérales et fédérées. Quand un problème traverse plusieurs matières, comme le climat ou les finances, tous les niveaux doivent coopérer." },
-  { "id": "accord-cooperation", "terme": "Accord de coopération", "domaine": "Institutions", "def": "Convention conclue entre l'État fédéral et les entités fédérées, ou entre ces dernières, pour gérer ensemble une matière partagée. L'accord budgétaire de 2013 en est un exemple, resté largement inappliqué." },
-  { "id": "majorite-speciale", "terme": "Majorité spéciale", "domaine": "Institutions", "def": "Majorité des deux tiers des votes, avec en plus une majorité dans chaque groupe linguistique au Parlement. Elle est requise pour les lois qui touchent à l'organisation de l'État fédéral." },
-  { "id": "revision-constitution", "terme": "Révision de la Constitution (art. 195)", "domaine": "Institutions", "def": "Pour modifier la Constitution, les chambres sortantes doivent d'abord désigner les articles révisables avant les élections. Les nouvelles chambres peuvent ensuite les modifier à la majorité des deux tiers. Une révision transitoire de l'article 195 a été votée en 2026 pour pouvoir supprimer le Sénat." },
-  { "id": "cabinet-ministeriel", "terme": "Cabinet ministériel", "domaine": "Institutions", "def": "Équipe de collaborateurs choisis par un ministre, souvent issus de son parti. En Belgique, les cabinets conçoivent une grande partie des politiques à la place de l'administration." },
-  { "id": "procedure-deficit-excessif", "terme": "Procédure pour déficit excessif", "domaine": "Finances", "def": "Procédure européenne ouverte contre un État dont le déficit dépasse 3 % du PIB ou dont la dette dépasse 60 % du PIB sans baisser assez vite. Elle impose une trajectoire de correction et peut aboutir à des sanctions." },
-  { "id": "solde-structurel", "terme": "Solde structurel", "domaine": "Finances", "def": "Déficit ou excédent public corrigé des effets de la conjoncture et des mesures ponctuelles. Il mesure l'effort budgétaire réel." },
-  { "id": "coin-fiscal", "terme": "Coin fiscal", "domaine": "Finances", "def": "Écart entre ce que coûte un salarié à son employeur et ce qu'il touche net, exprimé en pourcentage du coût total. Il comprend l'impôt sur le revenu et les cotisations sociales des deux parties." },
-  { "id": "depense-fiscale", "terme": "Dépense fiscale", "domaine": "Finances", "def": "Recette à laquelle l’État renonce par une exonération, une déduction ou un taux réduit. Économiquement, elle équivaut à une subvention, mais n'apparaît pas comme une dépense dans le budget." },
-  { "id": "rdt", "terme": "Revenus définitivement taxés (RDT)", "domaine": "Finances", "def": "Régime qui évite de taxer deux fois les dividendes qu'une société reçoit de ses filiales. C'est la plus grosse dépense fiscale de l'impôt des sociétés." },
-  { "id": "indexation", "terme": "Indexation automatique", "domaine": "Finances", "def": "Mécanisme qui adapte les salaires et les allocations à l'évolution des prix, mesurée par l'« indice-santé ». Il protège le pouvoir d'achat, mais pèse sur le coût du travail selon les employeurs." },
-  { "id": "arret-pilote", "terme": "Arrêt pilote", "domaine": "Justice", "def": "Arrêt de la Cour européenne des droits de l'homme qui constate un problème systémique, à l'origine de nombreuses requêtes similaires. L'État doit alors adopter des mesures générales, pas seulement indemniser le requérant." },
-  { "id": "comite-ministres", "terme": "Comité des ministres", "domaine": "Justice", "def": "Organe du Conseil de l'Europe qui surveille l'exécution des arrêts de la CEDH. Il peut adopter des décisions, des résolutions intérimaires et, en dernier recours, saisir à nouveau la Cour." },
-  { "id": "astreinte", "terme": "Astreinte", "domaine": "Justice", "def": "Somme qu'une personne condamnée, y compris l'État, doit payer par jour de retard tant qu'elle n'exécute pas une décision de justice." },
-  { "id": "execution-decisions", "terme": "Exécution des décisions de justice", "domaine": "Justice", "def": "Obligation de se conformer à un jugement définitif. Pour la CEDH, elle fait partie du droit à un procès équitable : un jugement non exécuté n'a pas de valeur réelle." },
-  { "id": "cpt", "terme": "CPT", "domaine": "Justice", "def": "Comité européen pour la prévention de la torture et des peines ou traitements inhumains ou dégradants. Il visite les lieux de privation de liberté et publie des rapports, avec l'accord de l'État visité." },
-  { "id": "mnp", "terme": "Mécanisme national de prévention", "domaine": "Justice", "def": "Organe indépendant que chaque État partie au protocole facultatif de l'ONU contre la torture doit créer pour visiter les lieux de détention. La Belgique n'en dispose toujours pas pour toutes ses entités." },
-  { "id": "detention-preventive", "terme": "Détention préventive", "domaine": "Justice", "def": "Incarcération d'une personne qui n'a pas encore été jugée, présumée innocente. Elle concerne environ 40 % des détenus en Belgique." },
-  { "id": "grondslapers", "terme": "« Grondslapers »", "domaine": "Justice", "def": "Mot néerlandais pour désigner les détenus qui dorment sur un matelas posé au sol, faute de lit. Leur nombre est devenu l'indicateur le plus visible de la surpopulation." },
-  { "id": "regulation-carcerale", "terme": "Régulation carcérale", "domaine": "Justice", "def": "Système qui fixe un plafond d'occupation des prisons : au-delà, une nouvelle entrée doit s'accompagner d'une sortie, par libération anticipée ou peine alternative. Les magistrats et le Conseil pénitentiaire le réclament." },
-  { "id": "aide-materielle", "terme": "Aide matérielle (droit à l'accueil)", "domaine": "Asile", "def": "Hébergement, nourriture, accompagnement social et médical auxquels un demandeur d'asile a droit pendant sa procédure, selon la loi du 12 janvier 2007. Fedasil est chargée de la fournir." },
-  { "id": "fedasil", "terme": "Fedasil", "domaine": "Asile", "def": "Agence fédérale pour l'accueil des demandeurs d'asile. Elle gère le réseau d'accueil, en propre ou avec des partenaires." },
-  { "id": "pacte-migration", "terme": "Pacte européen sur la migration et l'asile", "domaine": "Asile", "def": "Ensemble de règlements européens adoptés en 2024 et entrés en application le 12 juin 2026. Ils réforment le filtrage, les procédures aux frontières et la répartition des responsabilités entre États." },
-  { "id": "greco", "terme": "GRECO", "domaine": "Intégrité", "def": "Groupe d'États contre la corruption, créé par le Conseil de l'Europe. Il évalue ses membres par cycles thématiques, leur adresse des recommandations et suit leur mise en œuvre." },
-  { "id": "ipc", "terme": "Indice de perception de la corruption (IPC)", "domaine": "Intégrité", "def": "Classement annuel de Transparency International, sur 100, établi à partir d'enquêtes auprès d'experts et de milieux d'affaires. Il mesure une perception, pas des faits de corruption." },
-  { "id": "portes-tournantes", "terme": "Portes tournantes", "domaine": "Intégrité", "def": "Passages successifs d'une même personne entre des fonctions publiques et des postes dans le secteur privé qu'elle régulait ou qui la sollicitait. Ils créent un risque de conflit d'intérêts." },
-  { "id": "gafi", "terme": "GAFI / suivi renforcé", "domaine": "Sécurité", "def": "Le Groupe d'action financière fixe les normes mondiales contre le blanchiment et le financement du terrorisme. Un pays placé sous « suivi renforcé » doit rendre compte de ses progrès plus souvent." },
-  { "id": "ubo", "terme": "Registre UBO", "domaine": "Sécurité", "def": "Registre des bénéficiaires effectifs (Ultimate Beneficial Owners), c'est-à-dire des personnes physiques qui contrôlent réellement une société. Le GAFI reproche à la Belgique de ne pas vérifier l'exactitude des données qui y figurent." },
-  { "id": "nis2", "terme": "Directive NIS2", "domaine": "Sécurité", "def": "Directive européenne de 2022 sur la cybersécurité des réseaux et des systèmes d'information. Elle impose des obligations de sécurité aux entités essentielles, administrations comprises." },
-  { "id": "effort-sharing", "terme": "Effort Sharing (partage de l'effort)", "domaine": "Environnement", "def": "Règlement européen qui fixe à chaque État un objectif de réduction des émissions hors grandes installations industrielles, c'est-à-dire pour les transports, les bâtiments et l'agriculture. Pour la Belgique : −47 % en 2030 par rapport à 2005." },
-  { "id": "pnec", "terme": "PNEC", "domaine": "Environnement", "def": "Plan national énergie-climat que chaque État membre doit soumettre à la Commission européenne. Il décrit comment l'État compte atteindre ses objectifs 2030." },
-  { "id": "pfas", "terme": "PFAS", "domaine": "Environnement", "def": "Substances per- et polyfluoroalkylées, surnommées « polluants éternels » parce qu'elles ne se dégradent presque pas. Certaines, comme le PFOS et le PFOA, sont associées à des effets sur la thyroïde, le foie et l'immunité." },
-  { "id": "biosurveillance", "terme": "Biosurveillance humaine", "domaine": "Environnement", "def": "Mesure directe de polluants dans le sang ou l'urine d'une population, pour connaître l'exposition réelle plutôt que l'exposition supposée." },
-  { "id": "quasi-marche", "terme": "Quasi-marché scolaire", "domaine": "Social", "def": "Système où l'école est financée par l'État, mais où les parents choisissent librement et où les établissements se font concurrence. Les recherches belges l'associent à une forte ségrégation entre écoles." },
-  { "id": "arope", "terme": "AROPE", "domaine": "Social", "def": "Indicateur européen du risque de pauvreté ou d'exclusion sociale. Il combine trois critères : un revenu faible, une privation matérielle sévère et une très faible intensité de travail du ménage." },
-  { "id": "gini", "terme": "Indice de Gini", "domaine": "Social", "def": "Mesure des inégalités de revenu, de 0 (tout le monde a le même revenu) à 100 (une seule personne a tout). Plus il est bas, plus les revenus sont également répartis." },
-  { "id": "crime-humanite", "terme": "Crime contre l'humanité", "domaine": "Mémoire", "def": "Acte inhumain, comme la déportation ou la persécution, commis dans le cadre d'une attaque généralisée ou systématique contre une population civile. Il est imprescriptible." },
-  { "id": "mise-en-oeuvre", "terme": "Déficit de mise en œuvre", "domaine": "Analyse", "def": "Écart entre ce qu'une loi, un jugement ou un plan prévoit et ce qui se passe réellement sur le terrain. Les études de mise en œuvre, depuis Pressman et Wildavsky, montrent qu'il grandit avec le nombre d'acteurs à coordonner." }
+  {
+    "id": "affaires-courantes",
+    "terme": "Affaires courantes",
+    "domaine": "Institutions",
+    "def": "Régime d'un gouvernement démissionnaire ou issu d'élections, en attendant le suivant. Il ne peut gérer que l'ordinaire, l'urgent et ce qui était déjà engagé : pas de nouvelle politique, pas de grande réforme."
+  },
+  {
+    "id": "douziemes-provisoires",
+    "terme": "Douzièmes provisoires",
+    "domaine": "Finances",
+    "def": "Quand aucun budget n'est voté au 1er janvier, le Parlement autorise l'État à dépenser chaque mois au plus un douzième des crédits de l'année précédente. Ce régime de survie empêche toute nouvelle politique."
+  },
+  {
+    "id": "particratie",
+    "terme": "Particratie",
+    "domaine": "Institutions",
+    "def": "Régime où les partis concentrent un pouvoir jugé excessif : ils choisissent les candidats, négocient les coalitions, encadrent les ministres et pèsent sur les nominations. La Belgique en est souvent présentée comme l'exemple le plus abouti."
+  },
+  {
+    "id": "consociativisme",
+    "terme": "Démocratie consociative",
+    "domaine": "Institutions",
+    "def": "Modèle théorisé par Arend Lijphart pour gouverner une société divisée : grandes coalitions, droit de veto des minorités, répartition proportionnelle des postes et large autonomie de chaque groupe. Ce modèle apaise les conflits, mais ralentit les décisions."
+  },
+  {
+    "id": "acteurs-de-veto",
+    "terme": "Acteurs de veto",
+    "domaine": "Institutions",
+    "def": "Concept de George Tsebelis : les acteurs dont l'accord est indispensable pour changer une politique, comme les partis d'une coalition, les chambres ou les gouvernements fédérés. Plus ils sont nombreux et éloignés, plus le statu quo l'emporte."
+  },
+  {
+    "id": "vetocratie",
+    "terme": "Vétocratie",
+    "domaine": "Institutions",
+    "def": "Terme de Francis Fukuyama : un système où tant d'acteurs peuvent bloquer que plus personne ne peut agir. Les intérêts organisés y défendent facilement le statu quo."
+  },
+  {
+    "id": "federalisme-centrifuge",
+    "terme": "Fédéralisme centrifuge",
+    "domaine": "Institutions",
+    "def": "Fédéralisme construit en transférant des compétences du centre vers les entités fédérées, et non en réunissant des États préexistants. Chaque réforme éloigne un peu plus les parties du centre."
+  },
+  {
+    "id": "entites-federees",
+    "terme": "Entités fédérées",
+    "domaine": "Institutions",
+    "def": "Les Régions (flamande, wallonne, bruxelloise) et les Communautés (flamande, française, germanophone). Elles ont leur propre parlement, leur propre gouvernement et leur propre budget."
+  },
+  {
+    "id": "competences-exclusives",
+    "terme": "Compétences exclusives",
+    "domaine": "Institutions",
+    "def": "En Belgique, chaque matière relève en principe d'un seul niveau de pouvoir, sans hiérarchie entre les normes fédérales et fédérées. Quand un problème traverse plusieurs matières, comme le climat ou les finances, tous les niveaux doivent coopérer."
+  },
+  {
+    "id": "accord-cooperation",
+    "terme": "Accord de coopération",
+    "domaine": "Institutions",
+    "def": "Convention conclue entre l'État fédéral et les entités fédérées, ou entre ces dernières, pour gérer ensemble une matière partagée. L'accord budgétaire de 2013 en est un exemple, resté largement inappliqué."
+  },
+  {
+    "id": "majorite-speciale",
+    "terme": "Majorité spéciale",
+    "domaine": "Institutions",
+    "def": "Majorité des deux tiers des votes, avec en plus une majorité dans chaque groupe linguistique au Parlement. Elle est requise pour les lois qui touchent à l'organisation de l'État fédéral."
+  },
+  {
+    "id": "revision-constitution",
+    "terme": "Révision de la Constitution (art. 195)",
+    "domaine": "Institutions",
+    "def": "Pour modifier la Constitution, les chambres sortantes doivent d'abord désigner les articles révisables avant les élections. Les nouvelles chambres peuvent ensuite les modifier à la majorité des deux tiers. Une révision transitoire de l'article 195 a été votée en 2026 pour pouvoir supprimer le Sénat."
+  },
+  {
+    "id": "cabinet-ministeriel",
+    "terme": "Cabinet ministériel",
+    "domaine": "Institutions",
+    "def": "Équipe de collaborateurs choisis par un ministre, souvent issus de son parti. En Belgique, les cabinets conçoivent une grande partie des politiques à la place de l'administration."
+  },
+  {
+    "id": "procedure-deficit-excessif",
+    "terme": "Procédure pour déficit excessif",
+    "domaine": "Finances",
+    "def": "Procédure européenne ouverte contre un État dont le déficit dépasse 3 % du PIB ou dont la dette dépasse 60 % du PIB sans baisser assez vite. Elle impose une trajectoire de correction et peut aboutir à des sanctions."
+  },
+  {
+    "id": "solde-structurel",
+    "terme": "Solde structurel",
+    "domaine": "Finances",
+    "def": "Déficit ou excédent public corrigé des effets de la conjoncture et des mesures ponctuelles. Il mesure l'effort budgétaire réel."
+  },
+  {
+    "id": "coin-fiscal",
+    "terme": "Coin fiscal",
+    "domaine": "Finances",
+    "def": "Écart entre ce que coûte un salarié à son employeur et ce qu'il touche net, exprimé en pourcentage du coût total. Il comprend l'impôt sur le revenu et les cotisations sociales des deux parties."
+  },
+  {
+    "id": "depense-fiscale",
+    "terme": "Dépense fiscale",
+    "domaine": "Finances",
+    "def": "Recette à laquelle l’État renonce par une exonération, une déduction ou un taux réduit. Économiquement, elle équivaut à une subvention, mais n'apparaît pas comme une dépense dans le budget."
+  },
+  {
+    "id": "rdt",
+    "terme": "Revenus définitivement taxés (RDT)",
+    "domaine": "Finances",
+    "def": "Régime qui évite de taxer deux fois les dividendes qu'une société reçoit de ses filiales. C'est la plus grosse dépense fiscale de l'impôt des sociétés."
+  },
+  {
+    "id": "indexation",
+    "terme": "Indexation automatique",
+    "domaine": "Finances",
+    "def": "Mécanisme qui adapte les salaires et les allocations à l'évolution des prix, mesurée par l'« indice-santé ». Il protège le pouvoir d'achat, mais pèse sur le coût du travail selon les employeurs."
+  },
+  {
+    "id": "arret-pilote",
+    "terme": "Arrêt pilote",
+    "domaine": "Justice",
+    "def": "Arrêt de la Cour européenne des droits de l'homme qui constate un problème systémique, à l'origine de nombreuses requêtes similaires. L'État doit alors adopter des mesures générales, pas seulement indemniser le requérant."
+  },
+  {
+    "id": "comite-ministres",
+    "terme": "Comité des ministres",
+    "domaine": "Justice",
+    "def": "Organe du Conseil de l'Europe qui surveille l'exécution des arrêts de la CEDH. Il peut adopter des décisions, des résolutions intérimaires et, en dernier recours, saisir à nouveau la Cour."
+  },
+  {
+    "id": "astreinte",
+    "terme": "Astreinte",
+    "domaine": "Justice",
+    "def": "Somme qu'une personne condamnée, y compris l'État, doit payer par jour de retard tant qu'elle n'exécute pas une décision de justice."
+  },
+  {
+    "id": "execution-decisions",
+    "terme": "Exécution des décisions de justice",
+    "domaine": "Justice",
+    "def": "Obligation de se conformer à un jugement définitif. Pour la CEDH, elle fait partie du droit à un procès équitable : un jugement non exécuté n'a pas de valeur réelle."
+  },
+  {
+    "id": "cpt",
+    "terme": "CPT",
+    "domaine": "Justice",
+    "def": "Comité européen pour la prévention de la torture et des peines ou traitements inhumains ou dégradants. Il visite les lieux de privation de liberté et publie des rapports, avec l'accord de l'État visité."
+  },
+  {
+    "id": "mnp",
+    "terme": "Mécanisme national de prévention",
+    "domaine": "Justice",
+    "def": "Organe indépendant que chaque État partie au protocole facultatif de l'ONU contre la torture doit créer pour visiter les lieux de détention. La Belgique n'en dispose toujours pas pour toutes ses entités."
+  },
+  {
+    "id": "detention-preventive",
+    "terme": "Détention préventive",
+    "domaine": "Justice",
+    "def": "Incarcération d'une personne qui n'a pas encore été jugée, présumée innocente. Elle concerne environ 40 % des détenus en Belgique."
+  },
+  {
+    "id": "grondslapers",
+    "terme": "« Grondslapers »",
+    "domaine": "Justice",
+    "def": "Mot néerlandais pour désigner les détenus qui dorment sur un matelas posé au sol, faute de lit. Leur nombre est devenu l'indicateur le plus visible de la surpopulation."
+  },
+  {
+    "id": "regulation-carcerale",
+    "terme": "Régulation carcérale",
+    "domaine": "Justice",
+    "def": "Système qui fixe un plafond d'occupation des prisons : au-delà, une nouvelle entrée doit s'accompagner d'une sortie, par libération anticipée ou peine alternative. Les magistrats et le Conseil pénitentiaire le réclament."
+  },
+  {
+    "id": "aide-materielle",
+    "terme": "Aide matérielle (droit à l'accueil)",
+    "domaine": "Asile",
+    "def": "Hébergement, nourriture, accompagnement social et médical auxquels un demandeur d'asile a droit pendant sa procédure, selon la loi du 12 janvier 2007. Fedasil est chargée de la fournir."
+  },
+  {
+    "id": "fedasil",
+    "terme": "Fedasil",
+    "domaine": "Asile",
+    "def": "Agence fédérale pour l'accueil des demandeurs d'asile. Elle gère le réseau d'accueil, en propre ou avec des partenaires."
+  },
+  {
+    "id": "pacte-migration",
+    "terme": "Pacte européen sur la migration et l'asile",
+    "domaine": "Asile",
+    "def": "Ensemble de règlements européens adoptés en 2024 et entrés en application le 12 juin 2026. Ils réforment le filtrage, les procédures aux frontières et la répartition des responsabilités entre États."
+  },
+  {
+    "id": "greco",
+    "terme": "GRECO",
+    "domaine": "Intégrité",
+    "def": "Groupe d'États contre la corruption, créé par le Conseil de l'Europe. Il évalue ses membres par cycles thématiques, leur adresse des recommandations et suit leur mise en œuvre."
+  },
+  {
+    "id": "ipc",
+    "terme": "Indice de perception de la corruption (IPC)",
+    "domaine": "Intégrité",
+    "def": "Classement annuel de Transparency International, sur 100, établi à partir d'enquêtes auprès d'experts et de milieux d'affaires. Il mesure une perception, pas des faits de corruption."
+  },
+  {
+    "id": "portes-tournantes",
+    "terme": "Portes tournantes",
+    "domaine": "Intégrité",
+    "def": "Passages successifs d'une même personne entre des fonctions publiques et des postes dans le secteur privé qu'elle régulait ou qui la sollicitait. Ils créent un risque de conflit d'intérêts."
+  },
+  {
+    "id": "gafi",
+    "terme": "GAFI / suivi renforcé",
+    "domaine": "Sécurité",
+    "def": "Le Groupe d'action financière fixe les normes mondiales contre le blanchiment et le financement du terrorisme. Un pays placé sous « suivi renforcé » doit rendre compte de ses progrès plus souvent."
+  },
+  {
+    "id": "ubo",
+    "terme": "Registre UBO",
+    "domaine": "Sécurité",
+    "def": "Registre des bénéficiaires effectifs (Ultimate Beneficial Owners), c'est-à-dire des personnes physiques qui contrôlent réellement une société. Le GAFI reproche à la Belgique de ne pas vérifier l'exactitude des données qui y figurent."
+  },
+  {
+    "id": "nis2",
+    "terme": "Directive NIS2",
+    "domaine": "Sécurité",
+    "def": "Directive européenne de 2022 sur la cybersécurité des réseaux et des systèmes d'information. Elle impose des obligations de sécurité aux entités essentielles, administrations comprises."
+  },
+  {
+    "id": "effort-sharing",
+    "terme": "Effort Sharing (partage de l'effort)",
+    "domaine": "Environnement",
+    "def": "Règlement européen qui fixe à chaque État un objectif de réduction des émissions hors grandes installations industrielles, c'est-à-dire pour les transports, les bâtiments et l'agriculture. Pour la Belgique : −47 % en 2030 par rapport à 2005."
+  },
+  {
+    "id": "pnec",
+    "terme": "PNEC",
+    "domaine": "Environnement",
+    "def": "Plan national énergie-climat que chaque État membre doit soumettre à la Commission européenne. Il décrit comment l'État compte atteindre ses objectifs 2030."
+  },
+  {
+    "id": "pfas",
+    "terme": "PFAS",
+    "domaine": "Environnement",
+    "def": "Substances per- et polyfluoroalkylées, surnommées « polluants éternels » parce qu'elles ne se dégradent presque pas. Certaines, comme le PFOS et le PFOA, sont associées à des effets sur la thyroïde, le foie et l'immunité."
+  },
+  {
+    "id": "biosurveillance",
+    "terme": "Biosurveillance humaine",
+    "domaine": "Environnement",
+    "def": "Mesure directe de polluants dans le sang ou l'urine d'une population, pour connaître l'exposition réelle plutôt que l'exposition supposée."
+  },
+  {
+    "id": "quasi-marche",
+    "terme": "Quasi-marché scolaire",
+    "domaine": "Social",
+    "def": "Système où l'école est financée par l'État, mais où les parents choisissent librement et où les établissements se font concurrence. Les recherches belges l'associent à une forte ségrégation entre écoles."
+  },
+  {
+    "id": "arope",
+    "terme": "AROPE",
+    "domaine": "Social",
+    "def": "Indicateur européen du risque de pauvreté ou d'exclusion sociale. Il combine trois critères : un revenu faible, une privation matérielle sévère et une très faible intensité de travail du ménage."
+  },
+  {
+    "id": "gini",
+    "terme": "Indice de Gini",
+    "domaine": "Social",
+    "def": "Mesure des inégalités de revenu, de 0 (tout le monde a le même revenu) à 100 (une seule personne a tout). Plus il est bas, plus les revenus sont également répartis."
+  },
+  {
+    "id": "crime-humanite",
+    "terme": "Crime contre l'humanité",
+    "domaine": "Mémoire",
+    "def": "Acte inhumain, comme la déportation ou la persécution, commis dans le cadre d'une attaque généralisée ou systématique contre une population civile. Il est imprescriptible."
+  },
+  {
+    "id": "mise-en-oeuvre",
+    "terme": "Déficit de mise en œuvre",
+    "domaine": "Analyse",
+    "def": "Écart entre ce qu'une loi, un jugement ou un plan prévoit et ce qui se passe réellement sur le terrain. Les études de mise en œuvre, depuis Pressman et Wildavsky, montrent qu'il grandit avec le nombre d'acteurs à coordonner."
+  },
+  {
+    "id": "ecart-tva",
+    "terme": "Écart de conformité TVA",
+    "domaine": "Finances",
+    "def": "Différence entre la TVA théoriquement due et la TVA effectivement perçue, exprimée en pourcentage. La Commission européenne la calcule chaque année pour chaque État membre. Elle inclut la fraude, mais aussi les faillites et les erreurs."
+  },
+  {
+    "id": "isi",
+    "terme": "Inspection spéciale des impôts (ISI)",
+    "domaine": "Finances",
+    "def": "Service du SPF Finances chargé de la fraude fiscale grave et organisée. Ses agents peuvent contrôler tous les impôts et travaillent avec les parquets."
+  },
+  {
+    "id": "taxe-caiman",
+    "terme": "Taxe Caïman",
+    "domaine": "Finances",
+    "def": "Impôt créé en 2015 pour taxer en Belgique les revenus logés dans des structures juridiques étrangères (trusts, fondations, sociétés peu imposées) dont un résident belge est le fondateur ou le bénéficiaire."
+  },
+  {
+    "id": "pcc",
+    "terme": "Point de contact central (PCC)",
+    "domaine": "Finances",
+    "def": "Registre tenu par la Banque nationale qui recense les comptes bancaires et contrats financiers des résidents. Le fisc peut le consulter, et pourra l'exploiter par datamining à partir de décembre 2026."
+  },
+  {
+    "id": "delit-de-presse",
+    "terme": "Délit de presse",
+    "domaine": "Médias",
+    "def": "Infraction commise en exprimant une opinion dans un écrit diffusé, par exemple une diffamation. L'article 150 de la Constitution la réserve à la cour d'assises, sauf si elle est inspirée par le racisme ou la xénophobie, ce qui la rend pratiquement impunie."
+  },
+  {
+    "id": "censure-preventive",
+    "terme": "Censure préventive",
+    "domaine": "Médias",
+    "def": "Interdiction d'une publication avant sa diffusion. L'article 25 de la Constitution l'interdit pour la presse. Les tribunaux restent divisés sur la possibilité d'ordonner en urgence la suspension d'un reportage."
+  },
+  {
+    "id": "slapp",
+    "terme": "Poursuite-bâillon (SLAPP)",
+    "domaine": "Médias",
+    "def": "Procédure judiciaire manifestement infondée ou abusive visant à intimider un journaliste, un chercheur ou une ONG qui participe au débat public. Une loi du 30 mai 2026 permet d'y mettre fin rapidement en matière civile."
+  },
+  {
+    "id": "emfa",
+    "terme": "Règlement européen sur la liberté des médias (EMFA)",
+    "domaine": "Médias",
+    "def": "Règlement de l'Union applicable depuis août 2025. Il protège l'indépendance éditoriale et le financement des médias publics, et impose d'évaluer l'effet des concentrations sur le pluralisme."
+  },
+  {
+    "id": "cada",
+    "terme": "Commission d’accès aux documents administratifs (CADA)",
+    "domaine": "Médias",
+    "def": "Organe consulté lorsqu'une administration refuse de communiquer un document. Ses avis ne sont pas contraignants, ce que critiquent les journalistes et la Commission européenne."
+  }
 ]

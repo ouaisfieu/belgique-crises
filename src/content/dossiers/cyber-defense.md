@@ -1,7 +1,7 @@
 ---
 titre: "Cybersécurité et défense : rattraper le retard"
 axe: securite
-ordre: 10
+ordre: 12
 chapeau: "Longtemps avant-dernière de l'OTAN pour son effort de défense, la Belgique a augmenté ses dépenses militaires plus vite que tout autre pays de l'UE. Ce rattrapage alimente une nouvelle contestation, alors que la cybersécurité de l'État fédéral reste en retard."
 statut: en-suspens
 registres: [controle, politique]
